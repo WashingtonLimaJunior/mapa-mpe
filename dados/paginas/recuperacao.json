@@ -1,0 +1,170 @@
+{
+ "recuperadas": [
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "bem",
+   "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/imoveis/index.shtm",
+   "via": "link 'caminho pai'",
+   "caracteres": 6564
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "cartao",
+   "url": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/index.shtm",
+   "via": "link 'caminho pai'",
+   "caracteres": 1383
+  },
+  {
+   "instituicao": "BCO DO NORDESTE DO BRASIL S.A.",
+   "produto": "cartao",
+   "url": "https://www.bnb.gov.br/pt/empresas/",
+   "via": "link 'caminho pai'",
+   "caracteres": 3381
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "bem",
+   "url": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+   "via": "link 'caminho pai'",
+   "caracteres": 5178
+  }
+ ],
+ "perdidas": [
+  {
+   "instituicao": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+   "produto": "cartao",
+   "url": "https://empresaa1.com/creditcards_closing_process",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+   "ok": false,
+   "motivo": "URL de exemplo ou domínio inexistente"
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "antecipa",
+   "url": "https://www.bb.com.br/pbb/pagina-inicial/empresas/produtos-e-servicos/comercio-exterior/solucoes-internacionais#/",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "bem",
+   "url": "https://www.bb.com.br/pbb/pagina-inicial/corporate/produtos-e-servicos/credito/equilibrar-fluxo-de-caixa/bb-capital-de-giro#/",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "cartao",
+   "url": "https://www.bb.com.br/eloempresarialinternacional",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "cheque",
+   "url": "https://www.bb.com.br/pbb/pagina-inicial/empresas/produtos-e-servicos/comercio-exterior/solucoes-internacionais#/",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "conta",
+   "url": "https://www.bb.com.br/pbb/pagina-inicial/empresas/produtos-e-servicos/conta-pj/bb-conta-facil-microempreendedor#/",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "giro",
+   "url": "https://www.bb.com.br/pbb/pagina-inicial/corporate/produtos-e-servicos/credito/equilibrar-fluxo-de-caixa/conta-garantida-bb#/",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "BCO GUANABARA S.A.",
+   "produto": "conta",
+   "url": "https://example.com/mobile-banking",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai",
+   "ok": false,
+   "motivo": "URL de exemplo ou domínio inexistente"
+  },
+  {
+   "instituicao": "BCO GUANABARA S.A.",
+   "produto": "giro",
+   "url": "https://empresaa1.com/personal_loans",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+   "ok": false,
+   "motivo": "URL de exemplo ou domínio inexistente"
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "conta",
+   "url": "https://example.com/mobile-banking",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai",
+   "ok": false,
+   "motivo": "URL de exemplo ou domínio inexistente"
+  },
+  {
+   "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+   "produto": "cartao",
+   "url": "https://www.sicoobcard.com.br/",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "GETNET ADQUIRENCIA E SERVICOS PARA MEIOS DE PAGAMENTO S A",
+   "produto": "giro",
+   "url": "https://site.getnet.com.br/terms",
+   "erro": "HTTPError: HTTP Error 404: Not Found",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "instituicao": "PAGSEGURO",
+   "produto": "cartao",
+   "url": "https://empresaa1.com/creditcards_closing_process",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+   "ok": false,
+   "motivo": "URL de exemplo ou domínio inexistente"
+  },
+  {
+   "instituicao": "PAGSEGURO",
+   "produto": "giro",
+   "url": "https://empresaa1.com/personal_loans",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+   "ok": false,
+   "motivo": "URL de exemplo ou domínio inexistente"
+  },
+  {
+   "instituicao": "PICPAY",
+   "produto": "conta",
+   "url": "https://ajudanegocios.picpay.com/hc/pt-br/articles/15090712869019-Como-fa%C3%A7o-para-encerrar-a-minha-conta-",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+   "produto": "conta",
+   "url": "https://faq.recargapay.com.br/hc/pt-br/articles/1500004250142-Como-fecho-meu-cadastro-",
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
+   "motivo": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "instituicao": "SHOPEE",
+   "produto": "conta",
+   "url": "https://example.com/mobile-banking",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai",
+   "ok": false,
+   "motivo": "URL de exemplo ou domínio inexistente"
+  }
+ ]
+}

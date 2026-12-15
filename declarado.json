@@ -534,22 +534,24 @@
     }
   ],
   "bloqueios_de_dominio": {
-    "nota": "A extensão do navegador pede permissão por domínio. Sem ela, a navegação é recusada e a varredura para.",
-    "liberados_na_sessao": [
+    "nota": "Depois da recuperação caso a caso, três servidores seguem recusando requisição local. O bloqueio é por assinatura de TLS e de HTTP, não por cabeçalho: trocar user-agent, cifra do Chrome e ALPN não passou.",
+    "muro_waf": [
       "bb.com.br",
-      "caixa.gov.br",
-      "banco.bradesco",
-      "inter.co",
-      "bnb.gov.br"
-    ],
-    "recusados": [
-      "sicredi.com.br",
-      "banrisul.com.br"
-    ],
-    "pendentes": [
       "sicoobcard.com.br",
-      "santander.com.br",
-      "bancobv.com.br"
+      "ajudanegocios.picpay.com"
+    ],
+    "resolvidos": [
+      "banco.bradesco",
+      "caixa.gov.br",
+      "sicredi.com.br",
+      "banrisul.com.br",
+      "inter.co",
+      "bnb.gov.br",
+      "sicoob.com.br"
+    ],
+    "url_de_exemplo_publicada_pelo_banco": [
+      "example.com/mobile-banking (Guanabara, Mercantil, Shopee)",
+      "empresaa1.com (ASA, Guanabara, PagSeguro)"
     ]
   }
 }

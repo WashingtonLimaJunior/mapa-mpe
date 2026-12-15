@@ -779,6 +779,90 @@
    "arquivo": "dados\\paginas\\stone-pagamentos-s-a-giro.txt",
    "hash_anterior": null,
    "mudou": false
+  },
+  "caixa-economica-federal-bem": {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "bem",
+   "url": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+   "titulo": "Crédito CAIXA",
+   "hash": "79c85319d71c",
+   "caracteres": 5178,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\caixa-economica-federal-bem.txt",
+   "hash_anterior": "79c85319d71c",
+   "mudou": false
+  },
+  "banco-bradesco-sa-bem": {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "bem",
+   "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/imoveis/index.shtm",
+   "titulo": "Bradesco Empresas e Negócios",
+   "hash": "122a18502e37",
+   "caracteres": 6564,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\banco-bradesco-sa-bem.txt",
+   "hash_anterior": "122a18502e37",
+   "mudou": false
+  },
+  "banco-bradesco-sa-cartao": {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "cartao",
+   "url": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/index.shtm",
+   "titulo": "Bradesco Corporate l Conheça os Cartões",
+   "hash": "31cf75e125a1",
+   "caracteres": 1383,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\banco-bradesco-sa-cartao.txt",
+   "hash_anterior": "31cf75e125a1",
+   "mudou": false
+  },
+  "bco-do-nordeste-do-brasil-s-a-cartao": {
+   "instituicao": "BCO DO NORDESTE DO BRASIL S.A.",
+   "produto": "cartao",
+   "url": "https://www.bnb.gov.br/pt/empresas/",
+   "titulo": "Para Empresas - Soluções financeiras e apoio ao seu negócio - Banco do Nordeste - Portal Banco do Nordeste",
+   "hash": "6caae8b08d9d",
+   "caracteres": 3381,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\bco-do-nordeste-do-brasil-s-a-cartao.txt",
+   "hash_anterior": "6caae8b08d9d",
+   "mudou": false
+  },
+  "banco-do-brasil-s-a-giro": {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "giro",
+   "url": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+   "titulo": "Microcrédito Produtivo Orientado - MPO - Portal BB",
+   "hash": "dd5eb3b83ddb",
+   "caracteres": 1688,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\banco-do-brasil-s-a-giro.txt",
+   "hash_anterior": null,
+   "mudou": false
+  },
+  "banco-do-brasil-s-a-antecipa": {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "antecipa",
+   "url": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+   "titulo": "ACL - Antecipação Crédito Lojista - Portal BB",
+   "hash": "d498b503e1f4",
+   "caracteres": 822,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\banco-do-brasil-s-a-antecipa.txt",
+   "hash_anterior": null,
+   "mudou": false
+  },
+  "banco-do-brasil-s-a-conta": {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "conta",
+   "url": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+   "titulo": "Conta PJ BB: abra a conta empresa digital do seu negócio",
+   "hash": "ddddd8c32c6b",
+   "caracteres": 1486,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\banco-do-brasil-s-a-conta.txt",
+   "hash_anterior": null,
+   "mudou": false
   }
  }
 }

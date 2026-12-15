@@ -1,7 +1,7 @@
 {
  "gerado_em": "2026-12-15",
  "evidencia": "declarado",
- "paginas": 65,
+ "paginas": 72,
  "mecanismos_observados": [
   {
    "instituicao": "Banco Bradesco S.A.",
@@ -54,6 +54,21 @@
     {
      "id": "sem_garantia_adicional",
      "trecho": "Sem garantias adicionais"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "cartao",
+   "fonte": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/index.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Bradesco Corporate l Conheça os Cartões",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "plataforma_pj",
+     "trecho": "CONHEÇA OS CARTÕES VANTAGENS DOS CARTÕES PORTAL CARTÕES PJ SALA VIP SERVIÇOS SOLUÇÕES DE PAGAMENTO PORTAL DE PAGAMENTOS B2B"
     }
    ]
   },
@@ -127,6 +142,103 @@
    ]
   },
   {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "antecipa",
+   "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+   "lido_em": "2026-12-15",
+   "titulo": "ACL - Antecipação Crédito Lojista - Portal BB",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "antecipacao_outras_credenciadoras",
+     "trecho": "O que você precisa saber: ser afiliado à credenciadora Cielo, Rede, Getnet ou Safrapay."
+    },
+    {
+     "id": "opt_in_agenda",
+     "trecho": "Autorização ao BB para consulta às agendas de cartões (Opt-In), que pode ser feita pelo BB Digital PJ."
+    },
+    {
+     "id": "plataforma_pj",
+     "trecho": "Autorização ao BB para consulta às agendas de cartões (Opt-In), que pode ser feita pelo BB Digital PJ."
+    },
+    {
+     "id": "taxa_por_relacionamento",
+     "trecho": "Taxas de juros: definidas de acordo com o relacionamento da empresa com o BB."
+    },
+    {
+     "id": "antecipacao_imediata",
+     "trecho": "Principais benefícios: com a Antecipação você recebe o valor das vendas feitas com cartões de crédito imediatamente na conta corrente da sua empresa."
+    },
+    {
+     "id": "sem_garantia_adicional",
+     "trecho": "Contratação sem burocracia: pode ser realizada diretamente no BB Digital PJ e sem necessidade de garantias adicionais."
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "conta",
+   "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+   "lido_em": "2026-12-15",
+   "titulo": "Conta PJ BB: abra a conta empresa digital do seu negócio",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Para manter os compromissos, você usufrui da fopag digital, além de pagamento de tributos e fornecedores."
+    },
+    {
+     "id": "assessoria",
+     "trecho": "Desfrute de uma experiência completa com assessoria especializada em crédito, investimentos e negócios internacionais."
+    },
+    {
+     "id": "plataforma_pj",
+     "trecho": "Com o BB Digital PJ, tenha uma plataforma intuitiva e o mais completo programa de pontos do mercado."
+    },
+    {
+     "id": "pontos_programa",
+     "trecho": "Com o BB Digital PJ, tenha uma plataforma intuitiva e o mais completo programa de pontos do mercado."
+    },
+    {
+     "id": "boleto_canais",
+     "trecho": "Emissão de boletos em canais digitais ou pelo WhatsApp."
+    },
+    {
+     "id": "gestao_cobranca",
+     "trecho": "Cobrança Bancária: emissão de boletos e serviços diferenciados como negativação Serasa e gestão on-line."
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO DO BRASIL S.A.",
+   "produto": "giro",
+   "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+   "lido_em": "2026-12-15",
+   "titulo": "Microcrédito Produtivo Orientado - MPO - Portal BB",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "microcredito_orientado",
+     "trecho": "Microcrédito Produtivo Orientado"
+    },
+    {
+     "id": "iof_zero",
+     "trecho": "Alíquota zero de Imposto sobre Operações Financeiras (IOF)."
+    },
+    {
+     "id": "devolucao_encargos",
+     "trecho": "Devolução de parte dos encargos financeiros quando os pagamentos acontecem em dia."
+    },
+    {
+     "id": "carencia_primeira_parcela",
+     "trecho": "Prazo: o prazo é de 04 a 18 meses, com carência de até 45 dias."
+    }
+   ]
+  },
+  {
    "instituicao": "BANCO INTER",
    "produto": "bem",
    "fonte": "https://blog.inter.co/como-funciona-o-financiamento-de-carros/",
@@ -183,6 +295,21 @@
     {
      "id": "linha_fomento",
      "trecho": "rotativo pré-aprovado com recursos do FNE para"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO DO NORDESTE DO BRASIL S.A.",
+   "produto": "cartao",
+   "fonte": "https://www.bnb.gov.br/pt/empresas/",
+   "lido_em": "2026-12-15",
+   "titulo": "Para Empresas - Soluções financeiras e apoio ao seu negócio - Banco do Nordeste - Portal Banco do Nordeste",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "linha_fomento",
+     "trecho": "Atendimento Agências do Banco do Nordeste Unidades de Atendimento do Crediamigo Unidades de Atendimento do Agroamigo Aplicativos Soluções Digitais Seja Nosso Cliente Fale Conosco Canal de De"
     }
    ]
   },

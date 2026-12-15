@@ -36,8 +36,30 @@ PULAR = ("ignora som e vídeo, ouvidoria e política: nada disso descreve produt
 
 
 # ------------------------------------------------------------------ rede
+CIFRAS_CHROME = (
+    "TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:"
+    "ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:"
+    "ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:"
+    "ECDHE-RSA-AES128-SHA:ECDHE-RSA-AES256-SHA:AES128-GCM-SHA256:AES256-GCM-SHA384:AES128-SHA:AES256-SHA")
+
+
+def contexto_chrome():
+    """Alguns WAF olham a assinatura TLS, não só o cabeçalho. Isto imita o Chrome."""
+    c = ssl.create_default_context()
+    try:
+        c.set_ciphers(CIFRAS_CHROME)
+        c.set_alpn_protocols(["http/1.1"])
+    except Exception:
+        pass
+    return c
+
+
 def contextos():
     out = []
+    try:
+        out.append(("chrome", contexto_chrome()))
+    except Exception:
+        pass
     ca = os.path.join("ca", "ca_br.pem")
     if os.path.exists(ca):
         try:
