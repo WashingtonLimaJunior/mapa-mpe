@@ -1,0 +1,424 @@
+<title>Produtos MPE por banco</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<style>
+:root{
+  --ground:#EDF0EE; --surface:#FAFBFA; --surface-2:#E4E9E6;
+  --ink:#101B19; --ink-2:#3C4A47; --muted:#5F706B; --line:#CFD7D4; --line-2:#BCC6C2;
+  --accent:#0A6A5F;
+  --ok:#0A6A5F; --ok-bg:#D6E6E2; --ok2:#4C9C8C; --ok2-bg:#E3EFEB;
+  --neutro:#5F706B; --neutro-bg:#E4E9E6;
+  --dif:#9A6B0E; --dif-bg:#F2E6CC;
+  --mau:#9E3B1D; --mau-bg:#F0DFD8;
+  --vazio:#9AA8A4;
+  --on-accent:#FFFFFF;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --cond:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#0C1312; --surface:#121C1A; --surface-2:#1A2523;
+    --ink:#E4EBE8; --ink-2:#C2CECA; --muted:#8BA09A; --line:#24322F; --line-2:#32433F;
+    --accent:#49BCA8;
+    --ok:#49BCA8; --ok-bg:#16302C; --ok2:#2E7F72; --ok2-bg:#142825;
+    --neutro:#8BA09A; --neutro-bg:#1F2B28;
+    --dif:#D7A33F; --dif-bg:#2E2614;
+    --mau:#DE8060; --mau-bg:#2E1C15;
+    --vazio:#4A5B57;
+    --on-accent:#07100F;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#0C1312; --surface:#121C1A; --surface-2:#1A2523;
+  --ink:#E4EBE8; --ink-2:#C2CECA; --muted:#8BA09A; --line:#24322F; --line-2:#32433F;
+  --accent:#49BCA8;
+  --ok:#49BCA8; --ok-bg:#16302C; --ok2:#2E7F72; --ok2-bg:#142825;
+  --neutro:#8BA09A; --neutro-bg:#1F2B28;
+  --dif:#D7A33F; --dif-bg:#2E2614;
+  --mau:#DE8060; --mau-bg:#2E1C15;
+  --vazio:#4A5B57;
+  --on-accent:#07100F;
+}
+*{box-sizing:border-box}
+body{margin:0; background:var(--ground); color:var(--ink); font-family:var(--sans); font-size:15px; line-height:1.5; -webkit-font-smoothing:antialiased}
+.wrap{max-width:1140px; margin:0 auto; padding-inline:18px}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+
+header.top{background:var(--surface); border-bottom:1px solid var(--line)}
+.hd{padding-block:26px 20px; display:flex; flex-wrap:wrap; gap:22px 40px; align-items:flex-end}
+.hd .t{flex:1 1 340px; min-width:0}
+h1{font-family:var(--cond); font-weight:700; font-size:clamp(1.55rem,1.1rem + 1.7vw,2.2rem); letter-spacing:-.015em; margin:0 0 6px; text-wrap:balance}
+.lede{margin:0; color:var(--ink-2); font-size:14.5px; max-width:66ch}
+.lede b{font-weight:500; color:var(--ink)}
+.stats{display:flex; flex-wrap:wrap; gap:12px 26px; list-style:none; margin:0; padding:0}
+.stats li{display:flex; flex-direction:column}
+.stats b{font-family:var(--mono); font-weight:500; font-size:20px; font-variant-numeric:tabular-nums; letter-spacing:-.02em}
+.eyebrow,.stats span{font-family:var(--cond); font-weight:600; font-size:10.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--muted)}
+
+section{padding-block:30px 8px}
+section + section{border-top:1px solid var(--line)}
+h2{font-family:var(--cond); font-weight:700; font-size:20px; margin:4px 0 4px; letter-spacing:-.005em}
+.intro{margin:0 0 16px; color:var(--muted); font-size:13.5px; max-width:72ch}
+
+/* selos */
+.selos{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-bottom:6px}
+.selo{display:flex; gap:10px; align-items:flex-start}
+.marca{flex:none; width:26px; height:26px; display:grid; place-items:center; font-family:var(--mono); font-size:13px; font-weight:500; border:1px solid currentColor}
+.marca.validado{color:var(--ok); background:var(--ok-bg)}
+.marca.corroborado{color:var(--ok2); background:var(--ok2-bg)}
+.marca.conferido{color:var(--ok); background:var(--ok-bg)}
+.marca.parcial{color:var(--dif); background:var(--dif-bg)}
+.marca.contradito{color:var(--mau); background:var(--mau-bg)}
+.marca.suspeito{color:var(--mau); background:var(--mau-bg)}
+.marca.sem_fonte{color:var(--vazio); background:transparent; border-style:dashed}
+.selo b{display:block; font-family:var(--cond); font-weight:700; font-size:14px; line-height:1.2}
+.selo span{font-size:13px; color:var(--ink-2); line-height:1.35; display:block; margin-top:2px}
+.selo em{font-style:normal; font-family:var(--mono); font-size:12px; color:var(--muted)}
+
+/* matriz */
+.scroll{overflow-x:auto; border:1px solid var(--line); background:var(--surface)}
+table{border-collapse:collapse; width:100%}
+th,td{text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); vertical-align:middle}
+thead th{font-family:var(--cond); font-weight:600; font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); background:var(--surface-2); border-bottom:1px solid var(--line-2); white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--surface-2)}
+.matriz{min-width:880px}
+.matriz td.banco{font-weight:500; white-space:nowrap; max-width:270px; overflow:hidden; text-overflow:ellipsis}
+.matriz td.cel{text-align:center; padding:4px 6px; width:54px}
+.cel .marca{width:30px; height:26px; margin:0 auto}
+.matriz td.tot{font-family:var(--mono); font-variant-numeric:tabular-nums; text-align:right; white-space:nowrap}
+
+/* cartões por banco */
+.bancos{display:flex; flex-direction:column; gap:14px}
+details.banco{background:var(--surface); border:1px solid var(--line)}
+details.banco[open]{border-color:var(--line-2)}
+summary{list-style:none; cursor:pointer; padding:12px 15px; display:flex; flex-wrap:wrap; gap:6px 18px; align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary .nm{font-family:var(--cond); font-weight:700; font-size:17px; line-height:1.2}
+summary .mk{font-size:13px; color:var(--muted)}
+summary .cnt{margin-left:auto; font-family:var(--mono); font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums}
+summary .mini{display:flex; gap:3px}
+summary .mini i{width:12px; height:12px; display:block; border:1px solid currentColor}
+summary .mini i.validado{color:var(--ok); background:var(--ok-bg)}
+summary .mini i.corroborado{color:var(--ok2); background:var(--ok2-bg)}
+summary .mini i.conferido{color:var(--ok); background:var(--ok-bg)}
+summary .mini i.parcial{color:var(--dif); background:var(--dif-bg)}
+summary .mini i.contradito{color:var(--mau); background:var(--mau-bg)}
+summary .mini i.suspeito{color:var(--mau); background:var(--mau-bg)}
+summary .mini i.sem_fonte{color:var(--vazio)}
+.corpo{border-top:1px solid var(--line); padding:4px 0 10px}
+.linha{display:grid; grid-template-columns:168px 150px 1fr; gap:4px 16px; padding:11px 15px; border-bottom:1px solid var(--line)}
+.linha:last-child{border-bottom:0}
+.linha .cat{font-family:var(--cond); font-weight:700; font-size:14.5px; line-height:1.25}
+.linha .tipos{font-family:var(--mono); font-size:11px; color:var(--muted); display:block; margin-top:3px; line-height:1.35}
+.linha .val{font-family:var(--mono); font-size:15px; font-variant-numeric:tabular-nums; letter-spacing:-.01em}
+.linha .val u{text-decoration:none; color:var(--muted); font-size:11.5px; display:block}
+.linha .dir{display:flex; flex-direction:column; gap:4px; align-items:flex-start}
+.chip{display:inline-flex; align-items:center; gap:6px; font-family:var(--cond); font-weight:700; font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; padding:2px 8px; border:1px solid currentColor}
+.chip.validado{color:var(--ok); background:var(--ok-bg)}
+.chip.corroborado{color:var(--ok2); background:var(--ok2-bg)}
+.chip.conferido{color:var(--ok); background:var(--ok-bg)}
+.chip.parcial{color:var(--dif); background:var(--dif-bg)}
+.chip.contradito{color:var(--mau); background:var(--mau-bg)}
+.chip.suspeito{color:var(--mau); background:var(--mau-bg)}
+.chip.sem_fonte{color:var(--vazio); border-style:dashed}
+.provas{margin:7px 0 0; width:100%; border-collapse:collapse}
+.provas th{font-family:var(--cond); font-weight:600; font-size:9.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding:3px 8px 3px 0; border:0; background:none}
+.provas td{padding:3px 8px 3px 0; border:0; font-size:12.5px; vertical-align:top}
+.provas td.n{font-family:var(--mono); font-variant-numeric:tabular-nums; text-align:right; white-space:nowrap}
+.provas td.o{max-width:220px}
+.provas .mk{font-family:var(--mono); font-size:11px; padding:0 4px; border:1px solid currentColor}
+.provas .mk.confirmado,.provas .mk.coerente,.provas .mk.dentro_do_teto{color:var(--ok)}
+.provas .mk.corroborado,.provas .mk.corroborado_fraco{color:var(--ok2)}
+.provas .mk.acima_do_teto,.provas .mk.divergente{color:var(--mau)}
+.provas .mk.abaixo_do_registro,.provas .mk.suspeito{color:var(--dif)}
+.provas .det{color:var(--muted); font-size:11px; font-family:var(--mono)}
+.mais-provas{font-size:12px; color:var(--muted); margin:4px 0 0}
+.alerta{display:inline-flex; gap:6px; align-items:center; font-family:var(--cond); font-weight:700; font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--mau)}
+.porque{font-family:var(--serif); font-size:14px; line-height:1.4; color:var(--ink-2); margin:0}
+.fonte{font-family:var(--mono); font-size:11px; color:var(--muted)}
+.ancora{margin:0; padding:11px 15px; background:var(--surface-2); display:flex; flex-wrap:wrap; gap:4px 26px; align-items:baseline; border-top:1px solid var(--line)}
+.ancora .lab{font-family:var(--cond); font-weight:600; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.ancora .v{font-family:var(--mono); font-size:14px; font-variant-numeric:tabular-nums}
+.ancora .obs{font-size:12.5px; color:var(--muted); flex-basis:100%}
+.vazio-txt{color:var(--muted); font-style:italic; font-family:var(--serif)}
+.notas{display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:18px; margin-top:4px}
+.notas div{border-left:2px solid var(--accent); padding-left:12px}
+.notas b{display:block; font-family:var(--cond); font-weight:700; font-size:15px}
+.notas .n{font-family:var(--mono); font-size:21px; font-variant-numeric:tabular-nums; display:block; margin:2px 0}
+.notas p{margin:0; font-size:13.5px; color:var(--ink-2); line-height:1.45}
+
+/* gráfico de cobertura de prova */
+.graf{display:flex; flex-direction:column; gap:14px; margin:4px 0 8px}
+.graf .total .lab{font-family:var(--cond); font-weight:700; font-size:15px; margin-bottom:5px; display:block}
+.barra{display:flex; width:100%; height:30px; gap:2px}
+.barra.fino{height:18px}
+.barra span{display:block; min-width:3px; position:relative}
+.barra span:first-child{border-radius:3px 0 0 3px}
+.barra span:last-child{border-radius:0 3px 3px 0}
+.barra b{position:absolute; inset:0; display:grid; place-items:center; font-family:var(--mono);
+  font-size:11.5px; font-weight:500; color:var(--on-bar)}
+.sg-validado{background:var(--ok); --on-bar:var(--on-accent)}
+.sg-corroborado{background:var(--ok2); --on-bar:var(--on-accent)}
+.sg-contradito{background:var(--mau); --on-bar:var(--on-accent)}
+.sg-sem_fonte{background:var(--surface-2); --on-bar:var(--muted); border:1px solid var(--line)}
+.graf .linha-cat{display:grid; grid-template-columns:150px 1fr 112px; gap:12px; align-items:center}
+.graf .linha-cat .n{font-family:var(--mono); font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; text-align:right; white-space:nowrap}
+.graf .linha-cat .ct{font-size:13.5px}
+.legenda{display:flex; flex-wrap:wrap; gap:8px 20px; list-style:none; margin:0 0 14px; padding:0}
+.legenda li{display:flex; align-items:center; gap:7px; font-size:13px}
+.legenda i{width:12px; height:12px; display:block; flex:none}
+.legenda b{font-family:var(--mono); font-weight:500; font-variant-numeric:tabular-nums}
+.fontes-novas{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; margin-top:20px}
+.fontes-novas div{border-left:2px solid var(--ok2); padding-left:12px}
+.fontes-novas b{display:block; font-family:var(--cond); font-weight:700; font-size:15px}
+.fontes-novas p{margin:3px 0 0; font-size:13.5px; color:var(--ink-2); line-height:1.45}
+@media (max-width:620px){ .graf .linha-cat{grid-template-columns:1fr; gap:3px} .graf .linha-cat .n{text-align:left} }
+footer{border-top:1px solid var(--line); margin-top:26px; padding-block:18px 38px; color:var(--muted); font-size:12.5px}
+footer p{margin:0 0 6px; max-width:82ch}
+@media (max-width:640px){
+  .linha{grid-template-columns:1fr; gap:6px}
+  summary .cnt{margin-left:0; flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+</style>
+
+<header class="top">
+  <div class="wrap hd">
+    <div class="t">
+      <h1>Produtos MPE por banco</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <ul class="stats" id="stats"></ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <p class="eyebrow">Como ler</p>
+    <h2>Validado, corroborado ou nenhum dos dois</h2>
+    <p class="intro">Validar é outra fonte oficial publicar o mesmo objeto e o número bater. Corroborar é uma base oficial medir o mercado e o número caber na faixa. São coisas diferentes e a página não mistura as duas.</p>
+    <div class="selos" id="selos"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Cobertura de prova</p>
+    <h2>Quanto do mapa MPE tem alguém para conferir</h2>
+    <p class="intro">Cada par de banco e produto cai em um dos quatro estados. O que muda entre eles não é a qualidade do banco: é a existência de uma fonte oficial capaz de dizer alguma coisa sobre aquele número.</p>
+    <ul class="legenda" id="legenda"></ul>
+    <div class="graf" id="graf"></div>
+    <div class="fontes-novas" id="fontes-novas"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Visão geral</p>
+    <h2>Quem cobre o kit da MPE, e o que dá para conferir</h2>
+    <p class="intro">Oito produtos que uma micro ou pequena empresa usa de fato, nas 43 instituições que publicam algum deles. A última coluna conta quantos passaram no teste contra base oficial, sobre quantos o banco publica.</p>
+    <div class="scroll"><table class="matriz" id="matriz"></table></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Banco a banco</p>
+    <h2>O que cada um publica, com o preço e o selo</h2>
+    <p class="intro">Clique no banco para abrir. Cada produto mostra a faixa publicada, o selo e a tabela de conferências: o que a API diz, o que a base oficial diz, e se bate.</p>
+    <div class="bancos" id="bancos"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">O que salta</p>
+    <h2>Três coisas que a conferência mostra</h2>
+    <div class="notas" id="notas"></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p id="foot"></p>
+  <p>Recorte MPE definido por tipo regulado, não por porte declarado do cliente: o dado aberto não traz faturamento. Ficaram de fora previdência, capitalização, fundos, vendor e operações grandes de comércio exterior.</p>
+</div></footer>
+
+<script src="mpe.js"></script>
+<script>
+(function(){
+"use strict";
+var M = window.MPE || {}, B = M.bancos || [];
+var nf = new Intl.NumberFormat("pt-BR");
+var n2 = new Intl.NumberFormat("pt-BR", {minimumFractionDigits:2, maximumFractionDigits:2});
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function $(id){ return document.getElementById(id); }
+function dataBR(d){ var p = String(d || "").slice(0,10).split("-"); return p.length === 3 ? p[2]+"/"+p[1]+"/"+p[0] : ""; }
+function host(u){ try { return new URL(u).hostname.replace(/^www\d?\./, ""); } catch(e){ return u; } }
+
+var ORDEM = ["conta","maquininha","antecipa","giro","cheque","cartao","bem","caixa"];
+var CURTO = {conta:"Conta", maquininha:"Maquininha", antecipa:"Antecipação", giro:"Giro",
+             cheque:"Cheque esp.", cartao:"Cartão", bem:"Bem", caixa:"Caixa"};
+var LONGO = {conta:"Conta PJ", maquininha:"Maquininha", antecipa:"Antecipação de recebíveis",
+             giro:"Capital de giro", cheque:"Cheque especial", cartao:"Cartão empresarial",
+             bem:"Financiamento de bem", caixa:"Sobra de caixa"};
+var ESTADOS = ["validado","corroborado","contradito","sem_fonte"];
+var SELO = {
+  validado:["✓","Validado","Uma fonte oficial independente publica o mesmo objeto e o número bate: o registro de tarifas do BC por CNPJ, a mediana do que as singulares do sistema cooperativo registram, ou a faixa de juros que o BC apurou em 26 semanas."],
+  corroborado:["≈","Corroborado","Nenhuma fonte publica aquele número exato, mas uma base oficial mede o mercado e o valor cai dentro da faixa: a taxa de desconto apurada pelo BC, ou as taxas que o BNDES registra por agente financeiro."],
+  contradito:["≠","Contradito","A fonte existe e diz outra coisa. É o estado que mais interessa olhar."],
+  sem_fonte:["–","Sem fonte","Nenhuma base oficial cobre esse produto. O número vale exatamente o que o banco declarou — nem mais, nem menos."]
+};
+var VER = {confirmado:"igual", coerente:"na faixa", dentro_do_teto:"sob o teto",
+           acima_do_teto:"acima do teto", abaixo_do_registro:"fora da faixa",
+           divergente:"diverge", suspeito:"fora de escala",
+           corroborado:"na faixa do mercado", corroborado_fraco:"na borda", contradito:"fora da faixa"};
+var est = M.estados || {};
+var totPares = ESTADOS.reduce(function(a,k){ return a + (est[k] || 0); }, 0);
+
+$("lede").innerHTML = "Oito produtos de micro e pequena empresa em <b>" + B.length + " instituições</b>. " +
+  "Cada número foi submetido a toda base oficial capaz de dizer algo sobre ele — " + nf.format(M.provas_total || 0) +
+  " conferências. <b>" + (est.validado || 0) + " pares validados, " + (est.corroborado || 0) +
+  " corroborados e " + (est.contradito || 0) + " contraditos</b>; os " + (est.sem_fonte || 0) +
+  " restantes não têm fonte nenhuma com que comparar.";
+
+$("stats").innerHTML = [
+  [nf.format(est.validado || 0), "validados"],
+  [nf.format(est.corroborado || 0), "corroborados"],
+  [nf.format(est.contradito || 0), "contraditos"],
+  [nf.format(M.acima_total || 0), "tarifas acima do teto"]
+].map(function(s){ return "<li><b>" + esc(s[0]) + "</b><span>" + esc(s[1]) + "</span></li>"; }).join("");
+
+var fn = M.fontes_novas || {};
+$("foot").innerHTML = "Catálogo lido em " + esc(dataBR(M.coletado_em)) + " · conferido contra o registro de tarifas do BC, " +
+  "a distribuição de tarifa das singulares de Sicoob, Sicredi e Unicred, as 26 semanas de juros PJ do Banco Central, " +
+  "a taxa de desconto de cartões apurada pelo BC e as operações do BNDES por agente financeiro.";
+
+$("selos").innerHTML = ESTADOS.map(function(k){
+  var s = SELO[k], n = est[k] || 0;
+  return '<div class="selo"><span class="marca ' + k + '">' + s[0] + "</span><div><b>" + esc(s[1]) +
+    "</b><span>" + esc(s[2]) + "</span><em>" + nf.format(n) + " de " + totPares + " pares</em></div></div>";
+}).join("");
+
+/* ---------------- gráfico de cobertura de prova ---------------- */
+$("legenda").innerHTML = ESTADOS.map(function(k){
+  return '<li><i class="sg-' + k + '"></i>' + esc(SELO[k][1]) + " <b>" + nf.format(est[k] || 0) + "</b></li>";
+}).join("");
+
+function barra(conta, total, fino){
+  return '<div class="barra' + (fino ? " fino" : "") + '" role="img" aria-label="' +
+    esc(ESTADOS.map(function(k){ return SELO[k][1] + ": " + (conta[k] || 0); }).join(", ")) + '">' +
+    ESTADOS.filter(function(k){ return conta[k]; }).map(function(k){
+      var n = conta[k], pc = n / total * 100;
+      return '<span class="sg-' + k + '" style="width:' + pc.toFixed(2) + '%" title="' +
+        esc(SELO[k][1] + ": " + n) + '">' + (pc > 7 ? "<b>" + n + "</b>" : "") + "</span>";
+    }).join("") + "</div>";
+}
+var porCat = M.estados_por_cat || {};
+var linhas = ORDEM.map(function(c){
+  var cc = porCat[c] || {};
+  var tot = ESTADOS.reduce(function(a,k){ return a + (cc[k] || 0); }, 0);
+  return {c:c, cc:cc, tot:tot, prova:(cc.validado || 0) + (cc.corroborado || 0) + (cc.contradito || 0)};
+}).filter(function(x){ return x.tot; }).sort(function(a,b){ return (b.prova / b.tot) - (a.prova / a.tot); });
+
+$("graf").innerHTML =
+  '<div class="total"><span class="lab">Os ' + totPares + " pares de banco e produto</span>" +
+  barra(est, totPares, false) + "</div>" +
+  linhas.map(function(x){
+    return '<div class="linha-cat"><span class="ct">' + esc(LONGO[x.c]) + "</span>" +
+      barra(x.cc, x.tot, true) +
+      '<span class="n">' + x.prova + " de " + x.tot + " com fonte</span></div>";
+  }).join("");
+
+var mdr = fn.mdr || {}, bnd = fn.bndes || {};
+$("fontes-novas").innerHTML =
+  "<div><b>Taxa de desconto de cartões, do Banco Central</b><p>Régua de mercado para maquininha: " +
+  (mdr.faixas && mdr.faixas["Crédito"] ? "no crédito, metade das combinações apuradas fica entre " +
+    n2.format(mdr.faixas["Crédito"].p10) + "% e " + n2.format(mdr.faixas["Crédito"].p90) + "% da venda" : "") +
+  ". Trimestre " + esc(String(mdr.trimestre || "").slice(0,4)) + "T" + esc(String(mdr.trimestre || "").slice(4)) +
+  '. <a href="' + esc(mdr.url || "") + '" target="_blank" rel="noopener">dadosabertos.bcb.gov.br ↗</a></p></div>' +
+  "<div><b>Operações do BNDES por agente financeiro</b><p>" + nf.format(bnd.operacoes || 0) +
+  " contratos com micro e pequena empresa entre " + esc(dataBR((bnd.periodo || [])[0])) + " e " +
+  esc(dataBR((bnd.periodo || [])[1])) + ", com a taxa realmente praticada por " + (bnd.agentes || 0) +
+  ' agentes. É taxa contratada, não oferta publicada — por isso corrobora, não valida. <a href="' +
+  esc(bnd.url || "") + '" target="_blank" rel="noopener">dadosabertos.bndes.gov.br ↗</a></p></div>';
+
+/* ---------------- matriz ---------------- */
+$("matriz").innerHTML =
+  "<thead><tr><th>Instituição</th>" + ORDEM.map(function(c){ return "<th style='text-align:center'>" + esc(CURTO[c]) + "</th>"; }).join("") +
+  "<th style='text-align:right'>Com prova</th></tr></thead><tbody>" +
+  B.map(function(b){
+    return "<tr><td class='banco' title='" + esc(b.inst) + "'>" + esc(b.marca || b.inst) + "</td>" +
+      ORDEM.map(function(c){
+        var a = b.cats[c];
+        if(!a) return "<td class='cel'><span style='color:var(--vazio)'>·</span></td>";
+        return "<td class='cel' title='" + esc(a.titulo + " — " + SELO[a.estado][1]) + "'><span class='marca " +
+          a.estado + "'>" + SELO[a.estado][0] + "</span></td>";
+      }).join("") +
+      "<td class='tot'>" + ((b.validados || 0) + (b.corroborados || 0)) +
+      "<span style='color:var(--muted)'>/" + b.cobertura + "</span></td></tr>";
+  }).join("") + "</tbody>";
+
+/* ---------------- banco a banco ---------------- */
+function faixa(a){
+  if(a.max == null) return "<span class='vazio-txt'>sem preço</span>";
+  var txt = (a.min != null && a.min !== a.max) ? n2.format(a.min) + " – " + n2.format(a.max) : n2.format(a.max);
+  if(a.max === 0 && a.n_provas){
+    return "<span style='color:var(--muted);font-size:13px'>" + esc(txt) + "</span>" +
+      "<u>" + esc(a.u || "") + " declarado — o que vale são as " + nf.format(a.n_provas) + " conferências ao lado</u>";
+  }
+  return esc(txt) + "<u>" + esc(a.u || "") + (a.n > 1 ? " · " + a.n + " produtos" : "") + "</u>";
+}
+function tabelaProvas(a){
+  if(!a.provas || !a.provas.length) return "";
+  var linhas = a.provas.map(function(p){
+    var of = Array.isArray(p.of) ? n2.format(p.of[0]) + " – " + n2.format(p.of[1]) : n2.format(p.of);
+    var bc = p.bc == null ? "—" : (Array.isArray(p.bc) ? n2.format(p.bc[0]) + " – " + n2.format(p.bc[1]) : n2.format(p.bc));
+    return "<tr><td class='o'>" + esc(p.o) + (p.aprox ? " <span class='det'>(nome casado por aproximação)</span>" : "") +
+      "<br><span class='det'>" + esc(p.det) + "</span></td>" +
+      "<td class='n'>" + of + "</td><td class='n'>" + bc + "</td>" +
+      "<td class='n'><span class='mk " + esc(p.v) + "'>" + esc(VER[p.v] || p.v) + "</span></td></tr>";
+  }).join("");
+  return "<table class='provas'><thead><tr><th>O que foi conferido</th><th class='n'>Publicado</th>" +
+    "<th class='n'>Base oficial</th><th class='n'>Resultado</th></tr></thead><tbody>" + linhas + "</tbody></table>" +
+    (a.n_provas > a.provas.length ? "<p class='mais-provas'>+ " + nf.format(a.n_provas - a.provas.length) +
+      " outras conferências no mesmo produto.</p>" : "");
+}
+$("bancos").innerHTML = B.map(function(b){
+  var cats = ORDEM.filter(function(c){ return b.cats[c]; });
+  var anc = b.ancora || {};
+  return '<details class="banco"><summary><span class="nm">' + esc(b.marca || b.inst) + "</span>" +
+    (b.marca && b.marca !== b.inst ? '<span class="mk">' + esc(b.inst) + "</span>" : "") +
+    '<span class="mini">' + cats.map(function(c){ return '<i class="' + b.cats[c].estado + '"></i>'; }).join("") + "</span>" +
+    '<span class="cnt">' + ((b.validados || 0) + (b.corroborados || 0)) + " de " + b.cobertura +
+    " produtos com prova · " + nf.format(b.provas) + " conferências</span></summary>" +
+    '<div class="corpo">' + cats.map(function(c){
+      var a = b.cats[c];
+      return '<div class="linha"><div><span class="cat">' + esc(a.titulo) + "</span>" +
+        '<span class="tipos">' + esc((a.tipos || []).join(" · ").toLowerCase().replace(/_/g, " ") || "—") + "</span>" +
+        (a.micro ? "<span class='tipos' style='color:var(--ok)'>inclui microcrédito produtivo orientado</span>" : "") + "</div>" +
+        '<div class="val">' + faixa(a) + "</div>" +
+        '<div class="dir"><span class="chip ' + a.estado + '">' + SELO[a.estado][0] + " " + esc(SELO[a.estado][1]) + "</span>" +
+        '<p class="porque">' + esc(a.porque) + "</p>" +
+        (a.acima ? "<span class='alerta'>⚠ " + a.acima + " tarifa(s) acima do teto registrado no BC</span>" : "") +
+        tabelaProvas(a) +
+        '<span class="fonte">' + (a.respondeu ? "endpoint respondeu na revalidação" : "endpoint não respondeu em 13/12") +
+        " · <a href='" + esc(a.fonte) + "' target='_blank' rel='noopener'>" + esc(host(a.fonte)) + " ↗</a></span></div></div>";
+    }).join("") + "</div>" +
+    (anc.boleto || anc.folha ?
+      '<p class="ancora"><span class="lab">registro de tarifas do BC</span>' +
+      (anc.boleto ? '<span class="v">boleto R$ ' + n2.format(anc.boleto[0]) + "</span>" : "") +
+      (anc.folha ? '<span class="v">folha R$ ' + n2.format(anc.folha[0]) + "</span>" : "") +
+      '<span class="obs">Entrada de título e pagamento de funcionários, o maior custo fixo de quem fatura pouco.</span></p>'
+      : '<p class="ancora"><span class="obs">Sem tarifa registrada no BC sob este CNPJ: em cooperativa o registro fica na singular, e instituição de pagamento não registra tarifa.</span></p>') +
+    "</details>";
+}).join("");
+
+/* ---------------- notas ---------------- */
+var micro = B.filter(function(b){ return Object.keys(b.cats).some(function(c){ return b.cats[c].micro; }); }).length;
+$("notas").innerHTML = [
+  {b:"A maquininha saiu do escuro", n:((porCat.maquininha || {}).corroborado || 0) + " de 13",
+   p:"A régua de taxa de desconto do BC cobriu o produto que não tinha fonte nenhuma — e pegou os extremos: Itaú publica 80% no débito, Getnet 33%, Sicredi 0,1%, e a Cielo publica mínimo maior que o máximo."},
+  {b:"Tarifa acima do que o próprio banco registrou", n:nf.format(M.acima_total || 0) + " casos",
+   p:"A API cobra mais que o teto registrado no Banco Central. Pode ser tabela nova ainda não registrada — mas é a divergência que mais interessa a quem paga."},
+  {b:"O que sobra é limite da base", n:(est.sem_fonte || 0) + " de " + totPares,
+   p:"Cartão PJ e CDB não têm fonte oficial alguma além da API do próprio banco: o BC não apura anuidade de cartão PJ nem remuneração de CDB por emissor. Nenhum método resolve isso."}
+].map(function(x){ return "<div><b>" + esc(x.b) + '</b><span class="n">' + esc(x.n) + "</span><p>" + esc(x.p) + "</p></div>"; }).join("");
+})();
+</script>

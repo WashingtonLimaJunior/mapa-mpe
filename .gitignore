@@ -1,0 +1,12 @@
+# dado cru da coleta: 58 MB, refeito pelo pipeline
+dados/
+__pycache__/
+*.pyc
+
+# bundles dos outros artefatos
+mapa.js
+dash.js
+
+# insumos locais
+juros_bc.csv
+ca/
