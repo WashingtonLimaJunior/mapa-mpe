@@ -71,6 +71,7 @@ h2{font-family:var(--cond); font-weight:700; font-size:20px; margin:4px 0 4px; l
 .marca.corroborado{color:var(--ok2); background:var(--ok2-bg)}
 .marca.conferido{color:var(--ok); background:var(--ok-bg)}
 .marca.parcial{color:var(--dif); background:var(--dif-bg)}
+.sg-parcial{background:var(--dif); --on-bar:var(--on-accent)}
 .marca.contradito{color:var(--mau); background:var(--mau-bg)}
 .marca.suspeito{color:var(--mau); background:var(--mau-bg)}
 .marca.sem_fonte{color:var(--vazio); background:transparent; border-style:dashed}
@@ -258,10 +259,11 @@ var CURTO = {conta:"Conta", maquininha:"Maquininha", antecipa:"Antecipação", g
 var LONGO = {conta:"Conta PJ", maquininha:"Maquininha", antecipa:"Antecipação de recebíveis",
              giro:"Capital de giro", cheque:"Cheque especial", cartao:"Cartão empresarial",
              bem:"Financiamento de bem", caixa:"Sobra de caixa"};
-var ESTADOS = ["validado","corroborado","contradito","sem_fonte"];
+var ESTADOS = ["validado","corroborado","parcial","contradito","sem_fonte"];
 var SELO = {
   validado:["✓","Validado","Uma fonte oficial independente publica o mesmo objeto e o número bate: o registro de tarifas do BC por CNPJ, a mediana do que as singulares do sistema cooperativo registram, ou a faixa de juros que o BC apurou em 26 semanas."],
   corroborado:["≈","Corroborado","Nenhuma fonte publica aquele número exato, mas uma base oficial mede o mercado e o valor cai dentro da faixa: a taxa de desconto apurada pelo BC, ou as taxas que o BNDES registra por agente financeiro."],
+  parcial:["~","Parcial","Há segunda fonte, e parte dos números bate e parte não. Serve para orientar, não para decidir."],
   contradito:["≠","Contradito","A fonte existe e diz outra coisa. É o estado que mais interessa olhar."],
   sem_fonte:["–","Sem fonte","Nenhuma base oficial cobre esse produto. O número vale exatamente o que o banco declarou — nem mais, nem menos."]
 };
@@ -281,6 +283,7 @@ $("lede").innerHTML = "Oito produtos de micro e pequena empresa em <b>" + B.leng
 $("stats").innerHTML = [
   [nf.format(est.validado || 0), "validados"],
   [nf.format(est.corroborado || 0), "corroborados"],
+  [nf.format(est.parcial || 0), "parciais"],
   [nf.format(est.contradito || 0), "contraditos"],
   [nf.format(M.acima_total || 0), "tarifas acima do teto"]
 ].map(function(s){ return "<li><b>" + esc(s[0]) + "</b><span>" + esc(s[1]) + "</span></li>"; }).join("");
