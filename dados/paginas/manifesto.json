@@ -1,0 +1,16 @@
+{
+ "paginas": {
+  "banco-bradesco-s-a-cheque": {
+   "instituicao": "Banco Bradesco S.A.",
+   "produto": "cheque",
+   "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+   "titulo": "Cheque Empresarial Bradesco | Limites em Conta-Corrente | Bradesco",
+   "hash": "4d65e0722db4",
+   "caracteres": 2893,
+   "lido_em": "2026-12-15",
+   "arquivo": "dados\\paginas\\banco-bradesco-s-a-cheque.txt",
+   "hash_anterior": null,
+   "mudou": false
+  }
+ }
+}

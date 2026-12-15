@@ -254,6 +254,30 @@
         "Banco Safra"
       ],
       "nota": "O campo leva a canais de atendimento, poupança PF ou página de open banking, não ao produto."
+    },
+    {
+      "tipo": "URL de produto PJ aponta para página de pessoa física",
+      "instituicoes": [
+        "Banco Bradesco"
+      ],
+      "exemplo": "https://banco.bradesco/html/classic/produtos-servicos/tipos-de-conta/index.shtm",
+      "nota": "O termo da conta PJ leva a uma página de contas de pessoa física: universitários, INSS, Disney."
+    },
+    {
+      "tipo": "URL truncada na origem",
+      "instituicoes": [
+        "Banco Bradesco"
+      ],
+      "exemplo": "…/cartoes/conheca-os-cartoes/credito-b",
+      "nota": "O endereço publicado está cortado e abre página vazia."
+    },
+    {
+      "tipo": "404 confirmado no navegador",
+      "instituicoes": [
+        "Banco do Nordeste"
+      ],
+      "exemplo": "https://www.bnb.gov.br/pt/empresas/emprestimos/cartao-empresarial",
+      "nota": "A página responde 'Ops! Não encontramos a página'."
     }
   ],
   "mecanismos_observados": [
@@ -397,30 +421,135 @@
           "trecho": "tenha até 40 dias para pagar a fatura"
         }
       ]
+    },
+    {
+      "instituicao": "Banco Bradesco S.A.",
+      "produto": "cheque",
+      "subproduto": "Cheque Empresarial",
+      "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "juros_carencia_limite",
+          "trecho": "Até 5 dias sem juros"
+        },
+        {
+          "id": "encargo_sobre_uso",
+          "trecho": "Encargo somente sobre o valor usado"
+        },
+        {
+          "id": "data_encargo_escolhida",
+          "trecho": "Escolha a data de pagamento dos encargos"
+        },
+        {
+          "id": "validade_limite",
+          "trecho": "Limite com prazo de 60 dias de validade"
+        },
+        {
+          "id": "limite_recomposto",
+          "trecho": "Limite de crédito rotativo disponível em conta-corrente"
+        },
+        {
+          "id": "contratacao_digital_produto",
+          "trecho": "nas agências do Bradesco, bem como pelo app PJ"
+        }
+      ]
+    },
+    {
+      "instituicao": "Banco Bradesco S.A.",
+      "produto": "giro",
+      "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "carencia_primeira_parcela",
+          "trecho": "Pague a 1ª parcela em até 90 dias"
+        },
+        {
+          "id": "taxa_por_garantia",
+          "trecho": "Taxas diferenciadas, de acordo com a garantia da operação"
+        }
+      ]
+    },
+    {
+      "instituicao": "Banco Bradesco S.A.",
+      "produto": "antecipa",
+      "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/antecipacao-de-recebiveis.shtm",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "antecipacao_imediata",
+          "trecho": "Valor depositado em conta no mesmo dia"
+        },
+        {
+          "id": "sem_garantia_adicional",
+          "trecho": "Desconto de Duplicatas. Sem gar[antia]"
+        }
+      ]
+    },
+    {
+      "instituicao": "Caixa Econômica Federal",
+      "produto": "cheque",
+      "subproduto": "Cheque Empresa",
+      "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/cheque-empresa/Paginas/default.aspx",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "juros_dias_uteis",
+          "trecho": "não cobra juros de utilização referentes a fins de semana e feriados"
+        },
+        {
+          "id": "limite_recomposto",
+          "trecho": "linha de crédito fica disponível na conta corrente para ser utilizado"
+        }
+      ]
+    },
+    {
+      "instituicao": "Caixa Econômica Federal",
+      "produto": "giro",
+      "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "aluguel_zero",
+          "trecho": "azulzinha, a maquininha da CAIXA. Aluguel zero e taxas reduzidas"
+        },
+        {
+          "id": "gerente_dedicado",
+          "trecho": "Confira nossas condições especiais com o seu Gerente PJ CAIXA"
+        }
+      ]
+    },
+    {
+      "instituicao": "Banco Inter",
+      "produto": "conta",
+      "fonte": "https://inter.co/tarifas/",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "isencao_por_cesta",
+          "trecho": "Conta digital gratuita"
+        }
+      ]
     }
   ],
   "bloqueios_de_dominio": {
     "nota": "A extensão do navegador pede permissão por domínio. Sem ela, a navegação é recusada e a varredura para.",
     "liberados_na_sessao": [
       "bb.com.br",
-      "www45.bb.com.br",
-      "sicredi.com.br"
+      "caixa.gov.br",
+      "banco.bradesco",
+      "inter.co",
+      "bnb.gov.br"
     ],
     "recusados": [
-      "banco.bradesco"
+      "sicredi.com.br",
+      "banrisul.com.br"
     ],
     "pendentes": [
-      "caixa.gov.br",
-      "banrisul.com.br",
-      "bnb.gov.br",
-      "inter.co",
       "sicoobcard.com.br",
       "santander.com.br",
-      "safra.com.br",
-      "bancomercantil.com.br",
-      "bancobv.com.br",
-      "sofisa.com.br",
-      "sisprimedobrasil.com.br"
+      "bancobv.com.br"
     ]
   }
 }

@@ -1,5 +1,7 @@
 # dado cru da coleta: 58 MB, refeito pelo pipeline
 dados/
+!dados/paginas/
+!dados/paginas/**
 __pycache__/
 *.pyc
 

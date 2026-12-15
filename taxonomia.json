@@ -1512,6 +1512,101 @@
         "emissor"
       ],
       "evidencia_max": "declarado"
+    },
+    {
+      "id": "juros_dias_uteis",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Juros só em dia útil de uso",
+      "mecanismo": "O limite usado em fim de semana ou feriado não gera juros.",
+      "resolve": "Quem usa o limite de sexta a segunda paga menos do que a conta de calendário sugeriria.",
+      "produtos": [
+        "cheque",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "encargo_sobre_uso",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Encargo só sobre o valor usado",
+      "mecanismo": "A empresa paga pelo que sacou do limite, não pelo limite contratado.",
+      "resolve": "Ter limite parado não custa nada; só usar custa.",
+      "produtos": [
+        "cheque",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "data_encargo_escolhida",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Data de pagamento do encargo à escolha",
+      "mecanismo": "A empresa escolhe o dia em que os encargos do limite são debitados.",
+      "resolve": "Alinha a cobrança ao dia em que o dinheiro costuma entrar.",
+      "produtos": [
+        "cheque"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "validade_limite",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Limite com prazo de validade",
+      "mecanismo": "O limite vale por um período declarado e precisa ser renovado.",
+      "resolve": "Obriga a renegociar de tempos em tempos — pode subir ou sumir.",
+      "produtos": [
+        "cheque",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "taxa_por_garantia",
+      "familia": "custo",
+      "familia_rotulo": "Custo que cai com uso",
+      "rotulo": "Taxa conforme a garantia dada",
+      "mecanismo": "A taxa final depende do tipo de garantia que a empresa oferece.",
+      "resolve": "Dar recebível ou bem em garantia vira desconto no juro.",
+      "produtos": [
+        "giro",
+        "bem",
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "aluguel_zero",
+      "familia": "custo",
+      "familia_rotulo": "Custo que cai com uso",
+      "rotulo": "Maquininha sem aluguel",
+      "mecanismo": "O equipamento não tem mensalidade.",
+      "resolve": "Tira o custo fixo de quem vende pouco ou sazonalmente.",
+      "produtos": [
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
     }
   ]
 }
