@@ -18,9 +18,13 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 </style>
 <style>
 .mks{margin-bottom:4px}
+.leg .sl{margin-left:14px;opacity:.55;font-size:11px}
 .mks button{background:#f1c4a3;color:#1a0d0a;border-color:#f1c4a3;font-weight:700}
 .mks button.limpa{background:none;color:#f1c4a3;font-weight:400}
 .mks button b{opacity:.65;margin-left:2px}
+.mks button .pp{font-variant-numeric:tabular-nums;opacity:.75;font-weight:400}
+#sb .mkb{width:100%;text-align:left;margin-top:10px}
+#sb .mkb span:first-child{font-weight:700}
 #res .row .mk{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#f1c4a3}
 #res .row[aria-pressed="true"]{outline:1px solid #f1c4a3}
 .selo{display:inline-block;font-size:12px;letter-spacing:.05em;text-transform:uppercase;
@@ -96,7 +100,7 @@ table{border-collapse:collapse;width:100%}th,td{padding:8px 6px 8px 0;border-bot
 .db h3{margin:18px 0 4px;font-size:19px}.db p{margin:6px 0;max-width:66ch}.db a{color:var(--ink)}
 #drop{display:block;padding:18px;border:1px dashed var(--dim);border-radius:3px;margin:10px 0;cursor:pointer}#drop input{display:block;margin-top:10px;max-width:100%}
 </style>
-<footer><div class="leg mono"><span>melhor do mercado</span><i id="ramp"></i><span>pior do mercado</span></div>
+<footer><div class="leg mono"><span>melhor do mercado</span><i id="ramp"></i><span>pior do mercado</span><span class="sl">✓ validado · ≈ corroborado · ≠ contradito · – sem fonte</span></div>
 <div class="chips mks" id="marcados" role="group" aria-label="Instituições marcadas" style="display:none"></div>
 <div class="chips" id="chips" role="group" aria-label="Filtrar por bloco"></div>
 <div class="tabs" role="tablist" aria-label="Formação" id="tabs"></div></footer>
@@ -229,9 +233,42 @@ bancos:{n:'Bancos',title:()=>{const n=new Set(vis.map(t=>t.o)).size;return n+(n=
 regua:{n:'Régua',flat:1,title:'Régua de posições',sub:()=>'Cada tijolo é uma instituição na sua posição dentro do produto. O traço claro marca a mediana do mercado.',make(v){
  const F=free(),pw=F.r-F.l-(wide()?64:32),U=40,w=pw/U,bins=floor(pw/(wide()?12:7)),X=a=>-w/2+clamp(a,0,1)*w,bw=w/bins,g=mods.map(m=>({m,it:m.it.filter(t=>v.includes(t))})).filter(x=>x.it.length);
  const B=g.map(s=>{const b=new Map();for(const t of s.it){const k=clamp(floor((X(t.sc)+w/2)/bw),0,bins-1);b.has(k)||b.set(k,[]);b.get(k).push(t)}return b}),mc=max(1,...B.flatMap(b=>[...b.values()].map(x=>x.length))),Lh=wide()?3.1:3.2,tl=Lh-.85,bh=min(bw*1.25,tl/mc);let y=0;const yt=.9;
- g.forEach((s,i)=>{const base=-yt-(i+1)*Lh+.2;for(const[k,l]of B[i])l.forEach((t,j)=>pose(t,-w/2+(k+.5)*bw,base+(j+.5)*bh,0,1,0,0,0,1,0,bw*.86,bh*.86));cage.push(-w/2,base-.04,0,...CR,.35,w/2,base-.04,0,...CR,.35);const mx=X(.5);cage.push(mx,base-.04,.01,...CR,.95,mx,base+tl*.9,.01,...CR,.95);labels.push({p:[-w/2,base+Lh-.5,0],l:1,h:`<b>${esc(s.m.name)}</b>`},{p:[w/2,base+Lh-.5,0],rt:1,h:`<span class="mono">mediana ${f2(median(s.it.map(t=>t.am)))}%</span>`})});
+ g.forEach((s,i)=>{const base=-yt-(i+1)*Lh+.2;for(const[k,l]of B[i]){const ls=marks.size?[...l].sort((a,b)=>(a.dim?0:1)-(b.dim?0:1)):l;ls.forEach((t,j)=>pose(t,-w/2+(k+.5)*bw,base+(j+.5)*bh,0,1,0,0,0,1,0,bw*.86,bh*.86))}cage.push(-w/2,base-.04,0,...CR,.35,w/2,base-.04,0,...CR,.35);const mx=X(.5);cage.push(mx,base-.04,.01,...CR,.95,mx,base+tl*.9,.01,...CR,.95);labels.push({p:[-w/2,base+Lh-.5,0],l:1,h:`<b>${esc(s.m.name)}</b>`},{p:[w/2,base+Lh-.5,0],rt:1,h:`<span class="mono">mediana ${f2(median(s.it.map(t=>t.am)))}%</span>`})});
  const bot=-yt-g.length*Lh;for(const [a,nm] of[[0,'melhor'],[.25,'25%'],[.5,'mediana'],[.75,'75%'],[1,'pior']]){cage.push(X(a),-.6,-.02,...CR,.14,X(a),bot,-.02,...CR,.14);labels.push({p:[X(a),-.3,0],c:1,h:`<span class="mono">${nm}</span>`,pin:1})}
  return{hw:w/2+.4,top:0,bot:bot-.3}}},
+trilhos:{n:'Trilhos',flat:1,title:'Trilho por produto',sub:()=>marks.size?'Um trilho por produto. A carta acesa é a marcada: dá para varrer de cima a baixo e ver em quais produtos ela está do lado bom.':'Um trilho por produto, da melhor posição do mercado à pior. Marque uma instituição na lupa para achá-la em todos eles.',make(v){
+ const F=free(),pw=F.r-F.l-(wide()?64:32),U=40,w=pw/U,X=a=>-w/2+clamp(a,0,1)*w;
+ const g=new Map();for(const t of v){g.has(t.tb)||g.set(t.tb,[]);g.get(t.tb).push(t)}
+ const G2=[...g.values()].sort((a,b)=>b.length-a.length);
+ const cw=min(.46,w/52),bh=cw*1.25,Lh=bh*2.8,bins=max(10,floor(w/(cw*1.06)));
+ G2.forEach((l,i)=>{const base=-(i+1)*Lh,B=new Map();
+  for(const t of l){const k=clamp(floor(t.sc*bins),0,bins-1);B.has(k)||B.set(k,[]);B.get(k).push(t)}
+  for(const[k,arr]of B){const ls=marks.size?[...arr].sort((a,b)=>(a.dim?0:1)-(b.dim?0:1)):arr;
+   ls.forEach((t,j)=>pose(t,-w/2+(k+.5)*(w/bins),base+j*bh*.5,0,1,0,0,0,1,0,cw,bh))}
+  cage.push(-w/2,base-bh*.7,0,...CR,.26,w/2,base-bh*.7,0,...CR,.26);
+  cage.push(X(.5),base-bh*.7,.01,...CR,.7,X(.5),base+bh*.8,.01,...CR,.7);
+  const mk=marks.size?l.filter(t=>!t.dim):[];
+  labels.push({p:[-w/2,base+bh*2.05,0],l:1,h:`<b>${esc(l[0].nome||l[0].tp)}</b><span class="mono">${l.length} inst.${mk.length?' · '+mk.map(t=>t.rank+'º').join(' e '):''}</span>`})});
+ for(const[a,nm]of[[0,'melhor'],[.5,'mediana'],[1,'pior']])labels.push({p:[X(a),.5,0],c:1,h:`<span class="mono">${nm}</span>`,pin:1});
+ return{hw:w/2+.4,top:1.1,bot:-(G2.length+.6)*Lh}}},
+confronto:{n:'Confronto',flat:1,title:()=>marks.size?[...marks].map(i=>insts[i].name).join('  ×  '):'Confronto',
+ sub:()=>marks.size?'Só os produtos que as marcadas publicam. Os riscos finos são as outras instituições; a carta é a marcada, na posição dela.':'Marque uma, duas ou três instituições na lupa. Aqui cada produto delas aparece contra o mercado inteiro.',make(v){
+ const F=free(),pw=F.r-F.l-(wide()?64:32),U=40,w=pw/U,X=a=>-w/2+clamp(a,0,1)*w;
+ if(!marks.size)return{hw:w/2+.4,top:1,bot:-2};
+ const g=new Map();for(const t of v){if(t.dim)continue;g.has(t.tb)||g.set(t.tb,[]);g.get(t.tb).push(t)}
+ const todos=new Map();for(const t of v){todos.has(t.tb)||todos.set(t.tb,[]);todos.get(t.tb).push(t)}
+ const G2=[...g.entries()].sort((a,b)=>{const d=(x)=>x[1].length>1?max(...x[1].map(t=>t.sc))-min(...x[1].map(t=>t.sc)):-1;return d(b)-d(a)||a[1][0].sc-b[1][0].sc});
+ const cw=min(.62,w/34),bh=cw*1.25,Lh=bh*3.1;
+ G2.forEach(([tb,l],i)=>{const base=-(i+1)*Lh,mercado=todos.get(tb)||[];
+  for(const t of mercado)cage.push(X(t.sc),base-bh*.55,0,...CR,.22,X(t.sc),base-bh*.2,0,...CR,.22);
+  cage.push(-w/2,base-bh*.62,0,...CR,.2,w/2,base-bh*.62,0,...CR,.2);
+  cage.push(X(.5),base-bh*.7,.01,...CR,.7,X(.5),base+bh*.9,.01,...CR,.7);
+  const s=[...l].sort((a,b)=>a.sc-b.sc);
+  if(s.length>1)cage.push(X(s[0].sc),base,.02,...CR,.5,X(s[s.length-1].sc),base,.02,...CR,.5);
+  s.forEach((t,j)=>pose(t,X(t.sc),base+(j%2?bh*.34:0),0,1,0,0,0,1,0,cw,bh));
+  labels.push({p:[-w/2,base+bh*2.35,0],l:1,h:`<b>${esc(l[0].nome||l[0].tp)}</b><span class="mono">${s.map(t=>t.o.name.split(' ')[0]+' '+t.rank+'º/'+t.n).join('  ·  ')}</span>`})});
+ for(const[a,nm]of[[0,'melhor'],[.5,'mediana'],[1,'pior']])labels.push({p:[X(a),.5,0],c:1,h:`<span class="mono">${nm}</span>`,pin:1});
+ return{hw:w/2+.4,top:1.1,bot:-(G2.length+.6)*Lh}}},
 parede:{n:'Parede',flat:1,title:'Parede aberta',sub:()=>'Todas as cartas lado a lado, da melhor para a pior posição. Arraste, aproxime e toque.',make(v){
  const F=free(),pw=F.r-F.l-(wide()?64:32),cw=wide()?84:66,c=max(3,floor(pw/cw)),u=1.1,w=c*u;let y=0;for(const m of mods){const l=m.it.filter(t=>v.includes(t));if(!l.length)continue;labels.push({p:[-w/2,y-.25,0],l:1,h:`<b>${esc(m.name)}</b>`});y-=.62;l.forEach((t,i)=>pose(t,-w/2+(i%c+.5)*u,y-(floor(i/c)+.5)*1.36,0,1,0,0,0,1,0,1,1.25));y-=ceil(l.length/c)*1.36+.25}return{hw:w/2+.15,top:.2,bot:y}}}};
 // ---------- estado da câmera e transição
@@ -240,10 +277,16 @@ items.forEach(seed);function seed(t){const r=rnd(t.id*7919+17);for(let i=0;i<3;i
 function fit(){FR=free();const w=W(),h=H(),fw=(FR.r-FR.l)/w,fh=max(60,FR.b-FR.t)/h,as=w/h;G.cx=(FR.l+FR.r)/w-1;G.cy=1-(FR.t+FR.b)/h;
  if(V.flat){G.d=V.hw/(T2*as*fw);const hv=G.d*G.z*T2*fh;G.y=V.top-V.bot<=2*hv?(V.top-hv):clamp(G.y,V.bot+hv,V.top-hv);const xv=G.d*G.z*T2*as*fw,m=max(0,V.hw-xv);G.x=clamp(G.x,-m,m)}
  else{G.d=max(V.hh/(T2*fh),V.hw/(T2*as*fw))+V.dz;G.x=V.bx||0;G.y=V.by||0;G.tz=V.bz||0}}
-function build(anim=true,keep){vis=items.filter(t=>(!picked.size||picked.has(t.mi))&&(!marks.size||marks.has(t.o.idx)));labels=[];cage=[];for(const t of items)t.to=null;
+function build(anim=true,keep){vis=items.filter(t=>!picked.size||picked.has(t.mi));for(const t of items)t.dim=marks.size&&!marks.has(t.o.idx);labels=[];cage=[];for(const t of items)t.to=null;
  const D=VIEWS[view];V=D.make(vis);V.flat=D.flat;document.body.classList.toggle('flat',!!D.flat);if(!D.flat&&vis.length){const ct=cos(V.th),st=sin(V.th),cp=cos(V.ph),sp=sin(V.ph),R=[ct,0,-st],U=[-st*sp,cp,-ct*sp],b=[1e9,-1e9,1e9,-1e9];for(const t of vis)for(let i=0;i<8;i++){let p=t.to.p;const a=i*TAU/8;if(t.to.c)p=roty(p,sin(a),cos(a),...t.to.c);p=rz(p,t.to.tilt);const x=p[0]*R[0]+p[2]*R[2],y=p[0]*U[0]+p[1]*U[1]+p[2]*U[2];b[0]=min(b[0],x);b[1]=max(b[1],x);b[2]=min(b[2],y);b[3]=max(b[3],y)}const x=(b[0]+b[1])/2,y=(b[2]+b[3])/2;V.hw=max(1.2,(b[1]-b[0])/2*1.04+.3);V.hh=max(1.2,(b[3]-b[2])/2*1.04+.45);V.bx=R[0]*x+U[0]*y;V.by=U[1]*y;V.bz=R[2]*x+U[2]*y}else V.bz=0;G.tz=V.bz;if(!keep){G.z=1;G.th=V.th||0;G.ph=V.ph||0;while(cam.th-G.th>PI)cam.th-=TAU;while(cam.th-G.th<-PI)cam.th+=TAU;G.y=V.flat?1e9:0;G.x=0}
  for(const t of items)t.fr={p:[...t.cur.p],r:[...t.cur.r],u:[...t.cur.u],l:t.cur.l};t0=anim?performance.now():-1e9;
- const val=x=>typeof x=='function'?x(vis):x;$('title').textContent=val(D.title);$('sub').textContent=vis.length?val(D.sub):'Nenhum produto neste filtro.';
+ const val=x=>typeof x=='function'?x(vis):x;
+ if(marks.size&&view!=='confronto'){const ms=[...marks].map(i=>insts[i]);
+  $('title').textContent=ms.map(o=>o.name).join(' · ');
+  $('sub').textContent=ms.map(o=>{const l=o.it.filter(t=>!picked.size||picked.has(t.mi));if(!l.length)return `${o.name}: nada neste filtro`;
+   const p=round(l.reduce((a,t)=>a+t.sc,0)/l.length*100),top=l.filter(t=>t.sc<=.34).length,v=l.filter(t=>t.sel===1).length;
+   return `${o.name}: ${l.length} produtos · posição média ${p}% do mercado · ${top} no terço de cima · ${v} com número validado`}).join('  —  ');}
+ else{$('title').textContent=val(D.title);$('sub').textContent=vis.length?val(D.sub):'Nenhum produto neste filtro.';}
  for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.v===view);mkLabels();fit()}
 const LB=$('labels');function mkLabels(){LB.innerHTML=labels.map(l=>`<div style="opacity:0">${l.h}</div>`).join('');labels.forEach((l,i)=>{l.e=LB.children[i];l.w=l.e.offsetWidth;l.ht=l.e.offsetHeight})}
 // ---------- matemática da câmera
@@ -266,7 +309,7 @@ function step(dt){const k=calm?1:1-exp(-dt*6);if(spinOn&&!sel)spin+=dt;if(V.auto
   const f=t.fr,b=sin(PI*e)*(V.flat?2.5:4),hw=to?to.w/2:.1,hh=to?to.h/2:.1;
   for(let i=0;i<3;i++){c.p[i]=f.p[i]+(p[i]-f.p[i])*e+t.j[i]*b;c.r[i]=f.r[i]+(r[i]*hw-f.r[i])*e;c.u[i]=f.u[i]+(u[i]*hh-f.u[i])*e}
   t.lt=(t.lt??1)+(l-(t.lt??1))*(calm?1:min(1,dt*8));c.l=to?max(f.l,e)*t.lt:f.l*(1-e);
-  inst[o]=c.p[0];inst[o+1]=c.p[1];inst[o+2]=c.p[2];inst[o+3]=c.r[0];inst[o+4]=c.r[1];inst[o+5]=c.r[2];inst[o+6]=c.u[0];inst[o+7]=c.u[1];inst[o+8]=c.u[2];inst[o+9]=t.id%atlas.c;inst[o+10]=floor(t.id/atlas.c);inst[o+11]=c.l*(t===hov?1.25:1);o+=ST}
+  inst[o]=c.p[0];inst[o+1]=c.p[1];inst[o+2]=c.p[2];inst[o+3]=c.r[0];inst[o+4]=c.r[1];inst[o+5]=c.r[2];inst[o+6]=c.u[0];inst[o+7]=c.u[1];inst[o+8]=c.u[2];inst[o+9]=t.id%atlas.c;inst[o+10]=floor(t.id/atlas.c);inst[o+11]=c.l*(t===hov?1.25:1)*(t.dim?.16:1);o+=ST}
 }
 function draw(){const fade=DUR?clamp((now-t0-DUR*.6)/600,0,1):1,d=cam.d*cam.z,rad=V.rad||5;
  gl.viewport(0,0,cv.width,cv.height);gl.clearColor(.027,.02,.016,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.depthMask(true);
@@ -306,14 +349,14 @@ function select(t){sel=t;document.body.classList.toggle('sel',!!t);hov=null;tip(
   <p class="q">${esc(pr&&pr.p?pr.p:SEXP[t.sel])}</p>${prov}
   ${ben}
   <h3>Fonte</h3><p class="q mono"><a href="${esc(t.fonte)}" target="_blank" rel="noopener">${esc((t.fonte||'').replace(/^https?:\/\//,'').split('/')[0])} ↗</a><br>lido em ${esc(t.data)}</p>
-  <h3>${t.o.it.length>1?`Os ${t.o.it.length} produtos desta instituição`:'Único produto desta instituição'}</h3><p class="q mono">barra: posição dentro do produto; traço: mediana</p>`+t.o.it.map(x=>`<button class="row" data-i="${x.id}" aria-current="${x===t}"><span>${esc(x.nome||x.tp)}</span><span class="n">${f2(x.am)} ${esc(x.us)}</span><em><u style="left:50%"></u><i style="left:${clamp(x.sc*100,1.5,98)}%"></i></em></button>`).join('')+`<p class="q">Use a lupa para marcar esta instituição e deixar só as cartas dela na cena.</p>`}
+  <h3>${t.o.it.length>1?`Os ${t.o.it.length} produtos desta instituição`:'Único produto desta instituição'}</h3><p class="q mono">barra: posição dentro do produto; traço: mediana</p>`+t.o.it.map(x=>`<button class="row" data-i="${x.id}" aria-current="${x===t}"><span>${esc(x.nome||x.tp)}</span><span class="n">${f2(x.am)} ${esc(x.us)}</span><em><u style="left:50%"></u><i style="left:${clamp(x.sc*100,1.5,98)}%"></i></em></button>`).join('')+`<button class="row mkb" data-mk="${t.o.idx}"><span>${marks.has(t.o.idx)?'Tirar a marcação de':'Marcar'} ${esc(t.o.name)}</span><span class="q">acende as cartas dela no meio do mercado</span></button>`}
  fit()}
-$('sb').onclick=e=>{const b=e.target.closest('[data-i]');if(b)select(items[b.dataset.i])};$('close').onclick=()=>select(null);
+$('sb').onclick=e=>{const m=e.target.closest('[data-mk]');if(m){marcar(+m.dataset.mk);select(sel);return}const b=e.target.closest('[data-i]');if(b)select(items[b.dataset.i])};$('close').onclick=()=>select(null);
 addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='Escape')select(null);const ks=Object.keys(VIEWS);if(e.key==='ArrowRight'||e.key==='ArrowLeft')go(ks[(ks.indexOf(view)+(e.key==='ArrowRight'?1:ks.length-1))%ks.length])});
 // ---------- controles
 function go(v){if(!VIEWS[v])return;if(sel)select(null);view=v;build();try{history.replaceState(null,'','#'+v)}catch{}}
 $('tabs').innerHTML=Object.entries(VIEWS).map(([k,v])=>`<button role="tab" data-v="${k}">${v.n}</button>`).join('');$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){tour(false);go(b.dataset.v)}};
-function marcados(){const el=$('marcados');if(!el)return;el.innerHTML=marks.size?[...marks].map(i=>`<button data-un="${i}" title="tirar da marcação">${esc(insts[i].name)} <b>✕</b></button>`).join('')+`<button data-un="-1" class="limpa">limpar</button>`:'';el.style.display=marks.size?'flex':'none'}
+function marcados(){const el=$('marcados');if(!el)return;el.innerHTML=marks.size?[...marks].map(i=>{const o=insts[i],p=o.it.length?round(o.it.reduce((a,t)=>a+t.sc,0)/o.it.length*100):0;return`<button data-un="${i}" title="tirar da marcação">${esc(o.name)} <span class="pp">${p}%</span> <b>✕</b></button>`}).join('')+`<button data-un="-1" class="limpa">limpar</button>`:'';el.style.display=marks.size?'flex':'none'}
 function chips(){const s=$('chips').scrollLeft;$('chips').innerHTML=`<button data-m="-1" aria-pressed="${!picked.size}">Todas</button>`+mods.map((m,i)=>`<button data-m="${i}" aria-pressed="${picked.has(i)}">${esc(m.name)}</button>`).join('');$('chips').scrollLeft=s}
 $('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;tour(false);const i=+b.dataset.m;i<0?picked.clear():picked.has(i)?picked.delete(i):picked.add(i);chips();build()};
 $('marcados').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.un;i<0?marks.clear():marks.delete(i);marcados();build()};
