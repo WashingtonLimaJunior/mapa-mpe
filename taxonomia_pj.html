@@ -1,0 +1,205 @@
+<title>Taxonomia PJ</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<style>
+:root{
+  --ground:#EDF0EE; --surface:#FAFBFA; --surface-2:#E4E9E6;
+  --ink:#101B19; --ink-2:#3C4A47; --muted:#5F706B; --line:#CFD7D4; --line-2:#BCC6C2;
+  --accent:#0A6A5F; --ok:#0A6A5F; --ok-bg:#D6E6E2; --ok2:#4C9C8C; --ok2-bg:#E3EFEB;
+  --dif:#9A6B0E; --dif-bg:#F2E6CC; --mau:#9E3B1D; --mau-bg:#F0DFD8; --vazio:#9AA8A4;
+  --on-accent:#fff;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --cond:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --ground:#0C1312; --surface:#121C1A; --surface-2:#1A2523;
+  --ink:#E4EBE8; --ink-2:#C2CECA; --muted:#8BA09A; --line:#24322F; --line-2:#32433F;
+  --accent:#49BCA8; --ok:#49BCA8; --ok-bg:#16302C; --ok2:#2E7F72; --ok2-bg:#142825;
+  --dif:#D7A33F; --dif-bg:#2E2614; --mau:#DE8060; --mau-bg:#2E1C15; --vazio:#4A5B57;
+  --on-accent:#07100F;}}
+:root[data-theme="dark"]{
+  --ground:#0C1312; --surface:#121C1A; --surface-2:#1A2523;
+  --ink:#E4EBE8; --ink-2:#C2CECA; --muted:#8BA09A; --line:#24322F; --line-2:#32433F;
+  --accent:#49BCA8; --ok:#49BCA8; --ok-bg:#16302C; --ok2:#2E7F72; --ok2-bg:#142825;
+  --dif:#D7A33F; --dif-bg:#2E2614; --mau:#DE8060; --mau-bg:#2E1C15; --vazio:#4A5B57;
+  --on-accent:#07100F;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:18px}
+a{color:var(--accent)}
+header.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.hd{padding-block:26px 20px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end}
+.hd .t{flex:1 1 340px;min-width:0}
+h1{font-family:var(--cond);font-weight:700;font-size:clamp(1.55rem,1.1rem + 1.7vw,2.2rem);letter-spacing:-.015em;margin:0 0 6px}
+.lede{margin:0;color:var(--ink-2);font-size:14.5px;max-width:66ch}
+.stats{display:flex;flex-wrap:wrap;gap:12px 26px;list-style:none;margin:0;padding:0}
+.stats li{display:flex;flex-direction:column}
+.stats b{font-family:var(--mono);font-weight:500;font-size:20px;font-variant-numeric:tabular-nums}
+.eyebrow,.stats span{font-family:var(--cond);font-weight:600;font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+section{padding-block:30px 8px}
+section + section{border-top:1px solid var(--line)}
+h2{font-family:var(--cond);font-weight:700;font-size:20px;margin:4px 0 4px}
+.intro{margin:0 0 16px;color:var(--muted);font-size:13.5px;max-width:72ch}
+.niveis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:8px}
+.niv{border-left:2px solid var(--line-2);padding-left:12px}
+.niv.validado{border-color:var(--ok)}.niv.corroborado{border-color:var(--ok2)}
+.niv.declarado{border-color:var(--dif)}.niv.inferido{border-color:var(--vazio)}.niv.ausente{border-color:var(--line)}
+.niv b{display:block;font-family:var(--cond);font-weight:700;font-size:14.5px}
+.niv p{margin:2px 0 0;font-size:13px;color:var(--ink-2);line-height:1.4}
+.scroll{overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:720px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-family:var(--cond);font-weight:600;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--surface-2);border-bottom:1px solid var(--line-2)}
+tbody tr:last-child td{border-bottom:0}
+td.id{font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+td .def{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;max-width:46ch}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;padding:1px 5px;border:1px solid var(--line-2);color:var(--muted);margin:1px 2px 1px 0;white-space:nowrap}
+.tag.regulado,.tag.registro{color:var(--ok);border-color:var(--ok)}
+.tag.emissor{color:var(--dif);border-color:var(--dif)}
+.tag.mercado{color:var(--ok2);border-color:var(--ok2)}
+.tag.regra{color:var(--vazio)}
+.eixo-h{font-family:var(--cond);font-weight:700;font-size:15px;background:var(--surface-2)}
+.cap{display:flex;flex-direction:column;gap:16px}
+.capt{border:1px solid var(--line);background:var(--surface);padding:14px 16px}
+.capt h3{font-family:var(--cond);font-weight:700;font-size:16.5px;margin:0 0 2px}
+.capt .src{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin:0 0 10px;word-break:break-all}
+.at{display:grid;grid-template-columns:168px 1fr;gap:3px 16px;padding:7px 0;border-top:1px solid var(--line)}
+.at .k{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.at .v{font-weight:500;font-size:14px}
+.at q{display:block;font-family:var(--serif);font-size:14px;color:var(--ink-2);quotes:"“" "”";margin-top:1px}
+.div{border-left:2px solid var(--mau);padding-left:13px;margin-bottom:16px}
+.div b{display:block;font-family:var(--cond);font-weight:700;font-size:15px}
+.div .par{display:flex;flex-wrap:wrap;gap:6px 24px;margin:5px 0 4px;font-family:var(--mono);font-size:13px}
+.div .par i{font-style:normal;color:var(--muted);font-size:11px;display:block;text-transform:uppercase;letter-spacing:.07em;font-family:var(--cond);font-weight:600}
+.div p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.45}
+.falhas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.falhas li{border-left:2px solid var(--dif);padding-left:12px}
+.falhas b{font-family:var(--cond);font-weight:700;font-size:14px;display:block}
+.falhas span{font-size:13px;color:var(--ink-2)}
+.falhas code{font-family:var(--mono);font-size:11.5px;color:var(--muted);word-break:break-all}
+footer{border-top:1px solid var(--line);margin-top:26px;padding-block:18px 38px;color:var(--muted);font-size:12.5px}
+footer p{margin:0 0 6px;max-width:80ch}
+@media (max-width:620px){.at{grid-template-columns:1fr;gap:1px}}
+</style>
+
+<header class="top"><div class="wrap hd">
+  <div class="t">
+    <h1>Taxonomia PJ</h1>
+    <p class="lede">Um vocabulário comum para os benefícios e as características dos produtos financeiros de empresa — e a regra de que todo valor anda colado na fonte que o sustenta e no nível de prova que aquela fonte permite.</p>
+  </div>
+  <ul class="stats" id="stats"></ul>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <p class="eyebrow">A régua</p>
+    <h2>Cinco níveis de prova</h2>
+    <p class="intro">O nível acompanha o <b>valor</b>, nunca o atributo. O mesmo campo pode estar validado num banco e apenas declarado em outro, porque as origens disponíveis são diferentes.</p>
+    <div class="niveis" id="niveis"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">De onde vem</p>
+    <h2>Cinco origens, e o teto de prova de cada uma</h2>
+    <p class="intro">Material comercial entra no mapa, mas com teto: o melhor que ele alcança é <b>declarado</b>. Nenhuma página de banco promove um número a validado.</p>
+    <div class="scroll"><table id="t-origens"></table></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">O vocabulário</p>
+    <h2>Os atributos, por eixo</h2>
+    <p class="intro">Quatro eixos: o que a empresa paga, quem pode contratar, como funciona no dia a dia, e o que ela ganha além do produto. Cada atributo diz em que produtos faz sentido e de que origens pode ser preenchido.</p>
+    <div class="scroll"><table id="t-atrib"></table></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Captura piloto</p>
+    <h2>O que as páginas oficiais entregaram</h2>
+    <p class="intro" id="metodo"></p>
+    <div class="cap" id="capturas"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">O que o cruzamento achou</p>
+    <h2>O site diz uma coisa, a API regulada diz outra</h2>
+    <p class="intro">Conferência que não depende do Banco Central: o que a instituição anuncia na página dela contra o que ela publica no dado aberto. Onde os dois discordam, quem compara pela API chega à conclusão errada.</p>
+    <div id="divs"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Limites do método</p>
+    <h2>Por que isto não escala sozinho</h2>
+    <p class="intro">A URL de cada página vem do registro regulado, não de busca aberta — esse problema está resolvido. O que não está é o acesso.</p>
+    <ul class="falhas" id="falhas"></ul>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p id="foot"></p>
+  <p>Trechos citados são curtos e servem de prova do que foi lido, com link para a página de origem. Nada aqui é preenchido por inferência: atributo sem fonte fica ausente.</p>
+</div></footer>
+
+<script>window.TAX={"versao":"1.0","criada_em":"2026-12-15","escopo":"Produtos e serviços financeiros para pessoa jurídica no Brasil","como_ler":"Cada atributo diz o que é, que tipo de valor aceita, em que produtos faz sentido, de onde pode vir e qual o melhor nível de evidência que aquela origem permite. Um mesmo atributo pode ser preenchido por origens diferentes em instituições diferentes; o nível de evidência acompanha o valor, nunca o atributo.","origens":{"regulado":{"rotulo":"Campo regulado","o_que_e":"Campo que a instituição é obrigada a publicar nos dados abertos do Open Finance, com forma definida em norma.","evidencia_max":"validado","fonte_tipo":"API pública da instituição, endpoint do diretório Open Finance"},"registro":{"rotulo":"Registro regulatório","o_que_e":"Informação depositada pela instituição num registro do regulador: tarifas no BC, taxas de juros apuradas, taxa de desconto de cartões.","evidencia_max":"validado","fonte_tipo":"Olinda/BC, dados abertos do BNDES"},"emissor":{"rotulo":"Página oficial do emissor","o_que_e":"Página comercial, tabela de tarifas ou material de divulgação da própria instituição. O endereço vem do campo termsConditions do dado regulado, não de busca aberta.","evidencia_max":"declarado","fonte_tipo":"site institucional da instituição"},"mercado":{"rotulo":"Relatório de mercado","o_que_e":"Publicação setorial ou estatística agregada que descreve a prática do mercado, não a oferta de uma instituição.","evidencia_max":"corroborado","fonte_tipo":"BC, Abecs, Febraban, Sebrae, BNDES"},"regra":{"rotulo":"Regra escrita","o_que_e":"Derivação nossa a partir de campo regulado, com a norma citada. Não é afirmação da instituição.","evidencia_max":"inferido","fonte_tipo":"norma citada no próprio atributo"}},"evidencia":{"validado":"Uma segunda fonte oficial publica o mesmo objeto e o número bate.","corroborado":"Base oficial agregada mede o mercado e o valor cabe na faixa.","declarado":"A própria instituição afirma, na página oficial dela. Ninguém conferiu.","inferido":"Derivado por regra a partir de campo regulado, com a norma citada.","ausente":"Nenhuma fonte traz."},"produtos":{"conta":"Conta PJ","giro":"Capital de giro","cheque":"Cheque especial","antecipa":"Antecipação de recebíveis","cartao":"Cartão empresarial","maquininha":"Maquininha","bem":"Financiamento de bem","caixa":"Sobra de caixa","cambio":"Câmbio e comércio exterior","seguro":"Seguros e previdência"},"eixos":{"custo":"O que a empresa paga","acesso":"Quem pode contratar e como","operacao":"Como funciona no dia a dia","beneficio":"O que a empresa ganha além do produto"},"atributos":[{"id":"taxa_juros","eixo":"custo","rotulo":"Taxa de juros","definicao":"Faixa de juros cobrada, com a unidade e o indexador declarados.","tipo":"faixa_percentual","unidade":"% a.m.","produtos":["giro","cheque","antecipa","bem","cartao"],"origem":["regulado","registro","emissor"]},{"id":"indexador","eixo":"custo","rotulo":"Indexador","definicao":"Índice ao qual a taxa é atrelada, quando a operação é pós-fixada.","tipo":"enum","dominio":["PRE_FIXADO","CDI","SELIC","IPCA","TR","TJLP","TLP","OUTRO"],"produtos":["giro","cheque","antecipa","bem","caixa"],"origem":["regulado"]},{"id":"tarifa_contratacao","eixo":"custo","rotulo":"Tarifa de contratação","definicao":"Valor cobrado uma vez na abertura da operação, do tipo TAC ou tarifa de cadastro.","tipo":"moeda","unidade":"R$","produtos":["giro","antecipa","bem","conta"],"origem":["regulado","registro","emissor"]},{"id":"mensalidade","eixo":"custo","rotulo":"Mensalidade do pacote","definicao":"Valor fixo mensal do pacote de serviços da conta.","tipo":"moeda","unidade":"R$/mês","produtos":["conta"],"origem":["regulado","registro","emissor"]},{"id":"isencao_condicionada","eixo":"custo","rotulo":"Condição para isenção","definicao":"O que a empresa precisa fazer para deixar de pagar a mensalidade ou a tarifa.","tipo":"enum","dominio":["sem_isencao","saldo_minimo","movimentacao_minima","faturamento_minimo","tempo_de_conta","produto_adicional","isento_sempre"],"produtos":["conta","cartao","maquininha"],"origem":["emissor"]},{"id":"anuidade","eixo":"custo","rotulo":"Anuidade do cartão","definicao":"Valor anual do cartão, por titular e por adicional.","tipo":"moeda","unidade":"R$/ano","produtos":["cartao"],"origem":["regulado","emissor"]},{"id":"mdr","eixo":"custo","rotulo":"Taxa de desconto","definicao":"Percentual retido sobre cada venda, por função e por prazo de recebimento.","tipo":"faixa_percentual","unidade":"% da venda","produtos":["maquininha"],"origem":["regulado","mercado","emissor"]},{"id":"aluguel_maquina","eixo":"custo","rotulo":"Aluguel da maquininha","definicao":"Valor mensal do equipamento, quando não é venda.","tipo":"moeda","unidade":"R$/mês","produtos":["maquininha"],"origem":["emissor"]},{"id":"taxa_antecipacao","eixo":"custo","rotulo":"Taxa de antecipação","definicao":"Custo de receber antes do prazo o que já foi vendido.","tipo":"faixa_percentual","unidade":"% a.m.","produtos":["antecipa","maquininha"],"origem":["regulado","emissor"]},{"id":"iof_incluso","eixo":"custo","rotulo":"IOF embutido","definicao":"Se o custo declarado já inclui o IOF da operação.","tipo":"booleano","produtos":["giro","cheque","antecipa","bem"],"origem":["emissor"]},{"id":"custo_efetivo_total","eixo":"custo","rotulo":"CET declarado","definicao":"Custo efetivo total informado pela instituição, somando juros, tarifas e tributos.","tipo":"faixa_percentual","unidade":"% a.a.","produtos":["giro","bem","antecipa","cheque"],"origem":["emissor"]},{"id":"publico_alvo","eixo":"acesso","rotulo":"Porte atendido","definicao":"Porte de empresa a que o produto se destina, como a instituição declara.","tipo":"multi_enum","dominio":["MEI","microempresa","pequena","media","grande","qualquer"],"produtos":["conta","giro","cheque","antecipa","cartao","maquininha","bem","caixa","cambio","seguro"],"origem":["emissor"]},{"id":"faturamento_exigido","eixo":"acesso","rotulo":"Faixa de faturamento","definicao":"Faturamento anual mínimo ou máximo exigido para contratar.","tipo":"faixa_moeda","unidade":"R$/ano","produtos":["conta","giro","cartao","maquininha"],"origem":["emissor"]},{"id":"tempo_minimo_cnpj","eixo":"acesso","rotulo":"Tempo mínimo de CNPJ","definicao":"Idade mínima da empresa exigida para contratar.","tipo":"duracao","unidade":"meses","produtos":["giro","cheque","antecipa","cartao","bem"],"origem":["emissor"]},{"id":"exige_conta","eixo":"acesso","rotulo":"Exige conta na instituição","definicao":"Se é preciso ter conta aberta para contratar o produto.","tipo":"booleano","produtos":["giro","cheque","antecipa","cartao","maquininha","bem"],"origem":["emissor"]},{"id":"garantias_aceitas","eixo":"acesso","rotulo":"Garantias aceitas","definicao":"Tipos de garantia que a instituição aceita na operação.","tipo":"multi_enum","dominio":["sem_garantia","aval","fianca","recebiveis","duplicatas","imovel","veiculo","maquinas","aplicacao_financeira","fgi_fampe","outras"],"produtos":["giro","antecipa","bem","cheque"],"origem":["regulado","emissor"]},{"id":"fundo_garantidor","eixo":"acesso","rotulo":"Fundo garantidor de aval","definicao":"Se a operação pode usar fundo público de aval, como FGI ou FAMPE, que substitui garantia própria.","tipo":"enum","dominio":["nao","FGI","FAMPE","FGO","outro"],"produtos":["giro","bem"],"origem":["emissor","mercado"]},{"id":"canais_contratacao","eixo":"acesso","rotulo":"Canais de contratação","definicao":"Por onde a empresa contrata o produto.","tipo":"multi_enum","dominio":["app","internet_banking","agencia","gerente","telefone","whatsapp","correspondente","api"],"produtos":["conta","giro","cheque","antecipa","cartao","maquininha","bem","caixa"],"origem":["regulado","emissor"]},{"id":"contratacao_100_digital","eixo":"acesso","rotulo":"Contratação totalmente digital","definicao":"Se dá para contratar sem ir a agência e sem assinatura em papel.","tipo":"booleano","produtos":["conta","giro","cartao","maquininha","antecipa"],"origem":["emissor"]},{"id":"prazo_liberacao","eixo":"acesso","rotulo":"Prazo de liberação","definicao":"Tempo declarado entre aprovação e dinheiro disponível.","tipo":"duracao","unidade":"horas","produtos":["giro","antecipa","bem"],"origem":["emissor"]},{"id":"limite_operacao","eixo":"acesso","rotulo":"Limite da operação","definicao":"Valor mínimo e máximo que a empresa pode tomar.","tipo":"faixa_moeda","unidade":"R$","produtos":["giro","cheque","antecipa","bem","cartao"],"origem":["emissor"]},{"id":"prazo_pagamento","eixo":"acesso","rotulo":"Prazo de pagamento","definicao":"Número de parcelas ou meses para quitar.","tipo":"faixa_numero","unidade":"meses","produtos":["giro","bem"],"origem":["regulado","emissor"]},{"id":"carencia","eixo":"acesso","rotulo":"Carência","definicao":"Prazo até a primeira parcela vencer.","tipo":"duracao","unidade":"dias","produtos":["giro","bem"],"origem":["regulado","emissor"]},{"id":"aplicacao_minima","eixo":"acesso","rotulo":"Aplicação mínima","definicao":"Valor mínimo para aplicar.","tipo":"moeda","unidade":"R$","produtos":["caixa"],"origem":["regulado","emissor"]},{"id":"liquidez","eixo":"operacao","rotulo":"Liquidez","definicao":"Quando a empresa pode resgatar o dinheiro aplicado.","tipo":"enum","dominio":["diaria","carencia","vencimento"],"produtos":["caixa"],"origem":["regulado"]},{"id":"prazo_recebimento","eixo":"operacao","rotulo":"Prazo de recebimento","definicao":"Em quantos dias a venda cai na conta, por função do cartão.","tipo":"enum","dominio":["D+0","D+1","D+2","D+14","D+30","parcelado"],"produtos":["maquininha"],"origem":["emissor"]},{"id":"antecipacao_automatica","eixo":"operacao","rotulo":"Antecipação automática","definicao":"Se a instituição antecipa o recebível sem a empresa pedir a cada venda.","tipo":"booleano","produtos":["maquininha","antecipa"],"origem":["emissor"]},{"id":"bandeiras","eixo":"operacao","rotulo":"Bandeiras aceitas","definicao":"Bandeiras de cartão que o equipamento processa.","tipo":"multi_enum","dominio":["Visa","Mastercard","Elo","Amex","Hipercard","Cabal","outras"],"produtos":["maquininha","cartao"],"origem":["emissor"]},{"id":"integracao_erp","eixo":"operacao","rotulo":"Integração com ERP","definicao":"Se o produto se integra a sistema de gestão da empresa.","tipo":"booleano","produtos":["conta","maquininha","antecipa"],"origem":["emissor"]},{"id":"api_disponivel","eixo":"operacao","rotulo":"API para a empresa","definicao":"Se a instituição oferece API de uso do cliente para o produto.","tipo":"booleano","produtos":["conta","maquininha","antecipa"],"origem":["emissor"]},{"id":"conciliacao","eixo":"operacao","rotulo":"Conciliação automática","definicao":"Se o extrato e os recebimentos são conciliados sem trabalho manual.","tipo":"booleano","produtos":["conta","maquininha"],"origem":["emissor"]},{"id":"multiusuario","eixo":"operacao","rotulo":"Vários usuários com alçada","definicao":"Se a conta permite mais de um usuário com permissões distintas e aprovação em etapas.","tipo":"booleano","produtos":["conta"],"origem":["emissor"]},{"id":"gerente_dedicado","eixo":"operacao","rotulo":"Gerente dedicado","definicao":"Se o produto vem com atendimento de gerente nomeado.","tipo":"booleano","produtos":["conta","giro","cambio"],"origem":["emissor"]},{"id":"atendimento_humano","eixo":"operacao","rotulo":"Atendimento humano e horário","definicao":"Canais de suporte e janela de atendimento declarada.","tipo":"texto","produtos":["conta","maquininha","cartao"],"origem":["emissor"]},{"id":"pix_incluso","eixo":"operacao","rotulo":"Pix sem tarifa","definicao":"Se o Pix para a empresa é isento, e sob qual limite.","tipo":"enum","dominio":["ilimitado","ate_limite","tarifado"],"produtos":["conta"],"origem":["registro","emissor"]},{"id":"boleto_incluso","eixo":"operacao","rotulo":"Boletos no pacote","definicao":"Quantidade de boletos de cobrança isentos por mês.","tipo":"numero","unidade":"boletos/mês","produtos":["conta"],"origem":["registro","emissor"]},{"id":"folha_pagamento","eixo":"operacao","rotulo":"Folha de pagamento","definicao":"Se o produto processa folha e sob qual custo.","tipo":"booleano","produtos":["conta"],"origem":["registro","emissor"]},{"id":"cartao_adicional","eixo":"operacao","rotulo":"Cartões adicionais","definicao":"Quantos cartões por colaborador a empresa pode emitir e a que custo.","tipo":"numero","unidade":"cartões","produtos":["cartao"],"origem":["emissor"]},{"id":"controle_despesa","eixo":"operacao","rotulo":"Controle de despesa por cartão","definicao":"Se dá para definir limite e categoria por portador.","tipo":"booleano","produtos":["cartao"],"origem":["emissor"]},{"id":"recarga_limite","eixo":"operacao","rotulo":"Limite rotativo recomposto","definicao":"Se o limite volta a ficar disponível conforme a empresa paga.","tipo":"booleano","produtos":["giro","cheque"],"origem":["regulado","emissor"]},{"id":"fgc","eixo":"beneficio","rotulo":"Cobertura do FGC","definicao":"Se a aplicação é coberta pelo Fundo Garantidor de Créditos e até que teto.","tipo":"booleano","produtos":["caixa","conta"],"origem":["regra"],"norma":"Resolução CMN 4.222/2013"},{"id":"ir_regressivo","eixo":"beneficio","rotulo":"Tributação regressiva","definicao":"Se o rendimento segue a tabela regressiva de IR.","tipo":"booleano","produtos":["caixa"],"origem":["regra"],"norma":"Lei 11.033/2004, art. 1º"},{"id":"isento_ir","eixo":"beneficio","rotulo":"Isenção de IR","definicao":"Se o rendimento é isento de imposto de renda para a empresa.","tipo":"booleano","produtos":["caixa"],"origem":["regra","emissor"]},{"id":"programa_pontos","eixo":"beneficio","rotulo":"Programa de pontos","definicao":"Se o gasto gera pontos e em que proporção.","tipo":"texto","produtos":["cartao"],"origem":["regulado","emissor"]},{"id":"cashback","eixo":"beneficio","rotulo":"Cashback","definicao":"Devolução de parte do gasto em dinheiro.","tipo":"percentual","unidade":"%","produtos":["cartao","conta","maquininha"],"origem":["emissor"]},{"id":"seguro_incluso","eixo":"beneficio","rotulo":"Seguro incluso","definicao":"Proteção que acompanha o produto sem contratação separada.","tipo":"multi_enum","dominio":["protecao_compra","viagem","vida","prestamista","equipamento","nenhum"],"produtos":["cartao","bem","maquininha"],"origem":["emissor"]},{"id":"assistencias","eixo":"beneficio","rotulo":"Assistências","definicao":"Serviços agregados, como sala VIP, assistência empresarial ou descontos em parceiros.","tipo":"texto","produtos":["cartao","conta"],"origem":["emissor"]},{"id":"taxa_por_relacionamento","eixo":"beneficio","rotulo":"Taxa melhor por relacionamento","definicao":"Se a instituição declara reduzir a taxa conforme o relacionamento da empresa.","tipo":"booleano","produtos":["giro","antecipa","bem","maquininha"],"origem":["emissor"]},{"id":"credito_pre_aprovado","eixo":"beneficio","rotulo":"Limite pré-aprovado","definicao":"Se a empresa tem limite disponível sem nova análise.","tipo":"booleano","produtos":["giro","cheque","cartao"],"origem":["emissor"]},{"id":"linha_fomento","eixo":"beneficio","rotulo":"Linha de fomento repassada","definicao":"Se a operação usa funding de banco de desenvolvimento, com condição diferenciada.","tipo":"enum","dominio":["nao","BNDES_Finame","BNDES_Automatico","Cartao_BNDES","FCO_FNE_FNO","Pronampe","outra"],"produtos":["giro","bem"],"origem":["emissor","mercado"]},{"id":"microcredito_orientado","eixo":"beneficio","rotulo":"Microcrédito produtivo orientado","definicao":"Se a linha é do PNMPO, com acompanhamento e teto de juros em norma.","tipo":"booleano","produtos":["giro"],"origem":["regulado","emissor"],"norma":"Lei 13.636/2018"},{"id":"educacao_suporte","eixo":"beneficio","rotulo":"Apoio e capacitação","definicao":"Conteúdo, consultoria ou orientação financeira oferecidos junto do produto.","tipo":"booleano","produtos":["conta","giro","maquininha"],"origem":["emissor"]}]};window.DEC={"versao":"1.0","capturado_em":"2026-12-15","metodo":"A URL de cada página vem do campo termsConditions do dado regulado do Open Finance — não de busca aberta. A leitura é feita em navegador comum, porque os sites recusam requisição automatizada. Cada valor carrega o trecho textual que o sustenta.","evidencia":"declarado","limite":"Declarado é a instituição afirmando na página dela. Ninguém conferiu. Quando o mesmo atributo existe no dado regulado, a divergência entre os dois fica registrada em divergencias.","capturas":[{"instituicao":"Confederacao das Cooperativas do Sicredi","produto":"conta","fonte":"https://www.sicredi.com.br/site/conta-empresarial/","lido_em":"2026-12-15","atributos":[{"id":"publico_alvo","valor":["MEI","microempresa","pequena","media","grande"],"trecho":"Uma conta PJ para cada momento da sua empresa"},{"id":"contratacao_100_digital","valor":"só MEI, e conforme a cooperativa","trecho":"Abertura simplificada e 100% digital nas cooperativas onde o serviço já está disponível"},{"id":"canais_contratacao","valor":["agencia","app","internet_banking"],"trecho":"Os demais portes começam na agência"},{"id":"gerente_dedicado","valor":true,"trecho":"você conta com um gerente e agências próximas"},{"id":"multiusuario","valor":true,"trecho":"acesso multiusuário pelo Organizador PJ"},{"id":"folha_pagamento","valor":true,"trecho":"Gestão eficiente de folha de pagamento"},{"id":"mensalidade","valor":"varia por cooperativa","trecho":"As tarifas são definidas por cooperativa"}]},{"instituicao":"Confederacao das Cooperativas do Sicredi","produto":"cartao","fonte":"https://www.sicredi.com.br/site/cartoes/cartao-sicredi-visa-empresas/","lido_em":"2026-12-15","atributos":[{"id":"bandeiras","valor":["Visa"],"trecho":"Cartão Sicredi Visa Empresas"},{"id":"programa_pontos","valor":"até 1,8 ponto por dólar gasto","trecho":"Acumule até 1,8 pontos por dólar gasto"},{"id":"cashback","valor":"por troca de pontos","trecho":"troque por produtos, cashback na fatura, passagens"},{"id":"assistencias","valor":"proteção de preço","trecho":"Cobrimos a diferença se for em até 100 km do local"},{"id":"exige_conta","valor":true,"trecho":"Ainda não é? Abra sua conta empresarial"}]},{"instituicao":"Banco do Brasil S.A.","produto":"giro","subproduto":"Microcrédito Produtivo Orientado","fonte":"https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/","lido_em":"2026-12-15","atributos":[{"id":"publico_alvo","valor":["MEI","microempresa","informal"],"trecho":"Microempresas com faturamento bruto anual de até R$ 360 mil"},{"id":"faturamento_exigido","valor":{"max":360000,"unidade":"R$/ano"},"trecho":"faturamento bruto anual de até R$ 360 mil"},{"id":"exige_conta","valor":true,"trecho":"Ser correntista do Banco do Brasil"},{"id":"limite_operacao","valor":{"max":21000,"unidade":"R$"},"trecho":"podem chegar até R$ 21.000,00"},{"id":"prazo_pagamento","valor":{"min":4,"max":18,"unidade":"meses"},"trecho":"O Prazo é de 04 a 18 meses"},{"id":"carencia","valor":{"max":45,"unidade":"dias"},"trecho":"com carência de até 45 dias"},{"id":"taxa_juros","valor":{"min":2.8,"max":3.5,"unidade":"% a.m."},"trecho":"A partir de 2,8% a 3,5% ao mês"},{"id":"tarifa_contratacao","valor":"3% do valor liberado","trecho":"3% do valor liberado, parcelado junto com a operação"},{"id":"cashback","valor":"10% a 20% dos encargos","trecho":"Devolução de 10% a 20% dos encargos financeiros"},{"id":"iof_incluso","valor":"isento","trecho":"Sem cobrança - Alíquota zero"},{"id":"garantias_aceitas","valor":["aval"],"trecho":"Pessoais, podendo ser avaliada a dispensa da garantia"},{"id":"canais_contratacao","valor":["agencia"],"trecho":"Procure uma agência BB"},{"id":"microcredito_orientado","valor":true,"trecho":"Microcrédito Produtivo Orientado"}]}],"divergencias":[{"instituicao":"Banco do Brasil S.A.","produto":"giro","atributo":"taxa_juros","site":"2,8% a 3,5% ao mês","api_regulada":"0,000000","gravidade":"alta","nota":"A API de dados abertos publica taxa zerada num produto que a própria instituição anuncia com taxa. Zero aqui é campo não preenchido, e o produto fica fora de qualquer comparação de preço."},{"instituicao":"Banco do Brasil S.A.","produto":"giro","atributo":"garantias_aceitas","site":"Pessoais, podendo ser avaliada a dispensa","api_regulada":"NAO_EXIGE_GARANTIA","gravidade":"media","nota":"A API afirma que não exige garantia; a página diz que exige garantia pessoal, com dispensa apenas possível. Quem comparar pela API conclui o contrário do que o banco anuncia."},{"instituicao":"Banco do Brasil S.A.","produto":"giro","atributo":"tarifa_contratacao","site":"3% do valor liberado","api_regulada":"R$ 72,00 a R$ 180,00","gravidade":"media","nota":"Numa operação no teto de R$ 21 mil, 3% são R$ 630 — mais de três vezes o máximo publicado na API. Ou são faixas diferentes do mesmo produto, ou uma das duas está desatualizada."}],"falhas_de_acesso":[{"tipo":"403 em requisição automatizada","instituicoes":["Banco do Brasil","Bradesco","Sicredi"],"nota":"Os sites recusam leitura por script. A captura precisa ser feita em navegador comum."},{"tipo":"404 na URL publicada pelo próprio banco","instituicoes":["Banco do Nordeste"],"exemplo":"https://www.bnb.gov.br/pt/empresas/emprestimos/cartao-empresarial"},{"tipo":"URL de exemplo em produção","instituicoes":["Banco Mercantil do Brasil"],"exemplo":"https://example.com/mobile-banking"},{"tipo":"URL aponta para página genérica","instituicoes":["Banco Inter","Caixa Econômica Federal","Banco Safra"],"nota":"O campo leva a canais de atendimento, poupança PF ou página de open banking, não ao produto."}]};</script>
+<script>
+(function(){
+"use strict";
+var T=window.TAX,D=window.DEC;
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function $(i){return document.getElementById(i);}
+var nAt=T.atributos.length, nProd=Object.keys(T.produtos).length;
+var nCap=D.capturas.length, nVal=D.capturas.reduce(function(a,c){return a+c.atributos.length;},0);
+
+$("stats").innerHTML=[[nAt,"atributos"],[Object.keys(T.eixos).length,"eixos"],[nProd,"produtos"],
+  [nVal,"valores capturados"],[D.divergencias.length,"divergências"]]
+  .map(function(s){return "<li><b>"+s[0]+"</b><span>"+esc(s[1])+"</span></li>";}).join("");
+
+$("niveis").innerHTML=Object.keys(T.evidencia).map(function(k){
+  return '<div class="niv '+k+'"><b>'+esc(k)+"</b><p>"+esc(T.evidencia[k])+"</p></div>";}).join("");
+
+$("t-origens").innerHTML="<thead><tr><th>Origem</th><th>O que é</th><th>Teto de prova</th><th>Onde mora</th></tr></thead><tbody>"+
+  Object.keys(T.origens).map(function(k){var o=T.origens[k];
+    return "<tr><td class='id'>"+esc(o.rotulo)+"</td><td>"+esc(o.o_que_e)+"</td><td><span class='tag "+k+"'>"+
+      esc(o.evidencia_max)+"</span></td><td class='id'>"+esc(o.fonte_tipo)+"</td></tr>";}).join("")+"</tbody>";
+
+var porEixo={};T.atributos.forEach(function(a){(porEixo[a.eixo]=porEixo[a.eixo]||[]).push(a);});
+var h="<thead><tr><th>Atributo</th><th>Tipo</th><th>Produtos</th><th>Origens possíveis</th></tr></thead><tbody>";
+Object.keys(T.eixos).forEach(function(e){
+  h+="<tr><td colspan='4' class='eixo-h'>"+esc(T.eixos[e])+"</td></tr>";
+  (porEixo[e]||[]).forEach(function(a){
+    h+="<tr><td><b>"+esc(a.rotulo)+"</b><span class='def'>"+esc(a.definicao)+
+      (a.norma?" <i>"+esc(a.norma)+"</i>":"")+"</span></td>"+
+      "<td class='id'>"+esc(a.tipo)+(a.unidade?" · "+esc(a.unidade):"")+"</td>"+
+      "<td>"+a.produtos.map(function(p){return "<span class='tag'>"+esc(T.produtos[p]||p)+"</span>";}).join("")+"</td>"+
+      "<td>"+a.origem.map(function(o){return "<span class='tag "+o+"'>"+esc(o)+"</span>";}).join("")+"</td></tr>";});});
+$("t-atrib").innerHTML=h+"</tbody>";
+
+$("metodo").textContent=D.metodo;
+$("capturas").innerHTML=D.capturas.map(function(c){
+  return '<div class="capt"><h3>'+esc(c.instituicao)+" · "+esc(T.produtos[c.produto]||c.produto)+
+    (c.subproduto?" · "+esc(c.subproduto):"")+"</h3>"+
+    '<p class="src"><a href="'+esc(c.fonte)+'" target="_blank" rel="noopener">'+esc(c.fonte)+"</a> · lido em "+esc(c.lido_em)+"</p>"+
+    c.atributos.map(function(a){
+      var v=a.valor;
+      if(Array.isArray(v))v=v.join(", ");
+      else if(v&&typeof v==="object")v=Object.keys(v).filter(function(k){return k!=="unidade";})
+        .map(function(k){return k+" "+v[k];}).join(" a ")+(v.unidade?" "+v.unidade:"");
+      else if(v===true)v="sim";else if(v===false)v="não";
+      return '<div class="at"><span class="k">'+esc(a.id)+'</span><span class="v">'+esc(v)+
+        "<q>"+esc(a.trecho)+"</q></span></div>";}).join("")+"</div>";}).join("");
+
+$("divs").innerHTML=D.divergencias.map(function(d){
+  return '<div class="div"><b>'+esc(d.instituicao)+" · "+esc(d.atributo)+"</b>"+
+    '<span class="par"><span><i>página oficial</i>'+esc(d.site)+"</span>"+
+    "<span><i>API regulada</i>"+esc(d.api_regulada)+"</span></span>"+
+    "<p>"+esc(d.nota)+"</p></div>";}).join("");
+
+$("falhas").innerHTML=D.falhas_de_acesso.map(function(f){
+  return "<li><b>"+esc(f.tipo)+"</b><span>"+esc((f.instituicoes||[]).join(", "))+
+    (f.nota?" — "+esc(f.nota):"")+"</span>"+(f.exemplo?"<br><code>"+esc(f.exemplo)+"</code>":"")+"</li>";}).join("");
+
+$("foot").textContent="Taxonomia versão "+T.versao+", criada em "+T.criada_em+
+  " · captura piloto de "+D.capturado_em+" · "+nAt+" atributos, "+nVal+" valores declarados em "+nCap+" páginas oficiais.";
+})();
+</script>

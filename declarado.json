@@ -1,0 +1,94 @@
+{
+  "versao": "1.0",
+  "capturado_em": "2026-12-15",
+  "metodo": "A URL de cada página vem do campo termsConditions do dado regulado do Open Finance — não de busca aberta. A leitura é feita em navegador comum, porque os sites recusam requisição automatizada. Cada valor carrega o trecho textual que o sustenta.",
+  "evidencia": "declarado",
+  "limite": "Declarado é a instituição afirmando na página dela. Ninguém conferiu. Quando o mesmo atributo existe no dado regulado, a divergência entre os dois fica registrada em divergencias.",
+  "capturas": [
+    {
+      "instituicao": "Confederacao das Cooperativas do Sicredi",
+      "produto": "conta",
+      "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+      "lido_em": "2026-12-15",
+      "atributos": [
+        {"id": "publico_alvo", "valor": ["MEI", "microempresa", "pequena", "media", "grande"], "trecho": "Uma conta PJ para cada momento da sua empresa"},
+        {"id": "contratacao_100_digital", "valor": "só MEI, e conforme a cooperativa", "trecho": "Abertura simplificada e 100% digital nas cooperativas onde o serviço já está disponível"},
+        {"id": "canais_contratacao", "valor": ["agencia", "app", "internet_banking"], "trecho": "Os demais portes começam na agência"},
+        {"id": "gerente_dedicado", "valor": true, "trecho": "você conta com um gerente e agências próximas"},
+        {"id": "multiusuario", "valor": true, "trecho": "acesso multiusuário pelo Organizador PJ"},
+        {"id": "folha_pagamento", "valor": true, "trecho": "Gestão eficiente de folha de pagamento"},
+        {"id": "mensalidade", "valor": "varia por cooperativa", "trecho": "As tarifas são definidas por cooperativa"}
+      ]
+    },
+    {
+      "instituicao": "Confederacao das Cooperativas do Sicredi",
+      "produto": "cartao",
+      "fonte": "https://www.sicredi.com.br/site/cartoes/cartao-sicredi-visa-empresas/",
+      "lido_em": "2026-12-15",
+      "atributos": [
+        {"id": "bandeiras", "valor": ["Visa"], "trecho": "Cartão Sicredi Visa Empresas"},
+        {"id": "programa_pontos", "valor": "até 1,8 ponto por dólar gasto", "trecho": "Acumule até 1,8 pontos por dólar gasto"},
+        {"id": "cashback", "valor": "por troca de pontos", "trecho": "troque por produtos, cashback na fatura, passagens"},
+        {"id": "assistencias", "valor": "proteção de preço", "trecho": "Cobrimos a diferença se for em até 100 km do local"},
+        {"id": "exige_conta", "valor": true, "trecho": "Ainda não é? Abra sua conta empresarial"}
+      ]
+    },
+    {
+      "instituicao": "Banco do Brasil S.A.",
+      "produto": "giro",
+      "subproduto": "Microcrédito Produtivo Orientado",
+      "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+      "lido_em": "2026-12-15",
+      "atributos": [
+        {"id": "publico_alvo", "valor": ["MEI", "microempresa", "informal"], "trecho": "Microempresas com faturamento bruto anual de até R$ 360 mil"},
+        {"id": "faturamento_exigido", "valor": {"max": 360000, "unidade": "R$/ano"}, "trecho": "faturamento bruto anual de até R$ 360 mil"},
+        {"id": "exige_conta", "valor": true, "trecho": "Ser correntista do Banco do Brasil"},
+        {"id": "limite_operacao", "valor": {"max": 21000, "unidade": "R$"}, "trecho": "podem chegar até R$ 21.000,00"},
+        {"id": "prazo_pagamento", "valor": {"min": 4, "max": 18, "unidade": "meses"}, "trecho": "O Prazo é de 04 a 18 meses"},
+        {"id": "carencia", "valor": {"max": 45, "unidade": "dias"}, "trecho": "com carência de até 45 dias"},
+        {"id": "taxa_juros", "valor": {"min": 2.8, "max": 3.5, "unidade": "% a.m."}, "trecho": "A partir de 2,8% a 3,5% ao mês"},
+        {"id": "tarifa_contratacao", "valor": "3% do valor liberado", "trecho": "3% do valor liberado, parcelado junto com a operação"},
+        {"id": "cashback", "valor": "10% a 20% dos encargos", "trecho": "Devolução de 10% a 20% dos encargos financeiros"},
+        {"id": "iof_incluso", "valor": "isento", "trecho": "Sem cobrança - Alíquota zero"},
+        {"id": "garantias_aceitas", "valor": ["aval"], "trecho": "Pessoais, podendo ser avaliada a dispensa da garantia"},
+        {"id": "canais_contratacao", "valor": ["agencia"], "trecho": "Procure uma agência BB"},
+        {"id": "microcredito_orientado", "valor": true, "trecho": "Microcrédito Produtivo Orientado"}
+      ]
+    }
+  ],
+  "divergencias": [
+    {
+      "instituicao": "Banco do Brasil S.A.",
+      "produto": "giro",
+      "atributo": "taxa_juros",
+      "site": "2,8% a 3,5% ao mês",
+      "api_regulada": "0,000000",
+      "gravidade": "alta",
+      "nota": "A API de dados abertos publica taxa zerada num produto que a própria instituição anuncia com taxa. Zero aqui é campo não preenchido, e o produto fica fora de qualquer comparação de preço."
+    },
+    {
+      "instituicao": "Banco do Brasil S.A.",
+      "produto": "giro",
+      "atributo": "garantias_aceitas",
+      "site": "Pessoais, podendo ser avaliada a dispensa",
+      "api_regulada": "NAO_EXIGE_GARANTIA",
+      "gravidade": "media",
+      "nota": "A API afirma que não exige garantia; a página diz que exige garantia pessoal, com dispensa apenas possível. Quem comparar pela API conclui o contrário do que o banco anuncia."
+    },
+    {
+      "instituicao": "Banco do Brasil S.A.",
+      "produto": "giro",
+      "atributo": "tarifa_contratacao",
+      "site": "3% do valor liberado",
+      "api_regulada": "R$ 72,00 a R$ 180,00",
+      "gravidade": "media",
+      "nota": "Numa operação no teto de R$ 21 mil, 3% são R$ 630 — mais de três vezes o máximo publicado na API. Ou são faixas diferentes do mesmo produto, ou uma das duas está desatualizada."
+    }
+  ],
+  "falhas_de_acesso": [
+    {"tipo": "403 em requisição automatizada", "instituicoes": ["Banco do Brasil", "Bradesco", "Sicredi"], "nota": "Os sites recusam leitura por script. A captura precisa ser feita em navegador comum."},
+    {"tipo": "404 na URL publicada pelo próprio banco", "instituicoes": ["Banco do Nordeste"], "exemplo": "https://www.bnb.gov.br/pt/empresas/emprestimos/cartao-empresarial"},
+    {"tipo": "URL de exemplo em produção", "instituicoes": ["Banco Mercantil do Brasil"], "exemplo": "https://example.com/mobile-banking"},
+    {"tipo": "URL aponta para página genérica", "instituicoes": ["Banco Inter", "Caixa Econômica Federal", "Banco Safra"], "nota": "O campo leva a canais de atendimento, poupança PF ou página de open banking, não ao produto."}
+  ]
+}
