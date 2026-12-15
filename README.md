@@ -1,4 +1,12 @@
-# Produtos MPE por banco
+# Mapa PJ
+
+Duas telas sobre o mesmo dado: **[Arquivo PJ](arquivo_pj.html)**, o explorador 3D de cartas onde se marca uma instituição e se compara tudo que ela publica contra o mercado, e **[Produtos MPE por banco](mpe_pj.html)**, o recorte de micro e pequena empresa com a prova de cada número.
+
+Programa no ar: **https://washingtonlimajunior.github.io/mapa-mpe/**
+
+---
+
+## Produtos MPE por banco
 
 Oito produtos que uma micro ou pequena empresa usa de fato — conta, maquininha, antecipação de recebíveis, capital de giro, cheque especial, cartão, financiamento de bem e sobra de caixa — em 43 instituições financeiras brasileiras, **com o nível de prova de cada número**.
 
@@ -43,12 +51,19 @@ Para juros, as faixas têm que se cruzar. Comparar a média apurada pelo BC com 
 
 Cartão PJ e CDB não têm fonte alguma além da API do próprio banco: o BC não apura anuidade de cartão PJ nem remuneração de CDB por emissor. Instituição de pagamento não registra tarifa. Esses 106 pares não são falha de método — é dado que não existe.
 
+## Arquivo PJ
+
+Carta = instituição × produto, uma por par, só onde pelo menos duas instituições publicam o mesmo produto: **527 cartas, 43 produtos, 45 instituições**. A cor vai de creme (melhor posição do mercado) a vermelho (pior), e cada carta leva o glifo do selo de confiança. A lupa marca até três instituições e a cena fica só com as cartas delas.
+
+Formações: espiral das condições, esferas por bloco, torres por instituição, régua de posições e parede aberta.
+
 ## Arquivos
 
-- `mpe_pj.html` — a página, sem dependência de build
-- `mpe.js` — os dados, `window.MPE`, gerado pelo pipeline do projeto
+- `index.html` — porta de entrada com as duas telas
+- `arquivo_pj.html` + `dados_pj.js` — o explorador 3D
+- `mpe_pj.html` + `mpe.js` — o recorte MPE
 
-Abrir `mpe_pj.html` em qualquer navegador funciona; os dois arquivos precisam estar na mesma pasta.
+Nenhum build: abrir o HTML no navegador funciona, desde que o `.js` ao lado esteja na mesma pasta.
 
 ## Limitação do recorte
 
