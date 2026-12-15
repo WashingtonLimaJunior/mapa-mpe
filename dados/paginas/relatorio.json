@@ -1,0 +1,646 @@
+[
+ {
+  "instituicao": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+  "produto": "cartao",
+  "url": "https://empresaa1.com/creditcards_closing_process",
+  "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "ok": false
+ },
+ {
+  "instituicao": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+  "produto": "conta",
+  "url": "https://www.asa.com.br/",
+  "caracteres": 9576,
+  "ok": true
+ },
+ {
+  "instituicao": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+  "produto": "giro",
+  "url": "https://www.asa.com.br/",
+  "caracteres": 9576,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO BRADESCO SA",
+  "produto": "antecipa",
+  "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/antecipacao-de-recebiveis.shtm",
+  "caracteres": 4896,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO BRADESCO SA",
+  "produto": "bem",
+  "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/imoveis/I",
+  "erro": "HTTPError: HTTP Error 404: Not Found",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO BRADESCO SA",
+  "produto": "cartao",
+  "url": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/conheca-os-cartoes/american-expre",
+  "erro": "HTTPError: HTTP Error 404: Not Found",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO BRADESCO SA",
+  "produto": "cheque",
+  "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+  "caracteres": 5207,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO BRADESCO SA",
+  "produto": "conta",
+  "url": "https://banco.bradesco/html/classic/produtos-servicos/tipos-de-conta/index.shtm",
+  "caracteres": 5528,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO BRADESCO SA",
+  "produto": "giro",
+  "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+  "caracteres": 4889,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO DO BRASIL S.A.",
+  "produto": "antecipa",
+  "url": "https://www.bb.com.br/pbb/pagina-inicial/empresas/produtos-e-servicos/comercio-exterior/solucoes-internacionais#/",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO DO BRASIL S.A.",
+  "produto": "bem",
+  "url": "https://www.bb.com.br/pbb/pagina-inicial/corporate/produtos-e-servicos/credito/equilibrar-fluxo-de-caixa/bb-capital-de-giro#/",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO DO BRASIL S.A.",
+  "produto": "cartao",
+  "url": "https://www.bb.com.br/eloempresarialinternacional",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO DO BRASIL S.A.",
+  "produto": "cheque",
+  "url": "https://www.bb.com.br/pbb/pagina-inicial/empresas/produtos-e-servicos/comercio-exterior/solucoes-internacionais#/",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO DO BRASIL S.A.",
+  "produto": "conta",
+  "url": "https://www.bb.com.br/pbb/pagina-inicial/empresas/produtos-e-servicos/conta-pj/bb-conta-facil-microempreendedor#/",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO DO BRASIL S.A.",
+  "produto": "giro",
+  "url": "https://www.bb.com.br/pbb/pagina-inicial/corporate/produtos-e-servicos/credito/equilibrar-fluxo-de-caixa/conta-garantida-bb#/",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "BANCO INTER",
+  "produto": "bem",
+  "url": "https://blog.inter.co/como-funciona-o-financiamento-de-carros/",
+  "caracteres": 10361,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO INTER",
+  "produto": "cartao",
+  "url": "https://inter.co/negocie/",
+  "caracteres": 2007,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO INTER",
+  "produto": "cheque",
+  "url": "https://inter.co/tarifas/",
+  "caracteres": 490,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO INTER",
+  "produto": "conta",
+  "url": "https://inter.co/canais-de-atendimento/",
+  "caracteres": 2138,
+  "ok": true
+ },
+ {
+  "instituicao": "BANCO INTER",
+  "produto": "giro",
+  "url": "https://inter.co/pra-voce/emprestimos/home-equity",
+  "caracteres": 2250,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO DO ESTADO DO RS S.A.",
+  "produto": "antecipa",
+  "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx",
+  "caracteres": 631,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO DO ESTADO DO RS S.A.",
+  "produto": "bem",
+  "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx",
+  "caracteres": 631,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO DO ESTADO DO RS S.A.",
+  "produto": "cartao",
+  "url": "https://banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx",
+  "caracteres": 631,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO DO ESTADO DO RS S.A.",
+  "produto": "cheque",
+  "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx",
+  "caracteres": 631,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO DO ESTADO DO RS S.A.",
+  "produto": "giro",
+  "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx",
+  "caracteres": 631,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO DO NORDESTE DO BRASIL S.A.",
+  "produto": "bem",
+  "url": "https://www.bnb.gov.br/cartao-bnb",
+  "caracteres": 3746,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO DO NORDESTE DO BRASIL S.A.",
+  "produto": "cartao",
+  "url": "https://www.bnb.gov.br/pt/empresas/emprestimos/cartao-empresarial",
+  "erro": "HTTPError: HTTP Error 404: ",
+  "ok": false
+ },
+ {
+  "instituicao": "BCO GUANABARA S.A.",
+  "produto": "antecipa",
+  "url": "https://www.bancoguanabara.com.br/",
+  "caracteres": 1230,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO GUANABARA S.A.",
+  "produto": "bem",
+  "url": "https://www.bancoguanabara.com.br/",
+  "caracteres": 1230,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO GUANABARA S.A.",
+  "produto": "cheque",
+  "url": "https://www.bancoguanabara.com.br/",
+  "caracteres": 1230,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO GUANABARA S.A.",
+  "produto": "conta",
+  "url": "https://example.com/mobile-banking",
+  "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai",
+  "ok": false
+ },
+ {
+  "instituicao": "BCO GUANABARA S.A.",
+  "produto": "giro",
+  "url": "https://empresaa1.com/personal_loans",
+  "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "ok": false
+ },
+ {
+  "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+  "produto": "bem",
+  "url": "https://bancomercantil.com.br/",
+  "caracteres": 4236,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+  "produto": "cheque",
+  "url": "https://bancomercantil.com.br/",
+  "caracteres": 4236,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+  "produto": "conta",
+  "url": "https://example.com/mobile-banking",
+  "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai",
+  "ok": false
+ },
+ {
+  "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+  "produto": "giro",
+  "url": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+  "caracteres": 7054,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO SAFRA S.A.",
+  "produto": "antecipa",
+  "url": "https://www.safra.com.br/sobre/open-finance.htm",
+  "caracteres": 13408,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO SAFRA S.A.",
+  "produto": "bem",
+  "url": "https://www.safra.com.br/sobre/open-finance.htm",
+  "caracteres": 13408,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO SAFRA S.A.",
+  "produto": "cartao",
+  "url": "https://www.safra.com.br",
+  "caracteres": 10121,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO SAFRA S.A.",
+  "produto": "cheque",
+  "url": "https://www.safra.com.br/sobre/open-finance.htm",
+  "caracteres": 13408,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO SAFRA S.A.",
+  "produto": "giro",
+  "url": "https://www.safra.com.br/sobre/open-finance.htm",
+  "caracteres": 13408,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO SANTANDER (BRASIL) S.A.",
+  "produto": "cheque",
+  "url": "https://www.santander.com.br/empresas/emprestimos/limite-da-conta",
+  "caracteres": 6300,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO SOFISA S.A.",
+  "produto": "cheque",
+  "url": "https://www.sofisa.com.br",
+  "caracteres": 34,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO VOTORANTIM S.A.",
+  "produto": "bem",
+  "url": "https://www.bv.com.br/",
+  "caracteres": 8414,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO VOTORANTIM S.A.",
+  "produto": "cheque",
+  "url": "https://www.bv.com.br/",
+  "caracteres": 8414,
+  "ok": true
+ },
+ {
+  "instituicao": "BCO VOTORANTIM S.A.",
+  "produto": "giro",
+  "url": "https://www.bv.com.br/",
+  "caracteres": 8414,
+  "ok": true
+ },
+ {
+  "instituicao": "CAIXA ECONOMICA FEDERAL",
+  "produto": "antecipa",
+  "url": "https://www.caixa.gov.br/empresa/credito-financiamento/antecipacao-de-receitas/desconto-de-cheques/Paginas/default.aspx",
+  "caracteres": 6862,
+  "ok": true
+ },
+ {
+  "instituicao": "CAIXA ECONOMICA FEDERAL",
+  "produto": "bem",
+  "url": "https://www.caixa.gov.br/voce/credito-financiamento/veiculos/paginas/default.aspx",
+  "erro": "HTTPError: HTTP Error 404: Not Found",
+  "ok": false
+ },
+ {
+  "instituicao": "CAIXA ECONOMICA FEDERAL",
+  "produto": "cheque",
+  "url": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/cheque-empresa/Paginas/default.aspx",
+  "caracteres": 6604,
+  "ok": true
+ },
+ {
+  "instituicao": "CAIXA ECONOMICA FEDERAL",
+  "produto": "conta",
+  "url": "https://www.caixa.gov.br/voce/poupanca-e-investimentos/poupanca/Paginas/default.aspx",
+  "caracteres": 9909,
+  "ok": true
+ },
+ {
+  "instituicao": "CAIXA ECONOMICA FEDERAL",
+  "produto": "giro",
+  "url": "https://www.caixa.gov.br/ehttps://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/girocaixaempresarialfgi-peac/Paginas/default.aspx",
+  "caracteres": 283,
+  "ok": true
+ },
+ {
+  "instituicao": "CIELO S.A.",
+  "produto": "conta",
+  "url": "https://www.cielo.com.br/pix/termo-de-uso/",
+  "caracteres": 18951,
+  "ok": true
+ },
+ {
+  "instituicao": "CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA",
+  "produto": "conta",
+  "url": "https://ajuda.infinitepay.io/pt-BR/articles/8671635-como-encerrar-minha-conta-infinitepay",
+  "caracteres": 2941,
+  "ok": true
+ },
+ {
+  "instituicao": "CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA",
+  "produto": "giro",
+  "url": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+  "caracteres": 15481,
+  "ok": true
+ },
+ {
+  "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+  "produto": "antecipa",
+  "url": "https://www.sicredi.com.br/site/credito/para-empresa/",
+  "caracteres": 4335,
+  "ok": true
+ },
+ {
+  "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+  "produto": "bem",
+  "url": "https://www.sicredi.com.br/site/credito/para-empresa/",
+  "caracteres": 4335,
+  "ok": true
+ },
+ {
+  "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+  "produto": "cartao",
+  "url": "https://www.sicredi.com.br/site/cartoes/cartao-sicredi-visa-empresas/",
+  "caracteres": 28,
+  "ok": true
+ },
+ {
+  "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+  "produto": "cheque",
+  "url": "https://www.sicredi.com.br/site/conta-empresarial/",
+  "caracteres": 12820,
+  "ok": true
+ },
+ {
+  "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+  "produto": "conta",
+  "url": "https://www.sicredi.com.br/site/conta-empresarial/",
+  "caracteres": 12820,
+  "ok": true
+ },
+ {
+  "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+  "produto": "giro",
+  "url": "https://www.sicredi.com.br/site/credito/para-empresa/",
+  "caracteres": 4335,
+  "ok": true
+ },
+ {
+  "instituicao": "CREFISA S.A. CFI",
+  "produto": "antecipa",
+  "url": "https://www.crefisa.com.br/produtos/",
+  "caracteres": 3432,
+  "ok": true
+ },
+ {
+  "instituicao": "CREFISA S.A. CFI",
+  "produto": "conta",
+  "url": "https://www.crefisa.com.br",
+  "caracteres": 4389,
+  "ok": true
+ },
+ {
+  "instituicao": "CREFISA S.A. CFI",
+  "produto": "giro",
+  "url": "https://www.crefisa.com.br/produtos/",
+  "caracteres": 3432,
+  "ok": true
+ },
+ {
+  "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+  "produto": "antecipa",
+  "url": "https://www.sicoob.com.br/",
+  "caracteres": 5158,
+  "ok": true
+ },
+ {
+  "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+  "produto": "bem",
+  "url": "https://www.sicoob.com.br/",
+  "caracteres": 5158,
+  "ok": true
+ },
+ {
+  "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+  "produto": "cartao",
+  "url": "https://www.sicoobcard.com.br/",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+  "produto": "giro",
+  "url": "https://www.sicoob.com.br/",
+  "caracteres": 5158,
+  "ok": true
+ },
+ {
+  "instituicao": "GETNET ADQUIRENCIA E SERVICOS PARA MEIOS DE PAGAMENTO S A",
+  "produto": "giro",
+  "url": "https://site.getnet.com.br/terms",
+  "erro": "HTTPError: HTTP Error 404: Not Found",
+  "ok": false
+ },
+ {
+  "instituicao": "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
+  "produto": "conta",
+  "url": "https://www.mercadopago.com.br/ajuda/Quero-excluir-minha-conta_4087",
+  "caracteres": 1819,
+  "ok": true
+ },
+ {
+  "instituicao": "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
+  "produto": "giro",
+  "url": "https://www.mercadopago.com.br/ajuda/termos-e-politicas_194",
+  "caracteres": 1819,
+  "ok": true
+ },
+ {
+  "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+  "produto": "cartao",
+  "url": "https://nubank.com.br/contratos",
+  "caracteres": 4238,
+  "ok": true
+ },
+ {
+  "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+  "produto": "conta",
+  "url": "https://nubank.com.br/contratos/termos-e-condicoes-conta-nubank",
+  "caracteres": 16730,
+  "ok": true
+ },
+ {
+  "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+  "produto": "giro",
+  "url": "https://nubank.com.br/contratos/termos-e-condicoes-emprestimo-pessoal",
+  "caracteres": 11899,
+  "ok": true
+ },
+ {
+  "instituicao": "PAGSEGURO",
+  "produto": "cartao",
+  "url": "https://empresaa1.com/creditcards_closing_process",
+  "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "ok": false
+ },
+ {
+  "instituicao": "PAGSEGURO",
+  "produto": "conta",
+  "url": "https://faq.pagbank.com.br/duvida/como-criar-uma-conta-pagbank/383#rmcl",
+  "caracteres": 5331,
+  "ok": true
+ },
+ {
+  "instituicao": "PAGSEGURO",
+  "produto": "giro",
+  "url": "https://empresaa1.com/personal_loans",
+  "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "ok": false
+ },
+ {
+  "instituicao": "PICPAY",
+  "produto": "conta",
+  "url": "https://ajudanegocios.picpay.com/hc/pt-br/articles/15090712869019-Como-fa%C3%A7o-para-encerrar-a-minha-conta-",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "PICPAY",
+  "produto": "giro",
+  "url": "https://cdn.picpay.com/apps/webviews/termos-gerais.pdf",
+  "caracteres": 30098,
+  "ok": true
+ },
+ {
+  "instituicao": "QI SCD S.A.",
+  "produto": "cheque",
+  "url": "https://qitech.app/personal_unarranged_account_overdraft",
+  "caracteres": 0,
+  "ok": true
+ },
+ {
+  "instituicao": "QI SCD S.A.",
+  "produto": "conta",
+  "url": "https://qitech.app/mobile-banking",
+  "caracteres": 0,
+  "ok": true
+ },
+ {
+  "instituicao": "QI SCD S.A.",
+  "produto": "giro",
+  "url": "https://qitech.app/business_loans",
+  "caracteres": 0,
+  "ok": true
+ },
+ {
+  "instituicao": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+  "produto": "conta",
+  "url": "https://faq.recargapay.com.br/hc/pt-br/articles/1500004250142-Como-fecho-meu-cadastro-",
+  "erro": "HTTPError: HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ {
+  "instituicao": "SHOPEE",
+  "produto": "conta",
+  "url": "https://example.com/mobile-banking",
+  "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fai",
+  "ok": false
+ },
+ {
+  "instituicao": "SHOPEE",
+  "produto": "giro",
+  "url": "https://help.shopee.com.br/portal/4/article/76318?previousPage=other+articles",
+  "caracteres": 0,
+  "ok": true
+ },
+ {
+  "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+  "produto": "antecipa",
+  "url": "https://www.sisprimedobrasil.com.br/",
+  "caracteres": 4200,
+  "ok": true
+ },
+ {
+  "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+  "produto": "bem",
+  "url": "https://www.sisprimedobrasil.com.br/",
+  "caracteres": 4200,
+  "ok": true
+ },
+ {
+  "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+  "produto": "cartao",
+  "url": "https://www.sisprimedobrasil.com.br/categoria_produto/cartoes-sisprime/",
+  "caracteres": 6170,
+  "ok": true
+ },
+ {
+  "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+  "produto": "cheque",
+  "url": "https://www.sisprimedobrasil.com.br/",
+  "caracteres": 4200,
+  "ok": true
+ },
+ {
+  "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+  "produto": "conta",
+  "url": "https://www.sisprimedobrasil.com.br/",
+  "caracteres": 4200,
+  "ok": true
+ },
+ {
+  "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+  "produto": "giro",
+  "url": "https://www.sisprimedobrasil.com.br/",
+  "caracteres": 4200,
+  "ok": true
+ },
+ {
+  "instituicao": "STONE PAGAMENTOS S.A.",
+  "produto": "conta",
+  "url": "https://conta.stone.com.br/login",
+  "caracteres": 0,
+  "ok": true
+ },
+ {
+  "instituicao": "STONE PAGAMENTOS S.A.",
+  "produto": "giro",
+  "url": "https://www.stone.com.br/capital-de-giro",
+  "caracteres": 11860,
+  "ok": true
+ }
+]

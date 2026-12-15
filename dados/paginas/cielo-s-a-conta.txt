@@ -1,0 +1,159 @@
+Ir para o conteúdo
+Ir para o menu
+Ir para o rodapé
+Nossas maquininhas
+Tap to Pay no iPhone Receba pagamentos por aproximação no iPhone
+Cielo Flash Venda muito mais rápido
+Cielo Smart Vá além das vendas
+Cielo Tap Venda por aproximação no celular
+Planos Cielo Taxas imperdíveis! Tudo pra você vender mais!
+Link de Pagamento Venda pelas redes sociais
+Cielo Checkout Página de pagamento pronta
+API E-commerce Experiência de pagamento completa
+Split de Pagamento Divida vendas com seus parceiros
+Gestão de Risco Mais segurança nas suas vendas
+Gateway de Pagamento Mais possibilidades de pagamento
+Nossas soluções
+Venda mais e melhore as finanças
+Escolha como Receber Autonomia para o seu dinheiro
+Conversor de Moedas Venda em moeda estrangeira
+Pix Receba o dinheiro na hora
+Gerencie seu negócio
+Minha Conta Cielo Acompanhe suas vendas na tela do celular
+Farol Acompanhe negócios similares ao seu
+Cielo Store Aplicativos para sua maquininha
+Inteligência de Mercado Descubra o ICVA
+Acompanhar pedido
+Central de atendimento
+Atendimento pelo WhatsApp
+Atendimento em Libras
+Escaneie o QR Code, ou acesse a loja de aplicativos do seu celular.
+TERMOS E CONDIÇÕES DE USO DA CONTA Pix
+Estes Termos e Condições de Uso da Conta Pix
+("Termos e Condições")
+regulam a abertura da Conta Pix na Cielo e o seu uso por meio do aplicativo Cielo Gestão (“App”). Este documento é de extrema relevância e afeta diretamente os seus direitos, constituindo um contrato entre você e a Cielo. Por favor, leia-o atentamente antes de dar o aceite.
+A partir do aceite eletrônico a estes Termos e Condições você aceita e concorda com todas as regras aqui estabelecidas, as quais constituem acordo integral entre você e a Cielo com relação à abertura e utilização da Conta Pix na Cielo, cuja finalidade principal é receber recursos provenientes da aceitação de pagamentos por intermédio do Pix via soluções de captura Cielo
+("Pix na Cielo")
+. Também consideraremos que você reafirma sua aceitação a cada vez que receber ou realizar uma transação por meio da Conta Pix na Cielo.
+Toda vez que houver a menção aos termos
+estamos nos referindo à Cielo S.A. – Instituição de Pagamento, com sede na Alameda Xingu, 512, 21° ao 31° andar, Alphaville, Barueri/SP, inscrita no CNPJ/ME sob o n° 01.027.058/0001-91, que é a empresa responsável por sua Conta Cielo; toda vez que houver menção aos termos
+estaremos nos referindo a você, que utiliza ou tem a intenção de passar a utilizar os nossos produtos e serviços, especificamente em relação à Conta Pix na Cielo.
+As definições descritas abaixo, quando utilizadas nestes Termos e Condições correspondem aos seguintes significados:
+Conta Pix na Cielo
+: é a conta de pagamento pré-paga utilizada para recebimento de suas vendas e transferência de valores, a qual será movimentada exclusivamente por meio do Pix;
+: a chave é o nome utilizado para identificar sua Conta Pix na Cielo, a qual representa o endereço da sua Conta Pix na Cielo no Pix. É possível cadastrar quatro tipos de chaves Pix para utilização, sendo: (i) CNPJ; (ii) Número de telefone celular; (iii) E-mail; ou (iv) Chave aleatória;
+: a conta de depósito à vista ou de pagamento de titularidade do Usuário Final Recebedor, a qual deverá ser informada à Cielo para, caso aplicável, ser realizada a transferência automática dos valores aportados na Conta Pix na Cielo, proveniente das vendas realizadas por intermédio do Pix via soluções de captura;
+QR Code (código de resposta rápida)
+: QR Code é uma espécie de código de barras de duas dimensões capaz de armazenar muito mais informações e funciona como uma ferramenta de cobrança. Além da disponibilização e gestão da Conta Pix na Cielo, a Cielo poderá atuar como um canal facilitador para as transações de Pix ao permitir que você disponibilize uma QR Code para capturar suas vendas.
+Mecanismo Especial de Devolução:
+conjunto de regras e de procedimentos operacionais destinado a viabilizar a devolução de um Pix nos casos em que exista fundada suspeita do uso do arranjo para a prática de fraude e naqueles em que se verifique falha operacional no sistema de tecnologia da informação de qualquer dos participantes envolvidos na transação, nos termos do regulamento do Pix.
+2. CONTA Pix na CIELO
+Ao aderir a estes Termos e Condições você abrirá uma conta de pagamento na modalidade pré-paga, gerenciada por nós e de sua titularidade única e exclusiva, destinada ao recebimento e à execução de transações de pagamento e transferências e por meio da qual você terá acesso às funcionalidades previstas nestes Termos e Condições.
+A Cielo poderá ampliar as funcionalidades e/ou serviços, agregando novos serviços e produtos ao App. A primeira transação realizada mediante uso das novas funcionalidades, cujas condições serão disponibilizadas no App, será considerada como aceite e adesão a tais serviços.
+A Cielo não é e não deverá ser considerada parte em qualquer das transações de vendas de produtos e serviços realizadas por você. Nós apenas fornecemos o meio de pagamento, mas toda a responsabilidade em relação ao produto ou serviço vendido ou adquirido é das partes envolvidas na transação.
+Vinculação do Usuário
+Este Contrato terá início na data de aprovação de seu cadastro.
+As comunicações enviadas e/ou disponibilizadas pela Cielo a você por meio do App, e-mail, SMS ou telefones cadastrados por você, serão consideradas válidas e passarão a integrar estes Termos e Condições.
+3. ACESSO - ANÁLISE DE CADASTRO E INFORMAÇÕES
+Acesso à Conta Pix na Cielo
+Você pode ter uma, e apenas uma, Conta Pix na Cielo por CNPJ. Caso seja identificado mais de uma Conta Pix na Cielo para o seu mesmo CNPJ, uma ou todas essas contas poderão ser suspensas ou canceladas pela Cielo.
+Armazenamento de informações. Você entende e aceita que a Cielo armazenará suas informações (cadastrais ou financeiras) pelo prazo de 10 (dez) anos ou prazo máximo exigido pela legislação ou regulamentação em vigor, a contar da data de encerramento da Conta Pix na Cielo
+4. MOVIMENTAÇÃO DA CONTA Pix na CIELO
+A Conta Pix na Cielo pode ser movimentada de duas formas:
+exclusivamente pela Cielo, sendo que, neste caso, a Cielo realizará a transferência automática de recursos provenientes de vendas realizadas por intermédio do Pix, via soluções de captura Cielo, para a Conta de Destino por você indicada; ou
+Ao optar pela transferência automática você:
+concorda que a Cielo atue como sua mandatária na movimentação da conta Pix na Cielo e, em seu nome, realize a transferência automática dos recursos aportados na conta Pix na Cielo para a conta de destino em até 24 (vinte e quatro) horas contadas do aporte dos recursos na conta Pix na Cielo; e
+você concorda que não terá a possibilidade de movimentar a conta Pix na Cielo (incluindo a impossibilidade de realizar o processo de devolução de um Pix) enquanto a Cielo tenha poderes para movimentá-la nos termos do item (a) acima, observado o disposto no item 4.4.1 abaixo.
+A autorização concedida nos termos acima poderá ser revogada por você a qualquer tempo por meio do App disponibilizado pela Cielo. Caso referida autorização seja revogada nos termosdesta Cláusula 4.4.1. você poderá, a partir do momento da revogação, movimentar livremente a Conta Pix na Cielo
+Se você já tiver vinculado uma chave Pix em outra instituição e desejar transferi-la para a Conta Pix na Cielo, também poderá solicitar a portabilidade por meio do App.
+Se a Chave Pix estiver cadastrada na conta de um terceiro, ou seja, outra titularidade, você deverá autorizar a Cielo a reivindicar a Chave Pix para sua Conta Pix na Cielo.
+A Cielo solicitará a exclusão da Chave Pix, de forma automática e sem prévio aviso, nos seguintes casos:
+Suspeita, tentativa ou efetivação de uso fraudulento da Chave Pix;
+Identificação da necessidade de ajuste após processo de verificação de sincronismo de chaves.
+5. COBRANÇAS, TAXAS E TARIFAS
+A Cielo poderá cobrar determinadas taxas e/ou tarifas em razão de transações recebidas na Conta Pix na Cielo.
+Todas as taxas e tarifas aplicáveis às funcionalidades da Conta Pix na Cielo estão disponíveis em nosso Site e/ou App e podem ser consultadas a qualquer momento.
+Na hipótese de você não efetuar o pagamento devido na forma indicada no item anterior, a Cielo poderá se utilizar de qualquer medida judicial ou extrajudicial para receber as tarifas e demais valores devidos, com o acréscimo de atualização monetária e de juros legais, além de multa não compensatória de 2% (dois por cento) calculada sobre o total do valor devido.
+Caso solicite a realização de pagamentos recorrentes ou programados em sua Conta Pix na Cielo, você autoriza a Cielo a debitar, automaticamente, de sua Conta Cielo, os valores referentes à transação contratada de forma recorrente ou programada.
+6. CUIDADOS DA CIELO COM O APP
+Informações Contidas no App
+A Cielo envidará seus melhores esforços para manter as informações da Conta Pix na Cielo atualizadas, completas e precisas. Para esse fim, buscará corrigir o mais rápido possível quaisquer informações imprecisas ou omissões encontradas no sistema Cielo.
+Com relação aos seus dados cadastrais no sistema Cielo, é essencial que você nos mantenha informados a respeito de quaisquer alterações.
+Canal de Atendimento
+As alterações e/ou atualizações relativas aos seus dados cadastrais no Sistema Cielo também poderão ser realizadas por meio dos canais acima.
+Para a sua segurança
+A Cielo providenciará o bloqueio da Conta Pix em até 24 (vinte e quatro) horas, após ser informada sobre a perda, roubo ou furto de seus dados de login e senha. A Cielo e seus parceiros não se responsabilizam pelas transações realizadas antes da efetiva comunicação e/ou solicitação de bloqueio pelo Usuário.
+Aviso de Privacidade e Confidencialidade
+Os dados e informações coletados pela Cielo incluem:
+localização do usuário ao utilizar o App
+localização do usuário enquanto usa o seu smartphone para outras finalidades que não o App;
+estatísticas de engajamento com outros aplicativos;
+tipo de rede utilizada (móvel/wifi) e operadora;
+marca e modelo de dispositivo móvel utilizado; e
+identificação única criptografada do usuário do App.
+7. RESPONSABILIDADE DO USUÁRIO
+Para o devido acesso e uso da sua Conta Pix na Cielo, você reconhece e aceita que deverá:
+(i) arcar com eventuais custos adicionais de conexão e acesso à internet para realização de transações;
+(ii) quando solicitado, fornecer somente informações verdadeiras, exatas, atuais e completas à Cielo;
+(iii) atualizar imediatamente tais informações sempre que houver quaisquer alterações; e
+(iv) respeitar os Direitos de Propriedade Intelectual da Cielo (conforme definido abaixo), entre outros.
+Restrições. É vedado ao Usuário praticar os seguintes atos durante a utilização do sistema Cielo, entre outros previstos na legislação aplicável:
+(i) violar qualquer lei ou regulamento municipal, nacional ou internacional que seja integrado ao ordenamento jurídico brasileiro, ou ainda que, por qualquer razão legal, deva ser no Brasil aplicado;
+(ii) praticar atos contrários à moral e aos bons costumes;.
+(iii) utilizar a sua Conta Pix na Cielo por meio do App para ações não permitidas pela legislação ou que resultem em benefícios diretos ou indiretos para agentes criminosos e/ou quaisquer práticas ilícitas;
+(iv) realizar engenharia reversa dos sistemas da Cielo;
+(v) assumir a personalidade ou identidade de outra pessoa, física ou jurídica;
+(vi) carregar, transmitir, divulgar, exibir, enviar, ou de qualquer outra forma tornar disponível qualquer conteúdo que seja ilegal, incluindo, mas não se limitando a, conteúdo que seja ofensivo à honra e à privacidade de terceiros, falso, pornográfico, obsceno, difamatório ou calunioso, vulgar, preconceituoso, ou que possa gerar qualquer responsabilidade civil ou criminal de acordo com a lei;
+(vii) carregar, transmitir, divulgar, exibir, enviar, ou de qualquer forma tornar disponível qualquer conteúdo que viole quaisquer direitos de terceiro;
+(viii) carregar, transmitir, divulgar, exibir, enviar, ou de qualquer forma tornar disponível qualquer tipo de anúncio, propaganda ou material promocional não solicitado ou não autorizado pela Cielo, tais como mensagens não solicitadas ou mensagens enviadas em massa;
+(ix) carregar, transmitir, divulgar, exibir, enviar, ou de qualquer forma tornar disponível qualquer conteúdo que contenha vírus ou qualquer outro código, arquivo ou programa de computador com o propósito de interromper, destruir ou limitar a funcionalidade de qualquer software, hardware ou equipamento;
+(x) ameaçar, coagir ou de qualquer forma constranger os demais Usuários;
+(xi) violar direitos de sigilo e privacidade de terceiros; e
+(xii) praticar quaisquer atos que direta ou indiretamente, no todo ou em parte, possam causar prejuízo à Cielo, a outros Usuários ou a qualquer terceiro.
+Você reconhece que todo sistema que depende de internet está sujeito a falhas e indisponibilidade. Assim, não haverá responsabilidade da Cielo ou de seus parceiros em caso de indisponibilidade temporária da Conta Pix na Cielo, sendo que nessas hipóteses você poderá entrar em contato com a Cielo através dos Canais de Atendimento.
+8. PROPRIEDADE INTELECTUAL
+O App e/ou Site e seu conteúdo, bem como quaisquer outros textos, gráficos, imagens, fotos, ilustrações, marcas comerciais, nomes comerciais, marcas de serviço, logotipos, informações, código-fonte, layouts, nomes de domínio, software, know-how, e outros materiais são todos protegidos por direito de propriedade intelectual (“Direito de Propriedade Intelectual”).
+Todos os Direitos de Propriedade Intelectual presentes no App são da Cielo. A exploração comercial, transmissão, divulgação, modificação, reprodução, cópia ou quaisquer outras formas de utilização comercial de tal conteúdo pelo usuário são rigorosamente proibidas.
+O uso não autorizado de qualquer marca, logotipo e/ou design da Cielo é vedado e sujeitará o usuário às penalidades previstas em lei, especialmente na Lei 9.279 de 1996 (“Lei da Propriedade Industrial”).
+Vigência destes Termos e Condições
+Cancelamento pela Cielo
+A Cielo poderá rescindir estes Termos e Condições e interromper o fornecimento dos serviços e/ou funcionalidade do Pix na Cielo ao Usuário, sem aplicação de qualquer penalidade, nos seguintes casos:
+(i) uso do Pix por parte do Usuário em desconformidade com a regulamentação aplicável;
+(ii) inatividade da Conta Pix na Cielo por período superior a 90 (noventa) dias corridos;
+(iii) suspeita ou confirmação de fraude praticada pelo Usuário no âmbito da Conta Pix na Cielo;
+(v) decretação de falência, recuperação judicial, extrajudicial ou insolvência civil do Usuário, quando pessoa jurídica; e
+(vi) mediante aviso prévio ao Usuário, com antecedência mínima de 7 (sete) dias.
+Cancelamento pelo Usuário
+O Usuário poderá solicitar o cancelamento de sua Conta Pix na Cielo e/ou, quando aplicável, junto ao Canal de Atendimento, a qualquer momento, sendo desnecessária a apresentação de justificativa
+Na hipótese de cancelamento da Conta Pix na Cielo por qualquer motivo, caso o Usuário tenha saldo disponível em sua Conta Pix no momento da rescisão, o Usuário deverá comunicar à Cielo para que esta promova a devolução do respectivo valor, por meio de depósito em conta corrente e/ou de pagamento de sua titularidade.
+10. INDENIZAÇÃO
+11. COMUNICAÇÕES
+Você reconhece, desde já, que todo acesso ao App ocorrerá apenas mediante autenticação própria, de forma que ficam inteiramente validadas e com força probatória perante qualquer juízo ou tribunal todas as comunicações enviadas e/ou disponibilizadas pela Cielo no mencionado App, devendo ser consideradas válidas e eficazes
+12. MANUTENÇÃO E INTERRUPÇÃO DE FUNCIONALIDADES
+A Cielo se reserva o direito de promover, a qualquer momento, manutenções, modificações ou atualizações em seu sistema, de modo que os serviços e/ou funcionalidades do App e/ou do Site, incluindo da Conta Pix na Cielo poderão ficar temporariamente indisponíveis.
+Além disso, a Cielo poderá interromper ou alterar o fornecimento de determinadas funcionalidades e/ou serviços do App e/ou Site da Conta Pix na Cielo, mediante notificação dos usuários sobre tais alterações com antecedência mínima de 7 (sete) dias
+13. SEGURANÇA DO USUÁRIO
+14. PREVENÇÃO À LAVAGEM DE DINHEIRO
+Você declara ter conhecimento e se compromete a cumprir os procedimentos de prevenção e combate às atividades relacionadas aos crimes de lavagem de dinheiro e ocultação de bens,direitos e valores, nos termos da Lei nº 9.613, de 3 de março de 1998 e Circular do Banco Central do Brasil nº 3.978, de 23 de janeiro de 2020
+15. DEVOLUÇÃO EM CASO DE FUNDADA SUSPEITA DE FRAUDE
+Havendo fundada suspeita de fraude, o usuário, ao aceitar este termo,
+AUTORIZA a Cielo a realizar bloqueio em sua conta transacional,
+em relação aos valores cuja devolução é solicitada, ou, caso não haja saldo suficiente, a bloquear o valor correspondente ao saldo disponível na mencionada conta.
+Na hipótese de ser confirmada a fraude do usuário, poderá a Cielo realizar a devolução do valor reclamado por meio do Mecanismo Especial de Devolução ao usuário solicitante.
+16. DISPOSIÇÕES GERAIS
+Os títulos são apenas para efeitos de referência e de forma alguma definem, limitam, determinam a interpretação ou descrevem a abrangência ou extensão da respectiva seção.
+Nós poderemos ceder os direitos e obrigações decorrentes destes Termos e Condições para terceiros, sejam do mesmo grupo econômico ou não. No entanto, tendo em vista o caráter pessoal e intransferível de sua Conta Cielo, seus direitos não poderão ser cedidos ou transferidos sem nosso prévio consentimento.
+A falha da Cielo em impor o cumprimento deste Termos e Condições por você ou por qualquer outro usuário não constitui renúncia dos direitos da Cielo para aplicá-los em ocasiões similares ou futuras.
+A Cielo poderá alterar estes Termos e Condições a qualquer tempo, mediante publicação do documento atualizado em seus canais (incluindo o App e o Site), aplicando-se, automaticamente, a nova versão deste instrumento, independentemente de novo aceite pelo Usuário
+Caso o Usuário, por qualquer motivo, não concorde com a nova versão dos Termos e Condições, deverá comunicar a Cielo, por meio dos Canais de Atendimento, dentro do prazo de 7 (sete) dias, contado a partir da data de sua publicação.
+Na hipótese de não haver manifestação expressa do Usuário a respeito de sua discordância em relação à nova versão dos Termos e Condições dentro do prazo mencionado acima, presumir-se-á a sua concordância.
+Fica eleito pela Cielo e o usuário o Foro da Comarca da Capital do Estado de São Paulo para dirimir quaisquer questões relativas aos presentes Termos e Condições.
+Produtos Cielo
+Conheça a Cielo
+Trabalhe conosco
+Portal de Desenvolvedores
+ICVA e Release
+Central de Ajuda
+CNPJ: 01.027. 058/0001-91 • Endereço da sede: Alameda Xingu, 512 – 21º ao 25º andar – Alphaville – SP – CEP: 06455-030
+Copyright © 2025 Cielo S.A. – Instituição de Pagamento. Todos os direitos reservados.
+Nos acompanhe:

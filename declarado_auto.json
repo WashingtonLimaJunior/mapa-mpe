@@ -1,0 +1,842 @@
+{
+ "gerado_em": "2026-12-15",
+ "evidencia": "declarado",
+ "paginas": 65,
+ "mecanismos_observados": [
+  {
+   "instituicao": "Banco Bradesco S.A.",
+   "produto": "cheque",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Cheque Empresarial Bradesco | Limites em Conta-Corrente | Bradesco",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "limite_recomposto",
+     "trecho": "Limite de crédito rotativo disponível em conta-corrente para uso emergencial"
+    },
+    {
+     "id": "juros_carencia_limite",
+     "trecho": "Até 5 dias sem juros*"
+    },
+    {
+     "id": "encargo_sobre_uso",
+     "trecho": "Encargo somente sobre o valor usado"
+    },
+    {
+     "id": "data_encargo_escolhida",
+     "trecho": "Escolha a data de pagamento dos encargos"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "A contratação pode ser feita diretamente nas agências do Bradesco, bem como pelo app PJ"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "antecipa",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/antecipacao-de-recebiveis.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Antecipação de Recebíveis | Empréstimos e Financiamentos | Bradesco",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Antecipe o valor de suas vendas pelo App ou Net Empresa"
+    },
+    {
+     "id": "antecipacao_imediata",
+     "trecho": "Antecipe o valor das suas vendas a prazo com cartão e receba à vista."
+    },
+    {
+     "id": "sem_garantia_adicional",
+     "trecho": "Sem garantias adicionais"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "cheque",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Cheque Empresarial Bradesco | Limites em Conta-Corrente | Bradesco",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "limite_recomposto",
+     "trecho": "Limite de crédito rotativo disponível em conta-corrente para uso emergencial"
+    },
+    {
+     "id": "juros_carencia_limite",
+     "trecho": "Até 5 dias sem juros*"
+    },
+    {
+     "id": "encargo_sobre_uso",
+     "trecho": "Encargo somente sobre o valor usado"
+    },
+    {
+     "id": "data_encargo_escolhida",
+     "trecho": "Escolha a data de pagamento dos encargos"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "A contratação pode ser feita diretamente nas agências do Bradesco, bem como pelo app PJ"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "conta",
+   "fonte": "https://banco.bradesco/html/classic/produtos-servicos/tipos-de-conta/index.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Bradesco – Para Você | Tipos de Contas",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Acesse sua conta pelo Aplicativo Bradesco Ok"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "giro",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Capital de Giro | Empréstimos e Financiamentos | Bradesco",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "taxa_por_garantia",
+     "trecho": "Taxas diferenciadas, de acordo com a garantia da operação."
+    },
+    {
+     "id": "carencia_primeira_parcela",
+     "trecho": "Pague a 1ª parcela em até 90 dias"
+    },
+    {
+     "id": "fopag_digital",
+     "trecho": "** Somente para a Empresa que tem a Folha de Pagamento no Bradesco."
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO INTER",
+   "produto": "bem",
+   "fonte": "https://blog.inter.co/como-funciona-o-financiamento-de-carros/",
+   "lido_em": "2026-12-15",
+   "titulo": "",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Comprovante de rendimentos (folha de pagamento, declaração de IRPF, extrato bancário ou outros);"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO INTER",
+   "produto": "cartao",
+   "fonte": "https://inter.co/negocie/",
+   "lido_em": "2026-12-15",
+   "titulo": "Negociação de Dívidas Simples e 100% Online - Inter",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Negociação de Dívidas Simples e 100% Online - Inter"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO INTER",
+   "produto": "cheque",
+   "fonte": "https://inter.co/tarifas/",
+   "lido_em": "2026-12-15",
+   "titulo": "Inter | Conta gratuita e muitos outros serviços",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Inter | Conta gratuita e muitos outros serviços"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO DO NORDESTE DO BRASIL S.A.",
+   "produto": "bem",
+   "fonte": "https://www.bnb.gov.br/cartao-bnb",
+   "lido_em": "2026-12-15",
+   "titulo": "Cartão BNB – crédito rotativo pré-aprovado para aquisição de bens, insumos e capital de giro - Portal Banco do Nordeste",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "linha_fomento",
+     "trecho": "rotativo pré-aprovado com recursos do FNE para"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO GUANABARA S.A.",
+   "produto": "antecipa",
+   "fonte": "https://www.bancoguanabara.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Página Inicial | Banco Guanabara",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "assessoria",
+     "trecho": "Consultoria Financeira"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO GUANABARA S.A.",
+   "produto": "bem",
+   "fonte": "https://www.bancoguanabara.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Página Inicial | Banco Guanabara",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "assessoria",
+     "trecho": "Consultoria Financeira"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO GUANABARA S.A.",
+   "produto": "cheque",
+   "fonte": "https://www.bancoguanabara.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Página Inicial | Banco Guanabara",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "assessoria",
+     "trecho": "Consultoria Financeira"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "bem",
+   "fonte": "https://bancomercantil.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Banco Mercantil: o melhor ecossistema do público 50+ | Banco Mercantil",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "seguro_incluso",
+     "trecho": "Seguro Prestamista"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "cheque",
+   "fonte": "https://bancomercantil.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Banco Mercantil: o melhor ecossistema do público 50+ | Banco Mercantil",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "seguro_incluso",
+     "trecho": "Seguro Prestamista"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "giro",
+   "fonte": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+   "lido_em": "2026-12-15",
+   "titulo": "Empréstimo consignado INSS com menores taxas | Mercantil | Banco Mercantil",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "seguro_incluso",
+     "trecho": "Seguro Prestamista"
+    },
+    {
+     "id": "taxa_por_relacionamento",
+     "trecho": "Descontos ou até gratuidade na mensalidade da conta-corrente, de acordo com o seu relacionamento com o Banco Mercantil."
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO SAFRA S.A.",
+   "produto": "antecipa",
+   "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+   "lido_em": "2026-12-15",
+   "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+   "escopo": "pagina",
+   "produtos_da_pagina": 4,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO SAFRA S.A.",
+   "produto": "bem",
+   "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+   "lido_em": "2026-12-15",
+   "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+   "escopo": "pagina",
+   "produtos_da_pagina": 4,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO SAFRA S.A.",
+   "produto": "cartao",
+   "fonte": "https://www.safra.com.br",
+   "lido_em": "2026-12-15",
+   "titulo": "Banco Safra: excelência para os seus investimentos | Safra",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    },
+    {
+     "id": "pontos_programa",
+     "trecho": "Programa de pontos, salas VIP ao redor do mundo e sofisticação em cada experiência."
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO SAFRA S.A.",
+   "produto": "cheque",
+   "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+   "lido_em": "2026-12-15",
+   "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+   "escopo": "pagina",
+   "produtos_da_pagina": 4,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO SAFRA S.A.",
+   "produto": "giro",
+   "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+   "lido_em": "2026-12-15",
+   "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+   "escopo": "pagina",
+   "produtos_da_pagina": 4,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO SANTANDER (BRASIL) S.A.",
+   "produto": "cheque",
+   "fonte": "https://www.santander.com.br/empresas/emprestimos/limite-da-conta",
+   "lido_em": "2026-12-15",
+   "titulo": "Limite da conta | Santander Empresas",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "juros_carencia_limite",
+     "trecho": "Santander Master para Empresas: 5 dias sem juros no limite da conta¹ ao cadastrar e manter o CNPJ como chave pix."
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Outra opção é entrar em contato com o seu gerente de relacionamento, pedir por mais informações e solicitar a contratação do Limite da Conta."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Para acompanhar o ciclo do contrato, acesse o app ou internet banking Santander Empresas:"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO VOTORANTIM S.A.",
+   "produto": "bem",
+   "fonte": "https://www.bv.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito para suas conquistas | banco BV",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "100% online, pelo App BV ou site."
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO VOTORANTIM S.A.",
+   "produto": "cheque",
+   "fonte": "https://www.bv.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito para suas conquistas | banco BV",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "100% online, pelo App BV ou site."
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO VOTORANTIM S.A.",
+   "produto": "giro",
+   "fonte": "https://www.bv.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito para suas conquistas | banco BV",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "100% online, pelo App BV ou site."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "cheque",
+   "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/cheque-empresa/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Cheque Empresa Caixa, Crédito Direto na sua Conta",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "juros_dias_uteis",
+     "trecho": "Os juros são cobrados apenas pelos dias úteis de utilização do limite."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "conta",
+   "fonte": "https://www.caixa.gov.br/voce/poupanca-e-investimentos/poupanca/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Poupança - Tipos de Investimento | CAIXA",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "​Abertura e movimentação pelo App CAIXA com atendimento digital personalizado!"
+    },
+    {
+     "id": "fgc_cobertura",
+     "trecho": "A forma mais segura para começar a investir e ainda conta com garantia do FGC - Fundo Garantidor de Crédito.​"
+    }
+   ]
+  },
+  {
+   "instituicao": "CIELO S.A.",
+   "produto": "conta",
+   "fonte": "https://www.cielo.com.br/pix/termo-de-uso/",
+   "lido_em": "2026-12-15",
+   "titulo": "Termo de uso",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "api_erp",
+     "trecho": "API E-commerce Experiência de pagamento completa"
+    }
+   ]
+  },
+  {
+   "instituicao": "CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA",
+   "produto": "giro",
+   "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+   "lido_em": "2026-12-15",
+   "titulo": "InfinitePay | Cédula de Crédito Bancário",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "pix_pj",
+     "trecho": "Pix ilimitado e gratuito"
+    },
+    {
+     "id": "pontos_programa",
+     "trecho": "O programa de recompensas da InfinitePay"
+    },
+    {
+     "id": "gestao_cobranca",
+     "trecho": "a) O EMITENTE incorrer em processo de insolvência civil, entrar em processo de liquidação extrajudicial, tiver sua falência decretada ou requerer recuperação judicial, dissolução amigável ou"
+    },
+    {
+     "id": "seguro_incluso",
+     "trecho": "Parágrafo Terceiro - O valor do prêmio do seguro prestamista e sua forma de pagamento serão informados previamente ao EMITENTE, e eventuais solicitações de cancelamento do seguro formalizado"
+    },
+    {
+     "id": "api_erp",
+     "trecho": "Política de Uso de Dados Provenientes das APIs do Google"
+    }
+   ]
+  },
+  {
+   "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+   "produto": "antecipa",
+   "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito para empresas: PEAC, capital de giro e mais",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "fundo_aval",
+     "trecho": "Crédito para empresas: PEAC, capital de giro e mais"
+    },
+    {
+     "id": "linha_fomento",
+     "trecho": "Crédito para empresas: PEAC, capital de giro e mais"
+    }
+   ]
+  },
+  {
+   "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+   "produto": "bem",
+   "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito para empresas: PEAC, capital de giro e mais",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "fundo_aval",
+     "trecho": "Crédito para empresas: PEAC, capital de giro e mais"
+    },
+    {
+     "id": "linha_fomento",
+     "trecho": "Crédito para empresas: PEAC, capital de giro e mais"
+    }
+   ]
+  },
+  {
+   "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+   "produto": "cheque",
+   "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+   "lido_em": "2026-12-15",
+   "titulo": "Conta empresarial Sicredi: abra a conta PJ da sua empresa",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Pelo aplicativo e pelo Internet Banking, faz consultas, pagamentos e outras operações."
+    },
+    {
+     "id": "plataforma_pj",
+     "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
+    },
+    {
+     "id": "multiusuario_alcada",
+     "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
+    },
+    {
+     "id": "fopag_digital",
+     "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
+    },
+    {
+     "id": "pix_pj",
+     "trecho": "Pix PJ sem custo pelos canais digitais."
+    },
+    {
+     "id": "conciliacao",
+     "trecho": "Receba vendas de várias máquinas de cartões na sua conta PJ do Sicredi e simplifique a conciliação do caixa."
+    },
+    {
+     "id": "parcelamento_fatura",
+     "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
+    },
+    {
+     "id": "pontos_programa",
+     "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
+    },
+    {
+     "id": "taxa_por_relacionamento",
+     "trecho": "A partir daí, a empresa tem direito a voto nas assembleias e participa dos resultados, apurados conforme o relacionamento ao longo do ano e a decisão da assembleia."
+    },
+    {
+     "id": "fgc_cobertura",
+     "trecho": "proteção do FGCoop (Fundo Garantidor do Cooperativismo de Crédito) de até R$ 250 mil por CNPJ, complementada pela solidez do Sicredi Fundos Garantidores (SFG)"
+    }
+   ]
+  },
+  {
+   "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+   "produto": "conta",
+   "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+   "lido_em": "2026-12-15",
+   "titulo": "Conta empresarial Sicredi: abra a conta PJ da sua empresa",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Pelo aplicativo e pelo Internet Banking, faz consultas, pagamentos e outras operações."
+    },
+    {
+     "id": "plataforma_pj",
+     "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
+    },
+    {
+     "id": "multiusuario_alcada",
+     "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
+    },
+    {
+     "id": "fopag_digital",
+     "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
+    },
+    {
+     "id": "pix_pj",
+     "trecho": "Pix PJ sem custo pelos canais digitais."
+    },
+    {
+     "id": "conciliacao",
+     "trecho": "Receba vendas de várias máquinas de cartões na sua conta PJ do Sicredi e simplifique a conciliação do caixa."
+    },
+    {
+     "id": "parcelamento_fatura",
+     "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
+    },
+    {
+     "id": "pontos_programa",
+     "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
+    },
+    {
+     "id": "taxa_por_relacionamento",
+     "trecho": "A partir daí, a empresa tem direito a voto nas assembleias e participa dos resultados, apurados conforme o relacionamento ao longo do ano e a decisão da assembleia."
+    },
+    {
+     "id": "fgc_cobertura",
+     "trecho": "proteção do FGCoop (Fundo Garantidor do Cooperativismo de Crédito) de até R$ 250 mil por CNPJ, complementada pela solidez do Sicredi Fundos Garantidores (SFG)"
+    }
+   ]
+  },
+  {
+   "instituicao": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+   "produto": "giro",
+   "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito para empresas: PEAC, capital de giro e mais",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "fundo_aval",
+     "trecho": "Crédito para empresas: PEAC, capital de giro e mais"
+    },
+    {
+     "id": "linha_fomento",
+     "trecho": "Crédito para empresas: PEAC, capital de giro e mais"
+    }
+   ]
+  },
+  {
+   "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+   "produto": "antecipa",
+   "fonte": "https://www.sicoob.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Sicoob | Seja um Cooperado e Participe dos Resultados",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "pontos_programa",
+     "trecho": "Coopera Programa de Fidelidade e Marketplace"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Abra uma conta para eles pelo App Sicoob."
+    },
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Conta corrente sem tarifas"
+    }
+   ]
+  },
+  {
+   "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+   "produto": "bem",
+   "fonte": "https://www.sicoob.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Sicoob | Seja um Cooperado e Participe dos Resultados",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "pontos_programa",
+     "trecho": "Coopera Programa de Fidelidade e Marketplace"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Abra uma conta para eles pelo App Sicoob."
+    },
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Conta corrente sem tarifas"
+    }
+   ]
+  },
+  {
+   "instituicao": "Confederacao Nacional das Cooperativas do Sicoob",
+   "produto": "giro",
+   "fonte": "https://www.sicoob.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "Sicoob | Seja um Cooperado e Participe dos Resultados",
+   "escopo": "pagina",
+   "produtos_da_pagina": 3,
+   "achados": [
+    {
+     "id": "pontos_programa",
+     "trecho": "Coopera Programa de Fidelidade e Marketplace"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Abra uma conta para eles pelo App Sicoob."
+    },
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Conta corrente sem tarifas"
+    }
+   ]
+  },
+  {
+   "instituicao": "CREFISA S.A. CFI",
+   "produto": "conta",
+   "fonte": "https://www.crefisa.com.br",
+   "lido_em": "2026-12-15",
+   "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade.",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "recebimento_d0",
+     "trecho": "e receba no mesmo dia!"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Pelo App Crefisa Mais, você faz seu empréstimo 100% online, sem sair de casa."
+    }
+   ]
+  },
+  {
+   "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "produto": "cartao",
+   "fonte": "https://nubank.com.br/contratos",
+   "lido_em": "2026-12-15",
+   "titulo": "Contratos | Nubank",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "parcelamento_fatura",
+     "trecho": "Juros de parcelamento da fatura"
+    }
+   ]
+  },
+  {
+   "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "produto": "conta",
+   "fonte": "https://nubank.com.br/contratos/termos-e-condicoes-conta-nubank",
+   "lido_em": "2026-12-15",
+   "titulo": "Contrato de Conta | Nubank",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Você pode consultar as autorizações de débito automático ativas e os valores previstos para débito nos próximos dias pelo aplicativo do Nubank, em área específica da sua conta."
+    },
+    {
+     "id": "gestao_cobranca",
+     "trecho": "ônus ou custas, despesas com registros cartoriais e gastos judiciais ou extrajudiciais, protestos, elaboração de cadastros ou outros custos para manter a segurança, manutenção, comprov"
+    }
+   ]
+  },
+  {
+   "instituicao": "PAGSEGURO",
+   "produto": "conta",
+   "fonte": "https://faq.pagbank.com.br/duvida/como-criar-uma-conta-pagbank/383#rmcl",
+   "lido_em": "2026-12-15",
+   "titulo": "Como criar uma conta PagBank? - Dúvidas | PagBank",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "conciliacao",
+     "trecho": "Conciliação Financeira"
+    },
+    {
+     "id": "fopag_digital",
+     "trecho": "Folha de Pagamento"
+    }
+   ]
+  },
+  {
+   "instituicao": "STONE PAGAMENTOS S.A.",
+   "produto": "giro",
+   "fonte": "https://www.stone.com.br/capital-de-giro",
+   "lido_em": "2026-12-15",
+   "titulo": "Empréstimo para PJ: Capital de giro Stone pro seu caixa nunca para | Stone",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "linha_fomento",
+     "trecho": "Linhas BNDES e Sebrae"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Contrate direto pelo app ou converse com nosso time pra tirar dúvidas."
+    },
+    {
+     "id": "fundo_aval",
+     "trecho": "FGI PEAC: CAPITAL DE GIRO FACILITADO PELO BNDES COM TAXAS A PARTIR DE 1,75% AO MÊS"
+    }
+   ]
+  }
+ ]
+}
