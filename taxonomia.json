@@ -58,63 +58,1460 @@
     "custo": "O que a empresa paga",
     "acesso": "Quem pode contratar e como",
     "operacao": "Como funciona no dia a dia",
-    "beneficio": "O que a empresa ganha além do produto"
+    "beneficio": "O que a empresa ganha além do produto",
+    "mecanismo": "O que o banco deixa a empresa fazer"
   },
   "atributos": [
-    {"id": "taxa_juros", "eixo": "custo", "rotulo": "Taxa de juros", "definicao": "Faixa de juros cobrada, com a unidade e o indexador declarados.", "tipo": "faixa_percentual", "unidade": "% a.m.", "produtos": ["giro", "cheque", "antecipa", "bem", "cartao"], "origem": ["regulado", "registro", "emissor"]},
-    {"id": "indexador", "eixo": "custo", "rotulo": "Indexador", "definicao": "Índice ao qual a taxa é atrelada, quando a operação é pós-fixada.", "tipo": "enum", "dominio": ["PRE_FIXADO", "CDI", "SELIC", "IPCA", "TR", "TJLP", "TLP", "OUTRO"], "produtos": ["giro", "cheque", "antecipa", "bem", "caixa"], "origem": ["regulado"]},
-    {"id": "tarifa_contratacao", "eixo": "custo", "rotulo": "Tarifa de contratação", "definicao": "Valor cobrado uma vez na abertura da operação, do tipo TAC ou tarifa de cadastro.", "tipo": "moeda", "unidade": "R$", "produtos": ["giro", "antecipa", "bem", "conta"], "origem": ["regulado", "registro", "emissor"]},
-    {"id": "mensalidade", "eixo": "custo", "rotulo": "Mensalidade do pacote", "definicao": "Valor fixo mensal do pacote de serviços da conta.", "tipo": "moeda", "unidade": "R$/mês", "produtos": ["conta"], "origem": ["regulado", "registro", "emissor"]},
-    {"id": "isencao_condicionada", "eixo": "custo", "rotulo": "Condição para isenção", "definicao": "O que a empresa precisa fazer para deixar de pagar a mensalidade ou a tarifa.", "tipo": "enum", "dominio": ["sem_isencao", "saldo_minimo", "movimentacao_minima", "faturamento_minimo", "tempo_de_conta", "produto_adicional", "isento_sempre"], "produtos": ["conta", "cartao", "maquininha"], "origem": ["emissor"]},
-    {"id": "anuidade", "eixo": "custo", "rotulo": "Anuidade do cartão", "definicao": "Valor anual do cartão, por titular e por adicional.", "tipo": "moeda", "unidade": "R$/ano", "produtos": ["cartao"], "origem": ["regulado", "emissor"]},
-    {"id": "mdr", "eixo": "custo", "rotulo": "Taxa de desconto", "definicao": "Percentual retido sobre cada venda, por função e por prazo de recebimento.", "tipo": "faixa_percentual", "unidade": "% da venda", "produtos": ["maquininha"], "origem": ["regulado", "mercado", "emissor"]},
-    {"id": "aluguel_maquina", "eixo": "custo", "rotulo": "Aluguel da maquininha", "definicao": "Valor mensal do equipamento, quando não é venda.", "tipo": "moeda", "unidade": "R$/mês", "produtos": ["maquininha"], "origem": ["emissor"]},
-    {"id": "taxa_antecipacao", "eixo": "custo", "rotulo": "Taxa de antecipação", "definicao": "Custo de receber antes do prazo o que já foi vendido.", "tipo": "faixa_percentual", "unidade": "% a.m.", "produtos": ["antecipa", "maquininha"], "origem": ["regulado", "emissor"]},
-    {"id": "iof_incluso", "eixo": "custo", "rotulo": "IOF embutido", "definicao": "Se o custo declarado já inclui o IOF da operação.", "tipo": "booleano", "produtos": ["giro", "cheque", "antecipa", "bem"], "origem": ["emissor"]},
-    {"id": "custo_efetivo_total", "eixo": "custo", "rotulo": "CET declarado", "definicao": "Custo efetivo total informado pela instituição, somando juros, tarifas e tributos.", "tipo": "faixa_percentual", "unidade": "% a.a.", "produtos": ["giro", "bem", "antecipa", "cheque"], "origem": ["emissor"]},
-
-    {"id": "publico_alvo", "eixo": "acesso", "rotulo": "Porte atendido", "definicao": "Porte de empresa a que o produto se destina, como a instituição declara.", "tipo": "multi_enum", "dominio": ["MEI", "microempresa", "pequena", "media", "grande", "qualquer"], "produtos": ["conta", "giro", "cheque", "antecipa", "cartao", "maquininha", "bem", "caixa", "cambio", "seguro"], "origem": ["emissor"]},
-    {"id": "faturamento_exigido", "eixo": "acesso", "rotulo": "Faixa de faturamento", "definicao": "Faturamento anual mínimo ou máximo exigido para contratar.", "tipo": "faixa_moeda", "unidade": "R$/ano", "produtos": ["conta", "giro", "cartao", "maquininha"], "origem": ["emissor"]},
-    {"id": "tempo_minimo_cnpj", "eixo": "acesso", "rotulo": "Tempo mínimo de CNPJ", "definicao": "Idade mínima da empresa exigida para contratar.", "tipo": "duracao", "unidade": "meses", "produtos": ["giro", "cheque", "antecipa", "cartao", "bem"], "origem": ["emissor"]},
-    {"id": "exige_conta", "eixo": "acesso", "rotulo": "Exige conta na instituição", "definicao": "Se é preciso ter conta aberta para contratar o produto.", "tipo": "booleano", "produtos": ["giro", "cheque", "antecipa", "cartao", "maquininha", "bem"], "origem": ["emissor"]},
-    {"id": "garantias_aceitas", "eixo": "acesso", "rotulo": "Garantias aceitas", "definicao": "Tipos de garantia que a instituição aceita na operação.", "tipo": "multi_enum", "dominio": ["sem_garantia", "aval", "fianca", "recebiveis", "duplicatas", "imovel", "veiculo", "maquinas", "aplicacao_financeira", "fgi_fampe", "outras"], "produtos": ["giro", "antecipa", "bem", "cheque"], "origem": ["regulado", "emissor"]},
-    {"id": "fundo_garantidor", "eixo": "acesso", "rotulo": "Fundo garantidor de aval", "definicao": "Se a operação pode usar fundo público de aval, como FGI ou FAMPE, que substitui garantia própria.", "tipo": "enum", "dominio": ["nao", "FGI", "FAMPE", "FGO", "outro"], "produtos": ["giro", "bem"], "origem": ["emissor", "mercado"]},
-    {"id": "canais_contratacao", "eixo": "acesso", "rotulo": "Canais de contratação", "definicao": "Por onde a empresa contrata o produto.", "tipo": "multi_enum", "dominio": ["app", "internet_banking", "agencia", "gerente", "telefone", "whatsapp", "correspondente", "api"], "produtos": ["conta", "giro", "cheque", "antecipa", "cartao", "maquininha", "bem", "caixa"], "origem": ["regulado", "emissor"]},
-    {"id": "contratacao_100_digital", "eixo": "acesso", "rotulo": "Contratação totalmente digital", "definicao": "Se dá para contratar sem ir a agência e sem assinatura em papel.", "tipo": "booleano", "produtos": ["conta", "giro", "cartao", "maquininha", "antecipa"], "origem": ["emissor"]},
-    {"id": "prazo_liberacao", "eixo": "acesso", "rotulo": "Prazo de liberação", "definicao": "Tempo declarado entre aprovação e dinheiro disponível.", "tipo": "duracao", "unidade": "horas", "produtos": ["giro", "antecipa", "bem"], "origem": ["emissor"]},
-    {"id": "limite_operacao", "eixo": "acesso", "rotulo": "Limite da operação", "definicao": "Valor mínimo e máximo que a empresa pode tomar.", "tipo": "faixa_moeda", "unidade": "R$", "produtos": ["giro", "cheque", "antecipa", "bem", "cartao"], "origem": ["emissor"]},
-    {"id": "prazo_pagamento", "eixo": "acesso", "rotulo": "Prazo de pagamento", "definicao": "Número de parcelas ou meses para quitar.", "tipo": "faixa_numero", "unidade": "meses", "produtos": ["giro", "bem"], "origem": ["regulado", "emissor"]},
-    {"id": "carencia", "eixo": "acesso", "rotulo": "Carência", "definicao": "Prazo até a primeira parcela vencer.", "tipo": "duracao", "unidade": "dias", "produtos": ["giro", "bem"], "origem": ["regulado", "emissor"]},
-    {"id": "aplicacao_minima", "eixo": "acesso", "rotulo": "Aplicação mínima", "definicao": "Valor mínimo para aplicar.", "tipo": "moeda", "unidade": "R$", "produtos": ["caixa"], "origem": ["regulado", "emissor"]},
-
-    {"id": "liquidez", "eixo": "operacao", "rotulo": "Liquidez", "definicao": "Quando a empresa pode resgatar o dinheiro aplicado.", "tipo": "enum", "dominio": ["diaria", "carencia", "vencimento"], "produtos": ["caixa"], "origem": ["regulado"]},
-    {"id": "prazo_recebimento", "eixo": "operacao", "rotulo": "Prazo de recebimento", "definicao": "Em quantos dias a venda cai na conta, por função do cartão.", "tipo": "enum", "dominio": ["D+0", "D+1", "D+2", "D+14", "D+30", "parcelado"], "produtos": ["maquininha"], "origem": ["emissor"]},
-    {"id": "antecipacao_automatica", "eixo": "operacao", "rotulo": "Antecipação automática", "definicao": "Se a instituição antecipa o recebível sem a empresa pedir a cada venda.", "tipo": "booleano", "produtos": ["maquininha", "antecipa"], "origem": ["emissor"]},
-    {"id": "bandeiras", "eixo": "operacao", "rotulo": "Bandeiras aceitas", "definicao": "Bandeiras de cartão que o equipamento processa.", "tipo": "multi_enum", "dominio": ["Visa", "Mastercard", "Elo", "Amex", "Hipercard", "Cabal", "outras"], "produtos": ["maquininha", "cartao"], "origem": ["emissor"]},
-    {"id": "integracao_erp", "eixo": "operacao", "rotulo": "Integração com ERP", "definicao": "Se o produto se integra a sistema de gestão da empresa.", "tipo": "booleano", "produtos": ["conta", "maquininha", "antecipa"], "origem": ["emissor"]},
-    {"id": "api_disponivel", "eixo": "operacao", "rotulo": "API para a empresa", "definicao": "Se a instituição oferece API de uso do cliente para o produto.", "tipo": "booleano", "produtos": ["conta", "maquininha", "antecipa"], "origem": ["emissor"]},
-    {"id": "conciliacao", "eixo": "operacao", "rotulo": "Conciliação automática", "definicao": "Se o extrato e os recebimentos são conciliados sem trabalho manual.", "tipo": "booleano", "produtos": ["conta", "maquininha"], "origem": ["emissor"]},
-    {"id": "multiusuario", "eixo": "operacao", "rotulo": "Vários usuários com alçada", "definicao": "Se a conta permite mais de um usuário com permissões distintas e aprovação em etapas.", "tipo": "booleano", "produtos": ["conta"], "origem": ["emissor"]},
-    {"id": "gerente_dedicado", "eixo": "operacao", "rotulo": "Gerente dedicado", "definicao": "Se o produto vem com atendimento de gerente nomeado.", "tipo": "booleano", "produtos": ["conta", "giro", "cambio"], "origem": ["emissor"]},
-    {"id": "atendimento_humano", "eixo": "operacao", "rotulo": "Atendimento humano e horário", "definicao": "Canais de suporte e janela de atendimento declarada.", "tipo": "texto", "produtos": ["conta", "maquininha", "cartao"], "origem": ["emissor"]},
-    {"id": "pix_incluso", "eixo": "operacao", "rotulo": "Pix sem tarifa", "definicao": "Se o Pix para a empresa é isento, e sob qual limite.", "tipo": "enum", "dominio": ["ilimitado", "ate_limite", "tarifado"], "produtos": ["conta"], "origem": ["registro", "emissor"]},
-    {"id": "boleto_incluso", "eixo": "operacao", "rotulo": "Boletos no pacote", "definicao": "Quantidade de boletos de cobrança isentos por mês.", "tipo": "numero", "unidade": "boletos/mês", "produtos": ["conta"], "origem": ["registro", "emissor"]},
-    {"id": "folha_pagamento", "eixo": "operacao", "rotulo": "Folha de pagamento", "definicao": "Se o produto processa folha e sob qual custo.", "tipo": "booleano", "produtos": ["conta"], "origem": ["registro", "emissor"]},
-    {"id": "cartao_adicional", "eixo": "operacao", "rotulo": "Cartões adicionais", "definicao": "Quantos cartões por colaborador a empresa pode emitir e a que custo.", "tipo": "numero", "unidade": "cartões", "produtos": ["cartao"], "origem": ["emissor"]},
-    {"id": "controle_despesa", "eixo": "operacao", "rotulo": "Controle de despesa por cartão", "definicao": "Se dá para definir limite e categoria por portador.", "tipo": "booleano", "produtos": ["cartao"], "origem": ["emissor"]},
-    {"id": "recarga_limite", "eixo": "operacao", "rotulo": "Limite rotativo recomposto", "definicao": "Se o limite volta a ficar disponível conforme a empresa paga.", "tipo": "booleano", "produtos": ["giro", "cheque"], "origem": ["regulado", "emissor"]},
-
-    {"id": "fgc", "eixo": "beneficio", "rotulo": "Cobertura do FGC", "definicao": "Se a aplicação é coberta pelo Fundo Garantidor de Créditos e até que teto.", "tipo": "booleano", "produtos": ["caixa", "conta"], "origem": ["regra"], "norma": "Resolução CMN 4.222/2013"},
-    {"id": "ir_regressivo", "eixo": "beneficio", "rotulo": "Tributação regressiva", "definicao": "Se o rendimento segue a tabela regressiva de IR.", "tipo": "booleano", "produtos": ["caixa"], "origem": ["regra"], "norma": "Lei 11.033/2004, art. 1º"},
-    {"id": "isento_ir", "eixo": "beneficio", "rotulo": "Isenção de IR", "definicao": "Se o rendimento é isento de imposto de renda para a empresa.", "tipo": "booleano", "produtos": ["caixa"], "origem": ["regra", "emissor"]},
-    {"id": "programa_pontos", "eixo": "beneficio", "rotulo": "Programa de pontos", "definicao": "Se o gasto gera pontos e em que proporção.", "tipo": "texto", "produtos": ["cartao"], "origem": ["regulado", "emissor"]},
-    {"id": "cashback", "eixo": "beneficio", "rotulo": "Cashback", "definicao": "Devolução de parte do gasto em dinheiro.", "tipo": "percentual", "unidade": "%", "produtos": ["cartao", "conta", "maquininha"], "origem": ["emissor"]},
-    {"id": "seguro_incluso", "eixo": "beneficio", "rotulo": "Seguro incluso", "definicao": "Proteção que acompanha o produto sem contratação separada.", "tipo": "multi_enum", "dominio": ["protecao_compra", "viagem", "vida", "prestamista", "equipamento", "nenhum"], "produtos": ["cartao", "bem", "maquininha"], "origem": ["emissor"]},
-    {"id": "assistencias", "eixo": "beneficio", "rotulo": "Assistências", "definicao": "Serviços agregados, como sala VIP, assistência empresarial ou descontos em parceiros.", "tipo": "texto", "produtos": ["cartao", "conta"], "origem": ["emissor"]},
-    {"id": "taxa_por_relacionamento", "eixo": "beneficio", "rotulo": "Taxa melhor por relacionamento", "definicao": "Se a instituição declara reduzir a taxa conforme o relacionamento da empresa.", "tipo": "booleano", "produtos": ["giro", "antecipa", "bem", "maquininha"], "origem": ["emissor"]},
-    {"id": "credito_pre_aprovado", "eixo": "beneficio", "rotulo": "Limite pré-aprovado", "definicao": "Se a empresa tem limite disponível sem nova análise.", "tipo": "booleano", "produtos": ["giro", "cheque", "cartao"], "origem": ["emissor"]},
-    {"id": "linha_fomento", "eixo": "beneficio", "rotulo": "Linha de fomento repassada", "definicao": "Se a operação usa funding de banco de desenvolvimento, com condição diferenciada.", "tipo": "enum", "dominio": ["nao", "BNDES_Finame", "BNDES_Automatico", "Cartao_BNDES", "FCO_FNE_FNO", "Pronampe", "outra"], "produtos": ["giro", "bem"], "origem": ["emissor", "mercado"]},
-    {"id": "microcredito_orientado", "eixo": "beneficio", "rotulo": "Microcrédito produtivo orientado", "definicao": "Se a linha é do PNMPO, com acompanhamento e teto de juros em norma.", "tipo": "booleano", "produtos": ["giro"], "origem": ["regulado", "emissor"], "norma": "Lei 13.636/2018"},
-    {"id": "educacao_suporte", "eixo": "beneficio", "rotulo": "Apoio e capacitação", "definicao": "Conteúdo, consultoria ou orientação financeira oferecidos junto do produto.", "tipo": "booleano", "produtos": ["conta", "giro", "maquininha"], "origem": ["emissor"]}
+    {
+      "id": "taxa_juros",
+      "eixo": "custo",
+      "rotulo": "Taxa de juros",
+      "definicao": "Faixa de juros cobrada, com a unidade e o indexador declarados.",
+      "tipo": "faixa_percentual",
+      "unidade": "% a.m.",
+      "produtos": [
+        "giro",
+        "cheque",
+        "antecipa",
+        "bem",
+        "cartao"
+      ],
+      "origem": [
+        "regulado",
+        "registro",
+        "emissor"
+      ]
+    },
+    {
+      "id": "indexador",
+      "eixo": "custo",
+      "rotulo": "Indexador",
+      "definicao": "Índice ao qual a taxa é atrelada, quando a operação é pós-fixada.",
+      "tipo": "enum",
+      "dominio": [
+        "PRE_FIXADO",
+        "CDI",
+        "SELIC",
+        "IPCA",
+        "TR",
+        "TJLP",
+        "TLP",
+        "OUTRO"
+      ],
+      "produtos": [
+        "giro",
+        "cheque",
+        "antecipa",
+        "bem",
+        "caixa"
+      ],
+      "origem": [
+        "regulado"
+      ]
+    },
+    {
+      "id": "tarifa_contratacao",
+      "eixo": "custo",
+      "rotulo": "Tarifa de contratação",
+      "definicao": "Valor cobrado uma vez na abertura da operação, do tipo TAC ou tarifa de cadastro.",
+      "tipo": "moeda",
+      "unidade": "R$",
+      "produtos": [
+        "giro",
+        "antecipa",
+        "bem",
+        "conta"
+      ],
+      "origem": [
+        "regulado",
+        "registro",
+        "emissor"
+      ]
+    },
+    {
+      "id": "mensalidade",
+      "eixo": "custo",
+      "rotulo": "Mensalidade do pacote",
+      "definicao": "Valor fixo mensal do pacote de serviços da conta.",
+      "tipo": "moeda",
+      "unidade": "R$/mês",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "regulado",
+        "registro",
+        "emissor"
+      ]
+    },
+    {
+      "id": "isencao_condicionada",
+      "eixo": "custo",
+      "rotulo": "Condição para isenção",
+      "definicao": "O que a empresa precisa fazer para deixar de pagar a mensalidade ou a tarifa.",
+      "tipo": "enum",
+      "dominio": [
+        "sem_isencao",
+        "saldo_minimo",
+        "movimentacao_minima",
+        "faturamento_minimo",
+        "tempo_de_conta",
+        "produto_adicional",
+        "isento_sempre"
+      ],
+      "produtos": [
+        "conta",
+        "cartao",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "anuidade",
+      "eixo": "custo",
+      "rotulo": "Anuidade do cartão",
+      "definicao": "Valor anual do cartão, por titular e por adicional.",
+      "tipo": "moeda",
+      "unidade": "R$/ano",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "mdr",
+      "eixo": "custo",
+      "rotulo": "Taxa de desconto",
+      "definicao": "Percentual retido sobre cada venda, por função e por prazo de recebimento.",
+      "tipo": "faixa_percentual",
+      "unidade": "% da venda",
+      "produtos": [
+        "maquininha"
+      ],
+      "origem": [
+        "regulado",
+        "mercado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "aluguel_maquina",
+      "eixo": "custo",
+      "rotulo": "Aluguel da maquininha",
+      "definicao": "Valor mensal do equipamento, quando não é venda.",
+      "tipo": "moeda",
+      "unidade": "R$/mês",
+      "produtos": [
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "taxa_antecipacao",
+      "eixo": "custo",
+      "rotulo": "Taxa de antecipação",
+      "definicao": "Custo de receber antes do prazo o que já foi vendido.",
+      "tipo": "faixa_percentual",
+      "unidade": "% a.m.",
+      "produtos": [
+        "antecipa",
+        "maquininha"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "iof_incluso",
+      "eixo": "custo",
+      "rotulo": "IOF embutido",
+      "definicao": "Se o custo declarado já inclui o IOF da operação.",
+      "tipo": "booleano",
+      "produtos": [
+        "giro",
+        "cheque",
+        "antecipa",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "custo_efetivo_total",
+      "eixo": "custo",
+      "rotulo": "CET declarado",
+      "definicao": "Custo efetivo total informado pela instituição, somando juros, tarifas e tributos.",
+      "tipo": "faixa_percentual",
+      "unidade": "% a.a.",
+      "produtos": [
+        "giro",
+        "bem",
+        "antecipa",
+        "cheque"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "publico_alvo",
+      "eixo": "acesso",
+      "rotulo": "Porte atendido",
+      "definicao": "Porte de empresa a que o produto se destina, como a instituição declara.",
+      "tipo": "multi_enum",
+      "dominio": [
+        "MEI",
+        "microempresa",
+        "pequena",
+        "media",
+        "grande",
+        "qualquer"
+      ],
+      "produtos": [
+        "conta",
+        "giro",
+        "cheque",
+        "antecipa",
+        "cartao",
+        "maquininha",
+        "bem",
+        "caixa",
+        "cambio",
+        "seguro"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "faturamento_exigido",
+      "eixo": "acesso",
+      "rotulo": "Faixa de faturamento",
+      "definicao": "Faturamento anual mínimo ou máximo exigido para contratar.",
+      "tipo": "faixa_moeda",
+      "unidade": "R$/ano",
+      "produtos": [
+        "conta",
+        "giro",
+        "cartao",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "tempo_minimo_cnpj",
+      "eixo": "acesso",
+      "rotulo": "Tempo mínimo de CNPJ",
+      "definicao": "Idade mínima da empresa exigida para contratar.",
+      "tipo": "duracao",
+      "unidade": "meses",
+      "produtos": [
+        "giro",
+        "cheque",
+        "antecipa",
+        "cartao",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "exige_conta",
+      "eixo": "acesso",
+      "rotulo": "Exige conta na instituição",
+      "definicao": "Se é preciso ter conta aberta para contratar o produto.",
+      "tipo": "booleano",
+      "produtos": [
+        "giro",
+        "cheque",
+        "antecipa",
+        "cartao",
+        "maquininha",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "garantias_aceitas",
+      "eixo": "acesso",
+      "rotulo": "Garantias aceitas",
+      "definicao": "Tipos de garantia que a instituição aceita na operação.",
+      "tipo": "multi_enum",
+      "dominio": [
+        "sem_garantia",
+        "aval",
+        "fianca",
+        "recebiveis",
+        "duplicatas",
+        "imovel",
+        "veiculo",
+        "maquinas",
+        "aplicacao_financeira",
+        "fgi_fampe",
+        "outras"
+      ],
+      "produtos": [
+        "giro",
+        "antecipa",
+        "bem",
+        "cheque"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "fundo_garantidor",
+      "eixo": "acesso",
+      "rotulo": "Fundo garantidor de aval",
+      "definicao": "Se a operação pode usar fundo público de aval, como FGI ou FAMPE, que substitui garantia própria.",
+      "tipo": "enum",
+      "dominio": [
+        "nao",
+        "FGI",
+        "FAMPE",
+        "FGO",
+        "outro"
+      ],
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor",
+        "mercado"
+      ]
+    },
+    {
+      "id": "canais_contratacao",
+      "eixo": "acesso",
+      "rotulo": "Canais de contratação",
+      "definicao": "Por onde a empresa contrata o produto.",
+      "tipo": "multi_enum",
+      "dominio": [
+        "app",
+        "internet_banking",
+        "agencia",
+        "gerente",
+        "telefone",
+        "whatsapp",
+        "correspondente",
+        "api"
+      ],
+      "produtos": [
+        "conta",
+        "giro",
+        "cheque",
+        "antecipa",
+        "cartao",
+        "maquininha",
+        "bem",
+        "caixa"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "contratacao_100_digital",
+      "eixo": "acesso",
+      "rotulo": "Contratação totalmente digital",
+      "definicao": "Se dá para contratar sem ir a agência e sem assinatura em papel.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta",
+        "giro",
+        "cartao",
+        "maquininha",
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "prazo_liberacao",
+      "eixo": "acesso",
+      "rotulo": "Prazo de liberação",
+      "definicao": "Tempo declarado entre aprovação e dinheiro disponível.",
+      "tipo": "duracao",
+      "unidade": "horas",
+      "produtos": [
+        "giro",
+        "antecipa",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "limite_operacao",
+      "eixo": "acesso",
+      "rotulo": "Limite da operação",
+      "definicao": "Valor mínimo e máximo que a empresa pode tomar.",
+      "tipo": "faixa_moeda",
+      "unidade": "R$",
+      "produtos": [
+        "giro",
+        "cheque",
+        "antecipa",
+        "bem",
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "prazo_pagamento",
+      "eixo": "acesso",
+      "rotulo": "Prazo de pagamento",
+      "definicao": "Número de parcelas ou meses para quitar.",
+      "tipo": "faixa_numero",
+      "unidade": "meses",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "carencia",
+      "eixo": "acesso",
+      "rotulo": "Carência",
+      "definicao": "Prazo até a primeira parcela vencer.",
+      "tipo": "duracao",
+      "unidade": "dias",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "aplicacao_minima",
+      "eixo": "acesso",
+      "rotulo": "Aplicação mínima",
+      "definicao": "Valor mínimo para aplicar.",
+      "tipo": "moeda",
+      "unidade": "R$",
+      "produtos": [
+        "caixa"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "liquidez",
+      "eixo": "operacao",
+      "rotulo": "Liquidez",
+      "definicao": "Quando a empresa pode resgatar o dinheiro aplicado.",
+      "tipo": "enum",
+      "dominio": [
+        "diaria",
+        "carencia",
+        "vencimento"
+      ],
+      "produtos": [
+        "caixa"
+      ],
+      "origem": [
+        "regulado"
+      ]
+    },
+    {
+      "id": "prazo_recebimento",
+      "eixo": "operacao",
+      "rotulo": "Prazo de recebimento",
+      "definicao": "Em quantos dias a venda cai na conta, por função do cartão.",
+      "tipo": "enum",
+      "dominio": [
+        "D+0",
+        "D+1",
+        "D+2",
+        "D+14",
+        "D+30",
+        "parcelado"
+      ],
+      "produtos": [
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "antecipacao_automatica",
+      "eixo": "operacao",
+      "rotulo": "Antecipação automática",
+      "definicao": "Se a instituição antecipa o recebível sem a empresa pedir a cada venda.",
+      "tipo": "booleano",
+      "produtos": [
+        "maquininha",
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "bandeiras",
+      "eixo": "operacao",
+      "rotulo": "Bandeiras aceitas",
+      "definicao": "Bandeiras de cartão que o equipamento processa.",
+      "tipo": "multi_enum",
+      "dominio": [
+        "Visa",
+        "Mastercard",
+        "Elo",
+        "Amex",
+        "Hipercard",
+        "Cabal",
+        "outras"
+      ],
+      "produtos": [
+        "maquininha",
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "integracao_erp",
+      "eixo": "operacao",
+      "rotulo": "Integração com ERP",
+      "definicao": "Se o produto se integra a sistema de gestão da empresa.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta",
+        "maquininha",
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "api_disponivel",
+      "eixo": "operacao",
+      "rotulo": "API para a empresa",
+      "definicao": "Se a instituição oferece API de uso do cliente para o produto.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta",
+        "maquininha",
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "conciliacao",
+      "eixo": "operacao",
+      "rotulo": "Conciliação automática",
+      "definicao": "Se o extrato e os recebimentos são conciliados sem trabalho manual.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "multiusuario",
+      "eixo": "operacao",
+      "rotulo": "Vários usuários com alçada",
+      "definicao": "Se a conta permite mais de um usuário com permissões distintas e aprovação em etapas.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "gerente_dedicado",
+      "eixo": "operacao",
+      "rotulo": "Gerente dedicado",
+      "definicao": "Se o produto vem com atendimento de gerente nomeado.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta",
+        "giro",
+        "cambio"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "atendimento_humano",
+      "eixo": "operacao",
+      "rotulo": "Atendimento humano e horário",
+      "definicao": "Canais de suporte e janela de atendimento declarada.",
+      "tipo": "texto",
+      "produtos": [
+        "conta",
+        "maquininha",
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "pix_incluso",
+      "eixo": "operacao",
+      "rotulo": "Pix sem tarifa",
+      "definicao": "Se o Pix para a empresa é isento, e sob qual limite.",
+      "tipo": "enum",
+      "dominio": [
+        "ilimitado",
+        "ate_limite",
+        "tarifado"
+      ],
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "registro",
+        "emissor"
+      ]
+    },
+    {
+      "id": "boleto_incluso",
+      "eixo": "operacao",
+      "rotulo": "Boletos no pacote",
+      "definicao": "Quantidade de boletos de cobrança isentos por mês.",
+      "tipo": "numero",
+      "unidade": "boletos/mês",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "registro",
+        "emissor"
+      ]
+    },
+    {
+      "id": "folha_pagamento",
+      "eixo": "operacao",
+      "rotulo": "Folha de pagamento",
+      "definicao": "Se o produto processa folha e sob qual custo.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "registro",
+        "emissor"
+      ]
+    },
+    {
+      "id": "cartao_adicional",
+      "eixo": "operacao",
+      "rotulo": "Cartões adicionais",
+      "definicao": "Quantos cartões por colaborador a empresa pode emitir e a que custo.",
+      "tipo": "numero",
+      "unidade": "cartões",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "controle_despesa",
+      "eixo": "operacao",
+      "rotulo": "Controle de despesa por cartão",
+      "definicao": "Se dá para definir limite e categoria por portador.",
+      "tipo": "booleano",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "recarga_limite",
+      "eixo": "operacao",
+      "rotulo": "Limite rotativo recomposto",
+      "definicao": "Se o limite volta a ficar disponível conforme a empresa paga.",
+      "tipo": "booleano",
+      "produtos": [
+        "giro",
+        "cheque"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "fgc",
+      "eixo": "beneficio",
+      "rotulo": "Cobertura do FGC",
+      "definicao": "Se a aplicação é coberta pelo Fundo Garantidor de Créditos e até que teto.",
+      "tipo": "booleano",
+      "produtos": [
+        "caixa",
+        "conta"
+      ],
+      "origem": [
+        "regra"
+      ],
+      "norma": "Resolução CMN 4.222/2013"
+    },
+    {
+      "id": "ir_regressivo",
+      "eixo": "beneficio",
+      "rotulo": "Tributação regressiva",
+      "definicao": "Se o rendimento segue a tabela regressiva de IR.",
+      "tipo": "booleano",
+      "produtos": [
+        "caixa"
+      ],
+      "origem": [
+        "regra"
+      ],
+      "norma": "Lei 11.033/2004, art. 1º"
+    },
+    {
+      "id": "isento_ir",
+      "eixo": "beneficio",
+      "rotulo": "Isenção de IR",
+      "definicao": "Se o rendimento é isento de imposto de renda para a empresa.",
+      "tipo": "booleano",
+      "produtos": [
+        "caixa"
+      ],
+      "origem": [
+        "regra",
+        "emissor"
+      ]
+    },
+    {
+      "id": "programa_pontos",
+      "eixo": "beneficio",
+      "rotulo": "Programa de pontos",
+      "definicao": "Se o gasto gera pontos e em que proporção.",
+      "tipo": "texto",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ]
+    },
+    {
+      "id": "cashback",
+      "eixo": "beneficio",
+      "rotulo": "Cashback",
+      "definicao": "Devolução de parte do gasto em dinheiro.",
+      "tipo": "percentual",
+      "unidade": "%",
+      "produtos": [
+        "cartao",
+        "conta",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "seguro_incluso",
+      "eixo": "beneficio",
+      "rotulo": "Seguro incluso",
+      "definicao": "Proteção que acompanha o produto sem contratação separada.",
+      "tipo": "multi_enum",
+      "dominio": [
+        "protecao_compra",
+        "viagem",
+        "vida",
+        "prestamista",
+        "equipamento",
+        "nenhum"
+      ],
+      "produtos": [
+        "cartao",
+        "bem",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "assistencias",
+      "eixo": "beneficio",
+      "rotulo": "Assistências",
+      "definicao": "Serviços agregados, como sala VIP, assistência empresarial ou descontos em parceiros.",
+      "tipo": "texto",
+      "produtos": [
+        "cartao",
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "taxa_por_relacionamento",
+      "eixo": "beneficio",
+      "rotulo": "Taxa melhor por relacionamento",
+      "definicao": "Se a instituição declara reduzir a taxa conforme o relacionamento da empresa.",
+      "tipo": "booleano",
+      "produtos": [
+        "giro",
+        "antecipa",
+        "bem",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "credito_pre_aprovado",
+      "eixo": "beneficio",
+      "rotulo": "Limite pré-aprovado",
+      "definicao": "Se a empresa tem limite disponível sem nova análise.",
+      "tipo": "booleano",
+      "produtos": [
+        "giro",
+        "cheque",
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    },
+    {
+      "id": "linha_fomento",
+      "eixo": "beneficio",
+      "rotulo": "Linha de fomento repassada",
+      "definicao": "Se a operação usa funding de banco de desenvolvimento, com condição diferenciada.",
+      "tipo": "enum",
+      "dominio": [
+        "nao",
+        "BNDES_Finame",
+        "BNDES_Automatico",
+        "Cartao_BNDES",
+        "FCO_FNE_FNO",
+        "Pronampe",
+        "outra"
+      ],
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor",
+        "mercado"
+      ]
+    },
+    {
+      "id": "microcredito_orientado",
+      "eixo": "beneficio",
+      "rotulo": "Microcrédito produtivo orientado",
+      "definicao": "Se a linha é do PNMPO, com acompanhamento e teto de juros em norma.",
+      "tipo": "booleano",
+      "produtos": [
+        "giro"
+      ],
+      "origem": [
+        "regulado",
+        "emissor"
+      ],
+      "norma": "Lei 13.636/2018"
+    },
+    {
+      "id": "educacao_suporte",
+      "eixo": "beneficio",
+      "rotulo": "Apoio e capacitação",
+      "definicao": "Conteúdo, consultoria ou orientação financeira oferecidos junto do produto.",
+      "tipo": "booleano",
+      "produtos": [
+        "conta",
+        "giro",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ]
+    }
+  ],
+  "o_que_e_mecanismo": "Atributo descreve o produto; mecanismo descreve a alavanca que o banco oferece — 'até 5 dias sem juros no limite', 'o limite volta conforme você paga', 'antecipa sem pedir a cada venda'. Cada mecanismo guarda o que o banco faz e o que isso resolve, que é a mesma estrutura funcionalidade→benefício do resto do projeto. Quase nada disso existe em campo regulado: vive na página comercial, e por isso o teto de prova é declarado.",
+  "mecanismos": [
+    {
+      "id": "juros_carencia_limite",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Dias sem juros no limite",
+      "mecanismo": "A empresa usa o limite da conta por alguns dias sem pagar juros.",
+      "resolve": "Cobre descasamento curto entre pagar fornecedor e receber do cliente, sem virar dívida.",
+      "produtos": [
+        "cheque",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "limite_recomposto",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Limite que volta conforme paga",
+      "mecanismo": "O valor pago retorna ao limite disponível, sem novo contrato.",
+      "resolve": "Evita assinar operação nova a cada aperto de caixa.",
+      "produtos": [
+        "giro",
+        "cheque",
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "carencia_primeira_parcela",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Carência da primeira parcela",
+      "mecanismo": "Prazo entre tomar o crédito e começar a pagar.",
+      "resolve": "Dá tempo de o investimento virar receita antes da primeira cobrança.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "parcelamento_fatura",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Fatura parcelável",
+      "mecanismo": "A fatura do cartão pode ser parcelada em condições declaradas.",
+      "resolve": "Transforma um pico de despesa em parcela previsível.",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "devolucao_encargos",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Devolução de encargos por pontualidade",
+      "mecanismo": "Parte dos juros volta para a empresa quando as parcelas são pagas em dia.",
+      "resolve": "Reduz o custo efetivo de quem não atrasa.",
+      "produtos": [
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "prorrogacao_parcela",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Prorrogação ou pausa de parcela",
+      "mecanismo": "A empresa pode empurrar uma parcela em situação declarada pelo banco.",
+      "resolve": "Evita inadimplência em mês ruim.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "antecipacao_imediata",
+      "familia": "receber",
+      "familia_rotulo": "Receber mais rápido",
+      "rotulo": "Antecipação com crédito imediato",
+      "mecanismo": "O valor da venda com cartão cai na conta no ato da antecipação.",
+      "resolve": "Encurta o ciclo de caixa sem tomar dívida nova no balanço.",
+      "produtos": [
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "antecipacao_automatica",
+      "familia": "receber",
+      "familia_rotulo": "Receber mais rápido",
+      "rotulo": "Antecipação automática",
+      "mecanismo": "O banco antecipa o recebível sem a empresa pedir a cada venda.",
+      "resolve": "Tira da rotina uma decisão que teria de ser tomada todo dia.",
+      "produtos": [
+        "antecipa",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "antecipacao_outras_credenciadoras",
+      "familia": "receber",
+      "familia_rotulo": "Receber mais rápido",
+      "rotulo": "Antecipa venda de outra credenciadora",
+      "mecanismo": "O banco antecipa agenda de maquininha que não é dele.",
+      "resolve": "A empresa escolhe a maquininha por preço e o crédito por taxa, separadamente.",
+      "produtos": [
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "recebimento_d0",
+      "familia": "receber",
+      "familia_rotulo": "Receber mais rápido",
+      "rotulo": "Recebimento no mesmo dia",
+      "mecanismo": "A venda cai na conta em D+0, com ou sem custo adicional.",
+      "resolve": "Dinheiro disponível no dia da venda.",
+      "produtos": [
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "opt_in_agenda",
+      "familia": "receber",
+      "familia_rotulo": "Receber mais rápido",
+      "rotulo": "Autorização de agenda de recebíveis",
+      "mecanismo": "A empresa autoriza o banco a consultar a agenda de cartões, por canal digital.",
+      "resolve": "Destrava a antecipação sem ir à agência nem levar papel.",
+      "produtos": [
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "contratacao_digital_produto",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Contratação pelo canal digital",
+      "mecanismo": "O produto é contratado no app ou internet banking, sem agência.",
+      "resolve": "Resolve no horário da empresa, não no do banco.",
+      "produtos": [
+        "conta",
+        "giro",
+        "antecipa",
+        "cartao",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "plataforma_pj",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Plataforma PJ própria",
+      "mecanismo": "Ambiente de gestão com transações, extratos e produtos num lugar só.",
+      "resolve": "Reduz o vaivém entre sistemas para fechar o dia.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "multiusuario_alcada",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Vários usuários com alçada",
+      "mecanismo": "Mais de um usuário, com permissão e aprovação em etapas.",
+      "resolve": "Separa quem lança de quem aprova, sem compartilhar senha.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "api_erp",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "API e integração com ERP",
+      "mecanismo": "O banco expõe API ou conector para o sistema de gestão da empresa.",
+      "resolve": "Elimina digitação dupla entre banco e ERP.",
+      "produtos": [
+        "conta",
+        "antecipa",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "conciliacao",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Conciliação automática",
+      "mecanismo": "Recebimentos e extrato são casados sem trabalho manual.",
+      "resolve": "Fecha o caixa sem planilha paralela.",
+      "produtos": [
+        "conta",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "boleto_canais",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Boleto por canal informal",
+      "mecanismo": "Emissão de boleto por WhatsApp ou link, além do internet banking.",
+      "resolve": "Cobra o cliente onde ele já responde.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "gestao_cobranca",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Régua de cobrança e negativação",
+      "mecanismo": "Serviços de cobrança com lembrete, protesto ou negativação em birô.",
+      "resolve": "Aumenta a chance de receber sem contratar empresa de cobrança.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "pix_pj",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Pix PJ sem tarifa",
+      "mecanismo": "Pix recebido ou enviado sem cobrança, dentro de regra declarada.",
+      "resolve": "Tira custo fixo de quem recebe muito por Pix.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "fopag_digital",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Folha de pagamento digital",
+      "mecanismo": "Processamento de folha pelo canal digital do banco.",
+      "resolve": "Paga a equipe sem arquivo manual nem fila de agência.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "anuidade_por_uso",
+      "familia": "custo",
+      "familia_rotulo": "Custo que cai com uso",
+      "rotulo": "Anuidade que cai com uso",
+      "mecanismo": "Quanto mais a empresa usa o cartão, menor a anuidade.",
+      "resolve": "Converte gasto que já existe em redução de custo fixo.",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "taxa_por_relacionamento",
+      "familia": "custo",
+      "familia_rotulo": "Custo que cai com uso",
+      "rotulo": "Taxa definida por relacionamento",
+      "mecanismo": "A taxa final depende do histórico da empresa com o banco.",
+      "resolve": "Premia quem concentra movimento, e esconde o preço de quem chega agora.",
+      "produtos": [
+        "giro",
+        "antecipa",
+        "bem",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "isencao_por_cesta",
+      "familia": "custo",
+      "familia_rotulo": "Custo que cai com uso",
+      "rotulo": "Isenção dentro da cesta",
+      "mecanismo": "Serviços isentos conforme o pacote contratado.",
+      "resolve": "Previsibilidade de custo mensal, se o uso couber na cesta.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "sem_garantia_adicional",
+      "familia": "custo",
+      "familia_rotulo": "Custo que cai com uso",
+      "rotulo": "Sem garantia adicional",
+      "mecanismo": "A operação dispensa garantia além do próprio recebível ou do aval.",
+      "resolve": "Não compromete imóvel nem veículo da empresa.",
+      "produtos": [
+        "antecipa",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "protecao_preco",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Proteção de preço",
+      "mecanismo": "O banco cobre a diferença se o item for anunciado mais barato, em regra declarada.",
+      "resolve": "Reduz o risco de comprar mal.",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "seguro_incluso",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Seguro que vem junto",
+      "mecanismo": "Proteção embutida no produto, sem contratação separada.",
+      "resolve": "Cobertura sem custo visível e sem nova apólice.",
+      "produtos": [
+        "cartao",
+        "bem",
+        "maquininha"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "pontos_programa",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Programa de pontos",
+      "mecanismo": "O gasto corrente gera pontos trocáveis.",
+      "resolve": "Devolve parte do que a empresa já gastaria.",
+      "produtos": [
+        "cartao",
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "assessoria",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Assessoria especializada",
+      "mecanismo": "Atendimento técnico em crédito, investimento ou câmbio.",
+      "resolve": "Acesso a quem entende da operação, não só a um canal de suporte.",
+      "produtos": [
+        "conta",
+        "giro",
+        "cambio"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "gerente_dedicado",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Gerente dedicado",
+      "mecanismo": "Pessoa nomeada como ponto de contato da empresa.",
+      "resolve": "Resolve exceção, que é o que o canal digital não cobre.",
+      "produtos": [
+        "conta",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "educacao",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Capacitação e orientação",
+      "mecanismo": "Conteúdo, consultoria ou acompanhamento junto do produto.",
+      "resolve": "Vale mais para quem está começando do que meio ponto de taxa.",
+      "produtos": [
+        "conta",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "fundo_aval",
+      "familia": "publico",
+      "familia_rotulo": "Crédito com apoio público",
+      "rotulo": "Fundo de aval",
+      "mecanismo": "A operação usa FGI, FAMPE ou similar no lugar de garantia própria.",
+      "resolve": "Destrava crédito para quem não tem bem a dar em garantia.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "linha_fomento",
+      "familia": "publico",
+      "familia_rotulo": "Crédito com apoio público",
+      "rotulo": "Linha de fomento repassada",
+      "mecanismo": "Funding de banco de desenvolvimento ou programa público.",
+      "resolve": "Taxa e prazo que o banco não ofereceria com funding próprio.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "microcredito_orientado",
+      "familia": "publico",
+      "familia_rotulo": "Crédito com apoio público",
+      "rotulo": "Microcrédito com orientação",
+      "mecanismo": "Crédito do PNMPO, com acompanhamento e teto de juros em norma.",
+      "resolve": "Única linha desenhada para quem fatura pouco e não tem histórico.",
+      "produtos": [
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "iof_zero",
+      "familia": "publico",
+      "familia_rotulo": "Crédito com apoio público",
+      "rotulo": "IOF zerado",
+      "mecanismo": "A operação é isenta de IOF por enquadramento legal.",
+      "resolve": "Tira um custo que o tomador costuma descobrir só no contrato.",
+      "produtos": [
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    }
   ]
 }

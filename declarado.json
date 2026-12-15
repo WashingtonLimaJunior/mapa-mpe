@@ -11,13 +11,51 @@
       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
       "lido_em": "2026-12-15",
       "atributos": [
-        {"id": "publico_alvo", "valor": ["MEI", "microempresa", "pequena", "media", "grande"], "trecho": "Uma conta PJ para cada momento da sua empresa"},
-        {"id": "contratacao_100_digital", "valor": "só MEI, e conforme a cooperativa", "trecho": "Abertura simplificada e 100% digital nas cooperativas onde o serviço já está disponível"},
-        {"id": "canais_contratacao", "valor": ["agencia", "app", "internet_banking"], "trecho": "Os demais portes começam na agência"},
-        {"id": "gerente_dedicado", "valor": true, "trecho": "você conta com um gerente e agências próximas"},
-        {"id": "multiusuario", "valor": true, "trecho": "acesso multiusuário pelo Organizador PJ"},
-        {"id": "folha_pagamento", "valor": true, "trecho": "Gestão eficiente de folha de pagamento"},
-        {"id": "mensalidade", "valor": "varia por cooperativa", "trecho": "As tarifas são definidas por cooperativa"}
+        {
+          "id": "publico_alvo",
+          "valor": [
+            "MEI",
+            "microempresa",
+            "pequena",
+            "media",
+            "grande"
+          ],
+          "trecho": "Uma conta PJ para cada momento da sua empresa"
+        },
+        {
+          "id": "contratacao_100_digital",
+          "valor": "só MEI, e conforme a cooperativa",
+          "trecho": "Abertura simplificada e 100% digital nas cooperativas onde o serviço já está disponível"
+        },
+        {
+          "id": "canais_contratacao",
+          "valor": [
+            "agencia",
+            "app",
+            "internet_banking"
+          ],
+          "trecho": "Os demais portes começam na agência"
+        },
+        {
+          "id": "gerente_dedicado",
+          "valor": true,
+          "trecho": "você conta com um gerente e agências próximas"
+        },
+        {
+          "id": "multiusuario",
+          "valor": true,
+          "trecho": "acesso multiusuário pelo Organizador PJ"
+        },
+        {
+          "id": "folha_pagamento",
+          "valor": true,
+          "trecho": "Gestão eficiente de folha de pagamento"
+        },
+        {
+          "id": "mensalidade",
+          "valor": "varia por cooperativa",
+          "trecho": "As tarifas são definidas por cooperativa"
+        }
       ]
     },
     {
@@ -26,11 +64,33 @@
       "fonte": "https://www.sicredi.com.br/site/cartoes/cartao-sicredi-visa-empresas/",
       "lido_em": "2026-12-15",
       "atributos": [
-        {"id": "bandeiras", "valor": ["Visa"], "trecho": "Cartão Sicredi Visa Empresas"},
-        {"id": "programa_pontos", "valor": "até 1,8 ponto por dólar gasto", "trecho": "Acumule até 1,8 pontos por dólar gasto"},
-        {"id": "cashback", "valor": "por troca de pontos", "trecho": "troque por produtos, cashback na fatura, passagens"},
-        {"id": "assistencias", "valor": "proteção de preço", "trecho": "Cobrimos a diferença se for em até 100 km do local"},
-        {"id": "exige_conta", "valor": true, "trecho": "Ainda não é? Abra sua conta empresarial"}
+        {
+          "id": "bandeiras",
+          "valor": [
+            "Visa"
+          ],
+          "trecho": "Cartão Sicredi Visa Empresas"
+        },
+        {
+          "id": "programa_pontos",
+          "valor": "até 1,8 ponto por dólar gasto",
+          "trecho": "Acumule até 1,8 pontos por dólar gasto"
+        },
+        {
+          "id": "cashback",
+          "valor": "por troca de pontos",
+          "trecho": "troque por produtos, cashback na fatura, passagens"
+        },
+        {
+          "id": "assistencias",
+          "valor": "proteção de preço",
+          "trecho": "Cobrimos a diferença se for em até 100 km do local"
+        },
+        {
+          "id": "exige_conta",
+          "valor": true,
+          "trecho": "Ainda não é? Abra sua conta empresarial"
+        }
       ]
     },
     {
@@ -40,19 +100,96 @@
       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
       "lido_em": "2026-12-15",
       "atributos": [
-        {"id": "publico_alvo", "valor": ["MEI", "microempresa", "informal"], "trecho": "Microempresas com faturamento bruto anual de até R$ 360 mil"},
-        {"id": "faturamento_exigido", "valor": {"max": 360000, "unidade": "R$/ano"}, "trecho": "faturamento bruto anual de até R$ 360 mil"},
-        {"id": "exige_conta", "valor": true, "trecho": "Ser correntista do Banco do Brasil"},
-        {"id": "limite_operacao", "valor": {"max": 21000, "unidade": "R$"}, "trecho": "podem chegar até R$ 21.000,00"},
-        {"id": "prazo_pagamento", "valor": {"min": 4, "max": 18, "unidade": "meses"}, "trecho": "O Prazo é de 04 a 18 meses"},
-        {"id": "carencia", "valor": {"max": 45, "unidade": "dias"}, "trecho": "com carência de até 45 dias"},
-        {"id": "taxa_juros", "valor": {"min": 2.8, "max": 3.5, "unidade": "% a.m."}, "trecho": "A partir de 2,8% a 3,5% ao mês"},
-        {"id": "tarifa_contratacao", "valor": "3% do valor liberado", "trecho": "3% do valor liberado, parcelado junto com a operação"},
-        {"id": "cashback", "valor": "10% a 20% dos encargos", "trecho": "Devolução de 10% a 20% dos encargos financeiros"},
-        {"id": "iof_incluso", "valor": "isento", "trecho": "Sem cobrança - Alíquota zero"},
-        {"id": "garantias_aceitas", "valor": ["aval"], "trecho": "Pessoais, podendo ser avaliada a dispensa da garantia"},
-        {"id": "canais_contratacao", "valor": ["agencia"], "trecho": "Procure uma agência BB"},
-        {"id": "microcredito_orientado", "valor": true, "trecho": "Microcrédito Produtivo Orientado"}
+        {
+          "id": "publico_alvo",
+          "valor": [
+            "MEI",
+            "microempresa",
+            "informal"
+          ],
+          "trecho": "Microempresas com faturamento bruto anual de até R$ 360 mil"
+        },
+        {
+          "id": "faturamento_exigido",
+          "valor": {
+            "max": 360000,
+            "unidade": "R$/ano"
+          },
+          "trecho": "faturamento bruto anual de até R$ 360 mil"
+        },
+        {
+          "id": "exige_conta",
+          "valor": true,
+          "trecho": "Ser correntista do Banco do Brasil"
+        },
+        {
+          "id": "limite_operacao",
+          "valor": {
+            "max": 21000,
+            "unidade": "R$"
+          },
+          "trecho": "podem chegar até R$ 21.000,00"
+        },
+        {
+          "id": "prazo_pagamento",
+          "valor": {
+            "min": 4,
+            "max": 18,
+            "unidade": "meses"
+          },
+          "trecho": "O Prazo é de 04 a 18 meses"
+        },
+        {
+          "id": "carencia",
+          "valor": {
+            "max": 45,
+            "unidade": "dias"
+          },
+          "trecho": "com carência de até 45 dias"
+        },
+        {
+          "id": "taxa_juros",
+          "valor": {
+            "min": 2.8,
+            "max": 3.5,
+            "unidade": "% a.m."
+          },
+          "trecho": "A partir de 2,8% a 3,5% ao mês"
+        },
+        {
+          "id": "tarifa_contratacao",
+          "valor": "3% do valor liberado",
+          "trecho": "3% do valor liberado, parcelado junto com a operação"
+        },
+        {
+          "id": "cashback",
+          "valor": "10% a 20% dos encargos",
+          "trecho": "Devolução de 10% a 20% dos encargos financeiros"
+        },
+        {
+          "id": "iof_incluso",
+          "valor": "isento",
+          "trecho": "Sem cobrança - Alíquota zero"
+        },
+        {
+          "id": "garantias_aceitas",
+          "valor": [
+            "aval"
+          ],
+          "trecho": "Pessoais, podendo ser avaliada a dispensa da garantia"
+        },
+        {
+          "id": "canais_contratacao",
+          "valor": [
+            "agencia"
+          ],
+          "trecho": "Procure uma agência BB"
+        },
+        {
+          "id": "microcredito_orientado",
+          "valor": true,
+          "trecho": "Microcrédito Produtivo Orientado"
+        }
       ]
     }
   ],
@@ -86,9 +223,204 @@
     }
   ],
   "falhas_de_acesso": [
-    {"tipo": "403 em requisição automatizada", "instituicoes": ["Banco do Brasil", "Bradesco", "Sicredi"], "nota": "Os sites recusam leitura por script. A captura precisa ser feita em navegador comum."},
-    {"tipo": "404 na URL publicada pelo próprio banco", "instituicoes": ["Banco do Nordeste"], "exemplo": "https://www.bnb.gov.br/pt/empresas/emprestimos/cartao-empresarial"},
-    {"tipo": "URL de exemplo em produção", "instituicoes": ["Banco Mercantil do Brasil"], "exemplo": "https://example.com/mobile-banking"},
-    {"tipo": "URL aponta para página genérica", "instituicoes": ["Banco Inter", "Caixa Econômica Federal", "Banco Safra"], "nota": "O campo leva a canais de atendimento, poupança PF ou página de open banking, não ao produto."}
-  ]
+    {
+      "tipo": "403 em requisição automatizada",
+      "instituicoes": [
+        "Banco do Brasil",
+        "Bradesco",
+        "Sicredi"
+      ],
+      "nota": "Os sites recusam leitura por script. A captura precisa ser feita em navegador comum."
+    },
+    {
+      "tipo": "404 na URL publicada pelo próprio banco",
+      "instituicoes": [
+        "Banco do Nordeste"
+      ],
+      "exemplo": "https://www.bnb.gov.br/pt/empresas/emprestimos/cartao-empresarial"
+    },
+    {
+      "tipo": "URL de exemplo em produção",
+      "instituicoes": [
+        "Banco Mercantil do Brasil"
+      ],
+      "exemplo": "https://example.com/mobile-banking"
+    },
+    {
+      "tipo": "URL aponta para página genérica",
+      "instituicoes": [
+        "Banco Inter",
+        "Caixa Econômica Federal",
+        "Banco Safra"
+      ],
+      "nota": "O campo leva a canais de atendimento, poupança PF ou página de open banking, não ao produto."
+    }
+  ],
+  "mecanismos_observados": [
+    {
+      "instituicao": "Banco do Brasil S.A.",
+      "produto": "antecipa",
+      "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "antecipacao_imediata",
+          "trecho": "recebe o valor das vendas feitas com cartões de crédito imediatamente"
+        },
+        {
+          "id": "antecipacao_outras_credenciadoras",
+          "trecho": "Ser afiliado à credenciadora Cielo, Rede, Getnet ou Safrapay"
+        },
+        {
+          "id": "opt_in_agenda",
+          "trecho": "Autorização ao BB para consulta às agendas de cartões (Opt-In)"
+        },
+        {
+          "id": "contratacao_digital_produto",
+          "trecho": "Pode ser realizada diretamente no BB Digital PJ"
+        },
+        {
+          "id": "sem_garantia_adicional",
+          "trecho": "sem necessidade de garantias adicionais"
+        },
+        {
+          "id": "taxa_por_relacionamento",
+          "trecho": "Definidas de acordo com o relacionamento da empresa com o BB"
+        }
+      ]
+    },
+    {
+      "instituicao": "Banco do Brasil S.A.",
+      "produto": "conta",
+      "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "plataforma_pj",
+          "trecho": "BB Digital PJ. Solução digital de atendimento e transações financeiras"
+        },
+        {
+          "id": "boleto_canais",
+          "trecho": "Emissão de Boletos. Em canais digitais ou pelo WhatsApp"
+        },
+        {
+          "id": "gestao_cobranca",
+          "trecho": "serviços diferenciados como: Negativação Serasa, gestão on-line"
+        },
+        {
+          "id": "fopag_digital",
+          "trecho": "você usufrui da fopag digital"
+        },
+        {
+          "id": "anuidade_por_uso",
+          "trecho": "quanto mais você usa a função crédito mais descontos você ganha na anuidade"
+        },
+        {
+          "id": "pontos_programa",
+          "trecho": "o mais completo programa de pontos do mercado"
+        },
+        {
+          "id": "assessoria",
+          "trecho": "assessoria especializada em crédito, investimentos e negócios internacionais"
+        }
+      ]
+    },
+    {
+      "instituicao": "Banco do Brasil S.A.",
+      "produto": "giro",
+      "subproduto": "Microcrédito Produtivo Orientado",
+      "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "devolucao_encargos",
+          "trecho": "Devolução de 10% a 20% dos encargos financeiros"
+        },
+        {
+          "id": "iof_zero",
+          "trecho": "Sem cobrança - Alíquota zero"
+        },
+        {
+          "id": "carencia_primeira_parcela",
+          "trecho": "com carência de até 45 dias"
+        },
+        {
+          "id": "microcredito_orientado",
+          "trecho": "Microcrédito Produtivo Orientado"
+        },
+        {
+          "id": "taxa_por_relacionamento",
+          "trecho": "de acordo com a experiência de crédito do cliente"
+        }
+      ]
+    },
+    {
+      "instituicao": "Confederacao das Cooperativas do Sicredi",
+      "produto": "conta",
+      "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "multiusuario_alcada",
+          "trecho": "acesso multiusuário pelo Organizador PJ"
+        },
+        {
+          "id": "gerente_dedicado",
+          "trecho": "você conta com um gerente e agências próximas"
+        },
+        {
+          "id": "fopag_digital",
+          "trecho": "Gestão eficiente de folha de pagamento"
+        },
+        {
+          "id": "isencao_por_cesta",
+          "trecho": "As tarifas são definidas por cooperativa"
+        }
+      ]
+    },
+    {
+      "instituicao": "Confederacao das Cooperativas do Sicredi",
+      "produto": "cartao",
+      "fonte": "https://www.sicredi.com.br/site/cartoes/cartao-sicredi-visa-empresas/",
+      "lido_em": "2026-12-15",
+      "achados": [
+        {
+          "id": "protecao_preco",
+          "trecho": "Cobrimos a diferença se for em até 100 km do local"
+        },
+        {
+          "id": "pontos_programa",
+          "trecho": "Acumule até 1,8 pontos por dólar gasto"
+        },
+        {
+          "id": "parcelamento_fatura",
+          "trecho": "tenha até 40 dias para pagar a fatura"
+        }
+      ]
+    }
+  ],
+  "bloqueios_de_dominio": {
+    "nota": "A extensão do navegador pede permissão por domínio. Sem ela, a navegação é recusada e a varredura para.",
+    "liberados_na_sessao": [
+      "bb.com.br",
+      "www45.bb.com.br",
+      "sicredi.com.br"
+    ],
+    "recusados": [
+      "banco.bradesco"
+    ],
+    "pendentes": [
+      "caixa.gov.br",
+      "banrisul.com.br",
+      "bnb.gov.br",
+      "inter.co",
+      "sicoobcard.com.br",
+      "santander.com.br",
+      "safra.com.br",
+      "bancomercantil.com.br",
+      "bancobv.com.br",
+      "sofisa.com.br",
+      "sisprimedobrasil.com.br"
+    ]
+  }
 }
