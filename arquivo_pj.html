@@ -32,6 +32,8 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 .selo.s1{color:#8ce0c0}.selo.s2{color:#5fae96}.selo.s3{color:#f1836a}
 .selo.s0,.selo.s4{color:#9aa0a6;border-style:dashed}
 #lt .selo{font-size:10.5px;padding:1px 5px;margin:0}
+p.conv{border-left:2px solid #8ce0c0;padding-left:10px;margin:6px 0;font-size:13.5px;opacity:.95}
+.cv{color:#8ce0c0}
 table.pv{width:100%;border-collapse:collapse;margin:4px 0 6px}
 table.pv td{padding:2px 6px 2px 0;font-size:12.5px;border:0;opacity:.85}
 table.pv td.n{text-align:right;font-variant-numeric:tabular-nums}
@@ -62,7 +64,7 @@ body.flat header,body.flat footer{background:#070504f2}body.flat header{padding-
 <canvas id="gl" aria-label="Nuvem 3D de produtos de crédito. Use o botão Lista para a versão em tabela."></canvas><canvas id="glow" aria-hidden="true"></canvas>
 <div id="labels" aria-hidden="true"></div>
 <header><div><h1 id="title">Espiral do juro</h1><p id="sub">Carregando as cartas…</p><p id="meta" class="mono"></p></div>
-<div class="acts"><button id="bSearch">Buscar</button><button id="bList">Lista</button><button id="bCov">Cobertura</button><button id="bTour" aria-pressed="false">Passeio</button></div></header>
+<div class="acts"><button id="bSearch">Buscar</button><button id="bList">Lista</button><button id="bCov">Cobertura</button><button id="bCor" aria-pressed="false" title="pintar as cartas pela confiança do dado">Confiança</button><button id="bTour" aria-pressed="false">Passeio</button></div></header>
 <style>
 footer{position:fixed;left:0;right:0;bottom:0;padding:26px 0 max(10px,env(safe-area-inset-bottom));background:linear-gradient(#07050400,#070504e6 35%)}
 .leg{white-space:nowrap;display:flex;align-items:center;gap:8px;padding:0 16px 8px;color:var(--dim)}
@@ -151,7 +153,7 @@ function load(){
    const o=insts[c[0]],m=mods[bi];
    const t={id:items.length,o,m,mi:bi,tp,tb,lo:c[1],hi:c[2],am:alto?c[2]:c[1],u,us:USHORT[u]||u,
             sc:c[3],sel:c[4],fonte:c[5]||'',data:c[6],ben:c[7]||[],desc:c[8]||'',cat:c[9]||'',
-            nome:c[10]||tp,fora:c[11],alto:!!alto,rank:k+1,n,aa:0,odd:false,sp:0};
+            nome:c[10]||tp,fora:c[11],conv:c[12]||null,alto:!!alto,rank:k+1,n,aa:0,odd:false,sp:0};
    items.push(t);o.it.push(t);m.it.push(t);
   });
  }
@@ -161,9 +163,23 @@ function load(){
 load();
 // ---------- cor: uma rampa, creme (barato) -> vermelho (caro)
 const STOPS=[[243,234,216],[241,196,163],[238,134,106],[226,62,52],[196,18,34]];
+// cor por confiança: 0 fora do recorte, 1 validado, 2 corroborado, 3 contradito, 4 sem fonte, 5 parcial
+const CORSEL=[[108,114,112],[46,160,112],[150,194,110],[206,62,44],[86,92,90],[226,176,58]];
+let corMode='posicao';
 const heat=sc=>clamp(sc,0,1);
 const rgb=h=>{const x=h*4,i=min(3,floor(x)),f=x-i;return STOPS[i].map((c,k)=>round(c+(STOPS[i+1][k]-c)*f))};
-$('ramp').style.background='linear-gradient(90deg,'+STOPS.map(c=>`rgb(${c})`).join()+')';
+function legenda(){
+ const l=$('ramp').parentNode,sp=l.querySelectorAll('span');
+ if(corMode==='confianca'){
+  $('ramp').style.background='linear-gradient(90deg,'+[1,2,5,3,4].map(i=>`rgb(${CORSEL[i]})`).join()+')';
+  sp[0].textContent='confiável';sp[1].textContent='sem fonte';
+  if(sp[2])sp[2].textContent='✓ validado · ≈ corroborado · ~ parcial · ≠ contradito · – sem fonte';
+ }else{
+  $('ramp').style.background='linear-gradient(90deg,'+STOPS.map(c=>`rgb(${c})`).join()+')';
+  sp[0].textContent='melhor do mercado';sp[1].textContent='pior do mercado';
+  if(sp[2])sp[2].textContent='✓ validado · ≈ corroborado · ≠ contradito · – sem fonte';
+ }}
+legenda();
 // ---------- arte das cartas
 const GL={
  'Capital de giro':c=>{c.strokeRect(.06,.3,.88,.5);c.beginPath();for(let x=0;x<=30;x++)c.lineTo(.1+x*.027,.62-x*.008);c.stroke();c.fillRect(.1,.36,.26,.08)},
@@ -174,7 +190,7 @@ const GL={
  'Investimentos, seguros e previdência':c=>{c.beginPath();c.moveTo(.5,.08);c.lineTo(.92,.26);c.lineTo(.92,.56);c.quadraticCurveTo(.92,.84,.5,.94);c.quadraticCurveTo(.08,.84,.08,.56);c.lineTo(.08,.26);c.closePath();c.stroke();c.fillRect(.42,.36,.16,.3);c.fillRect(.34,.44,.32,.14)},
  'Comércio exterior e garantias':c=>{c.beginPath();c.arc(.5,.5,.4,0,TAU);c.stroke();c.beginPath();c.moveTo(.1,.5);c.lineTo(.9,.5);c.moveTo(.5,.1);c.lineTo(.5,.9);c.stroke();c.beginPath();c.ellipse(.5,.5,.18,.4,0,0,TAU);c.stroke()}};
 const FF='"Roboto Condensed","Arial Narrow",Arial,sans-serif';
-function card(c,t,x,y,w,h){const k=rgb(heat(t.sc)),L=(k[0]*.3+k[1]*.59+k[2]*.11),bg=`rgb(${k})`,ink=L>128?'#1a0d0a':'#fff3e4',u=w/128;
+function card(c,t,x,y,w,h){const k=corMode==='confianca'?CORSEL[t.sel||0]:rgb(heat(t.sc)),L=(k[0]*.3+k[1]*.59+k[2]*.11),bg=`rgb(${k})`,ink=L>128?'#1a0d0a':'#fff3e4',u=w/128;
  c.save();c.translate(x,y);c.beginPath();c.rect(0,0,w,h);c.clip();c.fillStyle=bg;c.fillRect(0,0,w,h);c.fillStyle=c.strokeStyle=ink;
  c.save();c.translate(w*.07,h*.06);const g=w*.44;c.scale(g,g);c.lineWidth=.075;c.clearMark=(a,b,d,e)=>{c.fillStyle=bg;c.fillRect(a,b,d,e);c.fillStyle=ink};(GL[t.m.name]||(c=>{for(let i=0;i<4;i++)c.fillRect(i*.26,.9-(i+1)*.2,.18,(i+1)*.2)}))(c);c.restore();
  c.textBaseline='alphabetic';c.textAlign='right';c.font=`400 ${13*u}px ${FF}`;c.fillText(t.rank+'/'+t.n,w-9*u,20*u);
@@ -336,7 +352,7 @@ cv.addEventListener('pointermove',e=>{if(!drag){if(e.pointerType==='mouse'){hov=
  if(V.flat&&!sel){const s=G.d*G.z*T2*2/H();G.x-=dx*s;G.y+=dy*s;fit();cam.x+=(G.x-cam.x)*.6;cam.y+=(G.y-cam.y)*.6}else{G.th-=dx*.006;G.ph=clamp(G.ph+dy*.005,-1.35,1.35)}});
 const end=e=>{ptr.delete(e.pointerId);if(drag&&!ptr.size){if(drag.mv<9&&e.type==='pointerup'){const t=pick(e.clientX,e.clientY);select(t===sel?null:t)}drag=null}else if(drag)drag.pd=0};cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);cv.addEventListener('pointerleave',()=>{hov=null;tip(null)});
 function zoom(k){G.z=clamp(G.z*k,.12,2);fit()}cv.addEventListener('wheel',e=>{e.preventDefault();tour(false);if(V.flat&&!e.ctrlKey){G.y-=e.deltaY*G.d*G.z*T2*2/H();fit()}else zoom(exp(e.deltaY*.0012))},{passive:false});
-function tip(t,e){const p=$('tip');p.style.display=t?'block':'none';if(t){p.innerHTML=`<b>${esc(t.o.name)}</b><br>${esc(t.nome||t.tp)}<br>${t.lo!==t.hi?f2(t.lo)+' a '+f2(t.hi):f2(t.am)} ${esc(t.u)} · ${t.rank}º de ${t.n}${t.sel?' · '+SELO[t.sel]:''}`;p.style.transform=`translate(${min(e.clientX+14,W()-270)}px,${min(e.clientY+14,H()-90)}px)`}}
+function tip(t,e){const p=$('tip');p.style.display=t?'block':'none';if(t){p.innerHTML=`<b>${esc(t.o.name)}</b><br>${esc(t.nome||t.tp)}<br>${t.lo!==t.hi?f2(t.lo)+' a '+f2(t.hi):f2(t.am)} ${esc(t.u)}${t.conv?' ↻':''} · ${t.rank}º de ${t.n}${t.sel?' · '+SELO[t.sel]:''}`;p.style.transform=`translate(${min(e.clientX+14,W()-270)}px,${min(e.clientY+14,H()-90)}px)`}}
 // ---------- ficha
 function select(t){sel=t;document.body.classList.toggle('sel',!!t);hov=null;tip(null);if(t){if(!t.to){picked.clear();chips();build()}
   const c=document.createElement('canvas');c.width=768;c.height=960;card(c.getContext('2d'),t,0,0,768,960);if(gl)up(big,c);selT=min(selT,.02);
@@ -346,7 +362,8 @@ function select(t){sel=t;document.body.classList.toggle('sel',!!t);hov=null;tip(
   $('sb').innerHTML=`<h2>${esc(t.o.name)}</h2><p class="q">${esc(t.nome||t.tp)} · ${esc(t.m.name)}</p>
   <div class="big"><strong>${t.lo!==t.hi?f2(t.lo)+' – '+f2(t.hi):f2(t.am)}</strong><span>${esc(t.u)}${t.lo!==t.hi?' · faixa publicada':''}</span></div>
   <p>${t.rank===1?'Melhor condição':t.rank+'ª melhor'} entre ${t.n} instituições que publicam este produto — ${pc<=.34?'no terço de cima':pc>=.67?'no terço de baixo':'no meio'} do mercado. A ordem usa ${t.alto?'o maior valor publicado':'o menor valor publicado'}.</p>
-  ${t.fora!=null?`<p class="warn">A instituição também publica <b>${f2(t.fora)}</b> neste produto. Está fora de qualquer escala plausível e foi descartado — costuma ser percentual do indexador ou taxa ao ano escrita no campo mensal.</p>`:''}
+  ${t.conv?`<p class="conv">↻ <b>Taxa convertida.</b> A instituição publicou ${t.conv.map(c=>f2(c[0])+'%').join(' e ')} num campo que a norma define como taxa ao mês. Lido como taxa ao ano e convertido por juros compostos para ${t.conv.map(c=>f2(c[1])+'% a.m.').join(' e ')}. O número que entra no ranking é o convertido.</p>`:''}
+  ${t.fora!=null?`<p class="warn">A instituição também publica <b>${f2(t.fora)}</b> neste produto. Está fora de qualquer escala plausível e foi descartado — costuma ser percentual do indexador ou prazo em dias escrito no campo de taxa.</p>`:''}
   ${/índice/.test(t.u)?`<p class="q">Esta carta é <b>spread sobre índice</b>, não taxa fechada: o custo final é o índice mais isto. Só é comparável com outras do mesmo tipo.</p>`:''}
   <h3>Confiança do dado</h3><p class="selo s${t.sel}">${SG[t.sel]||'·'} ${esc(SELO[t.sel]||'Fora da conferência')}</p>
   <p class="q">${esc(pr&&pr.p?pr.p:SEXP[t.sel])}</p>${prov}
@@ -366,17 +383,21 @@ $('marcados').onclick=e=>{const b=e.target.closest('button');if(!b)return;const 
 function marcar(i){marks.has(i)?marks.delete(i):(marks.size>=3?0:marks.add(i));marcados();build()}
 let tt=null;function tour(on){if(!on){if(tt){clearTimeout(tt);tt=null;$('bTour').setAttribute('aria-pressed',false)}return}$('bTour').setAttribute('aria-pressed',true);let i=0;const ks=Object.keys(VIEWS),nx=()=>{if(i%2===0)go(ks[(i/2)%ks.length]);else{const c=vis.filter(t=>t.o.it.length>5&&!t.odd);if(c.length)select(c[floor(Math.random()*c.length)])}i++;tt=setTimeout(nx,i%2?5200:3800)};nx()}
 $('bTour').onclick=()=>tour(!tt);
+$('bCor').onclick=()=>{corMode=corMode==='confianca'?'posicao':'confianca';
+ $('bCor').setAttribute('aria-pressed',corMode==='confianca');
+ legenda();paint();if(sel)select(sel);build(false,true);
+ if(corMode==='confianca')$('sub').textContent='Cor por confiança: verde é número com segunda fonte que bate, amarelo bate em parte, vermelho a fonte contradiz, cinza ninguém confere.';};
 const open=id=>{tour(false);$(id).showModal()};document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()}));
 $('bSearch').onclick=()=>{open('dSearch');find();$('q').focus()};
 function find(){const q=norm($('q').value.trim()),r=insts.filter(o=>!q||norm(o.name+' '+o.raw).includes(q)).sort((a,b)=>b.it.length-a.it.length||a.name.localeCompare(b.name));$('res').innerHTML=r.length?r.map(o=>{const v=o.it.filter(t=>t.sel===1).length;return`<button class="row" data-o="${o.idx}" aria-pressed="${marks.has(o.idx)}"><span>${esc(o.name)}${marks.has(o.idx)?' <b class="mk">marcada</b>':''}</span><span class="q">${o.it.length} produtos · ${v} validados</span></button>`}).join(''):'<p class="q">Nenhuma instituição com esse nome nesta base. Veja em Cobertura o que falta.</p>'}
 $('q').oninput=find;$('res').onclick=e=>{const b=e.target.closest('[data-o]');if(b){marcar(+b.dataset.o);find()}};
 $('bList').onclick=()=>{$('lm').innerHTML='<option value="-1">Todos os blocos</option>'+mods.map((m,i)=>`<option value="${i}">${esc(m.name)}</option>`).join('');$('lm').value=picked.size===1?[...picked][0]:-1;table();open('dList')};
-function table(){const m=+$('lm').value,o=$('lo').value,l=items.filter(t=>(m<0||t.mi===m)&&(!marks.size||marks.has(t.o.idx))).sort((a,b)=>o==='n'?a.o.name.localeCompare(b.o.name)||a.sc-b.sc:o==='a'?a.sc-b.sc:b.sc-a.sc);$('lt').innerHTML=l.map(t=>`<tr><td><button data-i="${t.id}">${esc(t.o.name)}</button></td><td>${esc(t.nome||t.tp)}</td><td class="n">${t.lo!==t.hi?f2(t.lo)+'–'+f2(t.hi):f2(t.am)} ${esc(t.us)}</td><td class="n">${t.rank}º/${t.n}</td><td><span class="selo s${t.sel}">${SG[t.sel]||'·'} ${esc(SELO[t.sel]||'fora')}</span></td></tr>`).join('')}
+function table(){const m=+$('lm').value,o=$('lo').value,l=items.filter(t=>(m<0||t.mi===m)&&(!marks.size||marks.has(t.o.idx))).sort((a,b)=>o==='n'?a.o.name.localeCompare(b.o.name)||a.sc-b.sc:o==='a'?a.sc-b.sc:b.sc-a.sc);$('lt').innerHTML=l.map(t=>`<tr><td><button data-i="${t.id}">${esc(t.o.name)}</button></td><td>${esc(t.nome||t.tp)}</td><td class="n">${t.lo!==t.hi?f2(t.lo)+'–'+f2(t.hi):f2(t.am)} ${esc(t.us)}${t.conv?' <span class="cv" title="taxa convertida de ao ano para ao mês">↻</span>':''}</td><td class="n">${t.rank}º/${t.n}</td><td><span class="selo s${t.sel}">${SG[t.sel]||'·'} ${esc(SELO[t.sel]||'fora')}</span></td></tr>`).join('')}
 $('lm').onchange=$('lo').onchange=table;$('lt').onclick=e=>{const b=e.target.closest('[data-i]');if(b){$('dList').close();select(items[b.dataset.i])}};
 // ---------- cobertura e importação
 const COV=[['Conta, cartão e pagamentos','Open Finance dados abertos, conferido contra o registro de tarifas do BC'],['Capital de giro, antecipação e cheque especial','Open Finance, conferido contra 26 semanas de juros PJ do Banco Central'],['Maquininha','Open Finance, corroborado pela taxa de desconto que o BC apura por trimestre'],['Financiamento de bem','Open Finance, corroborado pelas operações do BNDES por agente financeiro'],['Anuidade de cartão PJ','Sem segunda fonte: o BC não apura anuidade de cartão de empresa'],['Remuneração de CDB','Sem segunda fonte: nenhuma base pública traz taxa por emissor'],['Seguro empresarial, fiança e carta de crédito','Sem preço em registro público nenhum']];
 $('bCov').onclick=()=>open('dCov');
-function cover(){const pj=true;const v=items.filter(t=>t.sel===1).length,c=items.filter(t=>t.sel===2).length,x=items.filter(t=>t.sel===3).length,fx=items.filter(t=>t.fora!=null).length;$('covNow').textContent=`Na tela: ${items.length} cartas de ${insts.length} instituições, uma por instituição e produto, só onde pelo menos duas publicam o mesmo produto. Conferência: ${v} validadas, ${c} corroboradas, ${x} contraditas pelas bases oficiais. Em ${fx} cartas a instituição também publicou valor fora de escala, que foi descartado.`;$('cov').innerHTML=COV.map((c,i)=>{const y=i===0||i===1&&pj;return`<div><b class="${y?'y':'x'}">${y?'Dentro':'Falta'}</b><span><b>${c[0]}</b><br><span class="q">${c[1]}</span></span></div>`}).join('');const ps=[...new Set(mods.map(m=>m.per))];$('meta').textContent=`${items.length} cartas · ${insts.length} instituições · Open Finance ${PJ.gerado||''} · conferido em ${PJ.validado||''}`}
+function cover(){const pj=true;const v=items.filter(t=>t.sel===1).length,c=items.filter(t=>t.sel===2).length,x=items.filter(t=>t.sel===3).length,fx=items.filter(t=>t.fora!=null).length;$('covNow').textContent=`Na tela: ${items.length} cartas de ${insts.length} instituições, uma por instituição e produto, só onde pelo menos duas publicam o mesmo produto. Conferência: ${v} validadas, ${c} corroboradas, ${x} contraditas pelas bases oficiais. Em ${fx} cartas a instituição também publicou valor fora de escala, que foi descartado, e em ${items.filter(t=>t.conv).length} a taxa veio ao ano num campo mensal e foi convertida.`;$('cov').innerHTML=COV.map((c,i)=>{const y=i===0||i===1&&pj;return`<div><b class="${y?'y':'x'}">${y?'Dentro':'Falta'}</b><span><b>${c[0]}</b><br><span class="q">${c[1]}</span></span></div>`}).join('');const ps=[...new Set(mods.map(m=>m.per))];$('meta').textContent=`${items.length} cartas · ${insts.length} instituições · Open Finance ${PJ.gerado||''} · conferido em ${PJ.validado||''}`}
 function csv(s){const h=s.slice(0,s.indexOf('\n')),d=(h.match(/;/g)||[]).length>(h.match(/,/g)||[]).length?';':',',R=[];let r=[],c='',q=false;for(let i=0;i<s.length;i++){const k=s[i];if(q){if(k==='"'){if(s[i+1]==='"'){c+=k;i++}else q=false}else c+=k}else if(k==='"')q=true;else if(k===d){r.push(c);c=''}else if(k==='\n'){r.push(c.replace(/\r$/,''));R.push(r);r=[];c=''}else c+=k}if(c||r.length){r.push(c);R.push(r)}const H=R.shift().map(x=>x.trim());return R.filter(x=>x.length>=H.length).map(x=>Object.fromEntries(H.map((k,i)=>[k,x[i]])))}
 const num=x=>{if(typeof x==='number')return x;x=String(x??'').trim();if(!x)return NaN;return+(x.includes(',')?x.replace(/\./g,'').replace(',','.'):x)};
 async function imp(f){const out=$('imp');try{out.textContent='Lendo…';const s=(await f.text()).replace(/^﻿/,'').trim();let R;if(/^[\[{]/.test(s)){const j=JSON.parse(s);R=Array.isArray(j)?j:j.value}else R=csv(s);if(!R?.length)throw Error('O arquivo não tem linhas.');
