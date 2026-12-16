@@ -1,0 +1,4740 @@
+{
+ "gerado_em": "2026-12-16",
+ "produtos": {
+  "conta": "Conta PJ",
+  "giro": "Capital de giro",
+  "cheque": "Cheque especial",
+  "antecipa": "Antecipação de recebíveis",
+  "cartao": "Cartão empresarial",
+  "maquininha": "Maquininha",
+  "bem": "Financiamento de bem",
+  "caixa": "Sobra de caixa",
+  "cambio": "Câmbio e comércio exterior",
+  "seguro": "Seguros e previdência"
+ },
+ "mecanismos": [
+  {
+   "id": "juros_carencia_limite",
+   "rotulo": "Dias sem juros no limite",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "A empresa usa o limite da conta por alguns dias sem pagar juros.",
+   "resolve": "Cobre descasamento curto entre pagar fornecedor e receber do cliente, sem virar dívida.",
+   "produtos": [
+    "cheque",
+    "giro"
+   ]
+  },
+  {
+   "id": "limite_recomposto",
+   "rotulo": "Limite que volta conforme paga",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "O valor pago retorna ao limite disponível, sem novo contrato.",
+   "resolve": "Evita assinar operação nova a cada aperto de caixa.",
+   "produtos": [
+    "giro",
+    "cheque",
+    "cartao"
+   ]
+  },
+  {
+   "id": "carencia_primeira_parcela",
+   "rotulo": "Carência da primeira parcela",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "Prazo entre tomar o crédito e começar a pagar.",
+   "resolve": "Dá tempo de o investimento virar receita antes da primeira cobrança.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  },
+  {
+   "id": "parcelamento_fatura",
+   "rotulo": "Fatura parcelável",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "A fatura do cartão pode ser parcelada em condições declaradas.",
+   "resolve": "Transforma um pico de despesa em parcela previsível.",
+   "produtos": [
+    "cartao"
+   ]
+  },
+  {
+   "id": "devolucao_encargos",
+   "rotulo": "Devolução de encargos por pontualidade",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "Parte dos juros volta para a empresa quando as parcelas são pagas em dia.",
+   "resolve": "Reduz o custo efetivo de quem não atrasa.",
+   "produtos": [
+    "giro"
+   ]
+  },
+  {
+   "id": "prorrogacao_parcela",
+   "rotulo": "Prorrogação ou pausa de parcela",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "A empresa pode empurrar uma parcela em situação declarada pelo banco.",
+   "resolve": "Evita inadimplência em mês ruim.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  },
+  {
+   "id": "antecipacao_imediata",
+   "rotulo": "Antecipação com crédito imediato",
+   "familia": "receber",
+   "familia_rotulo": "Receber mais rápido",
+   "mecanismo": "O valor da venda com cartão cai na conta no ato da antecipação.",
+   "resolve": "Encurta o ciclo de caixa sem tomar dívida nova no balanço.",
+   "produtos": [
+    "antecipa"
+   ]
+  },
+  {
+   "id": "antecipacao_automatica",
+   "rotulo": "Antecipação automática",
+   "familia": "receber",
+   "familia_rotulo": "Receber mais rápido",
+   "mecanismo": "O banco antecipa o recebível sem a empresa pedir a cada venda.",
+   "resolve": "Tira da rotina uma decisão que teria de ser tomada todo dia.",
+   "produtos": [
+    "antecipa",
+    "maquininha"
+   ]
+  },
+  {
+   "id": "antecipacao_outras_credenciadoras",
+   "rotulo": "Antecipa venda de outra credenciadora",
+   "familia": "receber",
+   "familia_rotulo": "Receber mais rápido",
+   "mecanismo": "O banco antecipa agenda de maquininha que não é dele.",
+   "resolve": "A empresa escolhe a maquininha por preço e o crédito por taxa, separadamente.",
+   "produtos": [
+    "antecipa"
+   ]
+  },
+  {
+   "id": "recebimento_d0",
+   "rotulo": "Recebimento no mesmo dia",
+   "familia": "receber",
+   "familia_rotulo": "Receber mais rápido",
+   "mecanismo": "A venda cai na conta em D+0, com ou sem custo adicional.",
+   "resolve": "Dinheiro disponível no dia da venda.",
+   "produtos": [
+    "maquininha"
+   ]
+  },
+  {
+   "id": "opt_in_agenda",
+   "rotulo": "Autorização de agenda de recebíveis",
+   "familia": "receber",
+   "familia_rotulo": "Receber mais rápido",
+   "mecanismo": "A empresa autoriza o banco a consultar a agenda de cartões, por canal digital.",
+   "resolve": "Destrava a antecipação sem ir à agência nem levar papel.",
+   "produtos": [
+    "antecipa"
+   ]
+  },
+  {
+   "id": "contratacao_digital_produto",
+   "rotulo": "Contratação pelo canal digital",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "O produto é contratado no app ou internet banking, sem agência.",
+   "resolve": "Resolve no horário da empresa, não no do banco.",
+   "produtos": [
+    "conta",
+    "giro",
+    "antecipa",
+    "cartao",
+    "maquininha"
+   ]
+  },
+  {
+   "id": "plataforma_pj",
+   "rotulo": "Plataforma PJ própria",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Ambiente de gestão com transações, extratos e produtos num lugar só.",
+   "resolve": "Reduz o vaivém entre sistemas para fechar o dia.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "multiusuario_alcada",
+   "rotulo": "Vários usuários com alçada",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Mais de um usuário, com permissão e aprovação em etapas.",
+   "resolve": "Separa quem lança de quem aprova, sem compartilhar senha.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "api_erp",
+   "rotulo": "API e integração com ERP",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "O banco expõe API ou conector para o sistema de gestão da empresa.",
+   "resolve": "Elimina digitação dupla entre banco e ERP.",
+   "produtos": [
+    "conta",
+    "antecipa",
+    "maquininha"
+   ]
+  },
+  {
+   "id": "conciliacao",
+   "rotulo": "Conciliação automática",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Recebimentos e extrato são casados sem trabalho manual.",
+   "resolve": "Fecha o caixa sem planilha paralela.",
+   "produtos": [
+    "conta",
+    "maquininha"
+   ]
+  },
+  {
+   "id": "boleto_canais",
+   "rotulo": "Boleto por canal informal",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Emissão de boleto por WhatsApp ou link, além do internet banking.",
+   "resolve": "Cobra o cliente onde ele já responde.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "gestao_cobranca",
+   "rotulo": "Régua de cobrança e negativação",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Serviços de cobrança com lembrete, protesto ou negativação em birô.",
+   "resolve": "Aumenta a chance de receber sem contratar empresa de cobrança.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "pix_pj",
+   "rotulo": "Pix PJ sem tarifa",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Pix recebido ou enviado sem cobrança, dentro de regra declarada.",
+   "resolve": "Tira custo fixo de quem recebe muito por Pix.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "fopag_digital",
+   "rotulo": "Folha de pagamento digital",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Processamento de folha pelo canal digital do banco.",
+   "resolve": "Paga a equipe sem arquivo manual nem fila de agência.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "anuidade_por_uso",
+   "rotulo": "Anuidade que cai com uso",
+   "familia": "custo",
+   "familia_rotulo": "Custo que cai com uso",
+   "mecanismo": "Quanto mais a empresa usa o cartão, menor a anuidade.",
+   "resolve": "Converte gasto que já existe em redução de custo fixo.",
+   "produtos": [
+    "cartao"
+   ]
+  },
+  {
+   "id": "taxa_por_relacionamento",
+   "rotulo": "Taxa definida por relacionamento",
+   "familia": "custo",
+   "familia_rotulo": "Custo que cai com uso",
+   "mecanismo": "A taxa final depende do histórico da empresa com o banco.",
+   "resolve": "Premia quem concentra movimento, e esconde o preço de quem chega agora.",
+   "produtos": [
+    "giro",
+    "antecipa",
+    "bem",
+    "maquininha"
+   ]
+  },
+  {
+   "id": "isencao_por_cesta",
+   "rotulo": "Isenção dentro da cesta",
+   "familia": "custo",
+   "familia_rotulo": "Custo que cai com uso",
+   "mecanismo": "Serviços isentos conforme o pacote contratado.",
+   "resolve": "Previsibilidade de custo mensal, se o uso couber na cesta.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "sem_garantia_adicional",
+   "rotulo": "Sem garantia adicional",
+   "familia": "custo",
+   "familia_rotulo": "Custo que cai com uso",
+   "mecanismo": "A operação dispensa garantia além do próprio recebível ou do aval.",
+   "resolve": "Não compromete imóvel nem veículo da empresa.",
+   "produtos": [
+    "antecipa",
+    "giro"
+   ]
+  },
+  {
+   "id": "protecao_preco",
+   "rotulo": "Proteção de preço",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "O banco cobre a diferença se o item for anunciado mais barato, em regra declarada.",
+   "resolve": "Reduz o risco de comprar mal.",
+   "produtos": [
+    "cartao"
+   ]
+  },
+  {
+   "id": "seguro_incluso",
+   "rotulo": "Seguro que vem junto",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "Proteção embutida no produto, sem contratação separada.",
+   "resolve": "Cobertura sem custo visível e sem nova apólice.",
+   "produtos": [
+    "cartao",
+    "bem",
+    "maquininha"
+   ]
+  },
+  {
+   "id": "pontos_programa",
+   "rotulo": "Programa de pontos",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "O gasto corrente gera pontos trocáveis.",
+   "resolve": "Devolve parte do que a empresa já gastaria.",
+   "produtos": [
+    "cartao",
+    "conta"
+   ]
+  },
+  {
+   "id": "assessoria",
+   "rotulo": "Assessoria especializada",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "Atendimento técnico em crédito, investimento ou câmbio.",
+   "resolve": "Acesso a quem entende da operação, não só a um canal de suporte.",
+   "produtos": [
+    "conta",
+    "giro",
+    "cambio"
+   ]
+  },
+  {
+   "id": "gerente_dedicado",
+   "rotulo": "Gerente dedicado",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "Pessoa nomeada como ponto de contato da empresa.",
+   "resolve": "Resolve exceção, que é o que o canal digital não cobre.",
+   "produtos": [
+    "conta",
+    "giro"
+   ]
+  },
+  {
+   "id": "educacao",
+   "rotulo": "Capacitação e orientação",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "Conteúdo, consultoria ou acompanhamento junto do produto.",
+   "resolve": "Vale mais para quem está começando do que meio ponto de taxa.",
+   "produtos": [
+    "conta",
+    "giro"
+   ]
+  },
+  {
+   "id": "fundo_aval",
+   "rotulo": "Fundo de aval",
+   "familia": "publico",
+   "familia_rotulo": "Crédito com apoio público",
+   "mecanismo": "A operação usa FGI, FAMPE ou similar no lugar de garantia própria.",
+   "resolve": "Destrava crédito para quem não tem bem a dar em garantia.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  },
+  {
+   "id": "linha_fomento",
+   "rotulo": "Linha de fomento repassada",
+   "familia": "publico",
+   "familia_rotulo": "Crédito com apoio público",
+   "mecanismo": "Funding de banco de desenvolvimento ou programa público.",
+   "resolve": "Taxa e prazo que o banco não ofereceria com funding próprio.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  },
+  {
+   "id": "microcredito_orientado",
+   "rotulo": "Microcrédito com orientação",
+   "familia": "publico",
+   "familia_rotulo": "Crédito com apoio público",
+   "mecanismo": "Crédito do PNMPO, com acompanhamento e teto de juros em norma.",
+   "resolve": "Única linha desenhada para quem fatura pouco e não tem histórico.",
+   "produtos": [
+    "giro"
+   ]
+  },
+  {
+   "id": "iof_zero",
+   "rotulo": "IOF zerado",
+   "familia": "publico",
+   "familia_rotulo": "Crédito com apoio público",
+   "mecanismo": "A operação é isenta de IOF por enquadramento legal.",
+   "resolve": "Tira um custo que o tomador costuma descobrir só no contrato.",
+   "produtos": [
+    "giro"
+   ]
+  },
+  {
+   "id": "juros_dias_uteis",
+   "rotulo": "Juros só em dia útil de uso",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "O limite usado em fim de semana ou feriado não gera juros.",
+   "resolve": "Quem usa o limite de sexta a segunda paga menos do que a conta de calendário sugeriria.",
+   "produtos": [
+    "cheque",
+    "giro"
+   ]
+  },
+  {
+   "id": "encargo_sobre_uso",
+   "rotulo": "Encargo só sobre o valor usado",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "A empresa paga pelo que sacou do limite, não pelo limite contratado.",
+   "resolve": "Ter limite parado não custa nada; só usar custa.",
+   "produtos": [
+    "cheque",
+    "giro"
+   ]
+  },
+  {
+   "id": "data_encargo_escolhida",
+   "rotulo": "Data de pagamento do encargo à escolha",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "A empresa escolhe o dia em que os encargos do limite são debitados.",
+   "resolve": "Alinha a cobrança ao dia em que o dinheiro costuma entrar.",
+   "produtos": [
+    "cheque"
+   ]
+  },
+  {
+   "id": "validade_limite",
+   "rotulo": "Limite com prazo de validade",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "O limite vale por um período declarado e precisa ser renovado.",
+   "resolve": "Obriga a renegociar de tempos em tempos — pode subir ou sumir.",
+   "produtos": [
+    "cheque",
+    "giro"
+   ]
+  },
+  {
+   "id": "taxa_por_garantia",
+   "rotulo": "Taxa conforme a garantia dada",
+   "familia": "custo",
+   "familia_rotulo": "Custo que cai com uso",
+   "mecanismo": "A taxa final depende do tipo de garantia que a empresa oferece.",
+   "resolve": "Dar recebível ou bem em garantia vira desconto no juro.",
+   "produtos": [
+    "giro",
+    "bem",
+    "antecipa"
+   ]
+  },
+  {
+   "id": "aluguel_zero",
+   "rotulo": "Maquininha sem aluguel",
+   "familia": "custo",
+   "familia_rotulo": "Custo que cai com uso",
+   "mecanismo": "O equipamento não tem mensalidade.",
+   "resolve": "Tira o custo fixo de quem vende pouco ou sazonalmente.",
+   "produtos": [
+    "maquininha"
+   ]
+  },
+  {
+   "id": "quitacao_antecipada",
+   "rotulo": "Desconto para quitar antes",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "Pagar adiantado abate parte dos juros que ainda não correram.",
+   "resolve": "Quem teve um mês bom reduz o custo da dívida em vez de carregar até o fim.",
+   "produtos": [
+    "giro",
+    "bem",
+    "antecipa"
+   ]
+  },
+  {
+   "id": "cota_capital",
+   "rotulo": "Cota de capital e divisão de sobras",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "A empresa vira associada da cooperativa, integraliza cota e participa do resultado.",
+   "resolve": "Parte do que se paga em tarifa e juros volta como sobra, o que não existe em banco comum.",
+   "produtos": [
+    "conta",
+    "giro"
+   ]
+  },
+  {
+   "id": "credito_pre_aprovado",
+   "rotulo": "Limite pré-aprovado",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "A empresa já tem valor disponível, sem nova análise a cada uso.",
+   "resolve": "Resolve o aperto no mesmo dia, sem esperar aprovação.",
+   "produtos": [
+    "giro",
+    "cheque",
+    "cartao"
+   ]
+  },
+  {
+   "id": "pagamento_por_retencao",
+   "rotulo": "Parcela sai das próprias vendas",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "Todo dia uma fatia do que a empresa fatura vai abatendo a parcela, sem boleto.",
+   "resolve": "A dívida acompanha o movimento: mês fraco, desconto menor. Não quebra o caixa em data fixa.",
+   "produtos": [
+    "giro",
+    "antecipa"
+   ]
+  },
+  {
+   "id": "prazo_longo",
+   "rotulo": "Prazo longo para pagar",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "O banco estica o número de parcelas bem além do habitual para capital de giro.",
+   "resolve": "Parcela menor cabe no mês. Custo total sobe, mas o caixa respira.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  },
+  {
+   "id": "parcela_fixa",
+   "rotulo": "Parcela fixa até o fim",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "O valor da parcela não muda ao longo do contrato, mesmo com juros de mercado mudando.",
+   "resolve": "Dá para orçar o ano inteiro sem surpresa na planilha.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  },
+  {
+   "id": "portabilidade_credito",
+   "rotulo": "Trazer a dívida de outro banco",
+   "familia": "folego",
+   "familia_rotulo": "Fôlego de caixa",
+   "mecanismo": "A empresa transfere o saldo devedor para cá e renegocia prazo e taxa.",
+   "resolve": "Troca uma dívida cara por uma mais barata sem precisar quitar do próprio bolso.",
+   "produtos": [
+    "giro"
+   ]
+  },
+  {
+   "id": "garantia_real_melhora_taxa",
+   "rotulo": "Imóvel ou aplicação como garantia",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "Dando um bem ou uma aplicação em garantia, a empresa acessa taxa menor na mesma linha.",
+   "resolve": "Quem tem patrimônio parado troca risco por preço, em vez de pagar taxa de crédito sem garantia.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  },
+  {
+   "id": "clube_vantagens",
+   "rotulo": "Clube de descontos e assistências",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "Além do produto, o banco dá acesso a uma rede de parceiros com desconto e assistência.",
+   "resolve": "Corta custo fixo de serviço que a empresa contrataria fora de qualquer jeito.",
+   "produtos": [
+    "cartao",
+    "conta"
+   ]
+  },
+  {
+   "id": "cashback_compras",
+   "rotulo": "Cashback nas compras",
+   "familia": "protecao",
+   "familia_rotulo": "Proteção e vantagens",
+   "mecanismo": "Parte do que a empresa gasta no cartão volta em dinheiro.",
+   "resolve": "Reduz o custo efetivo da despesa recorrente, sem depender de resgate de pontos.",
+   "produtos": [
+    "cartao"
+   ]
+  },
+  {
+   "id": "agregacao_open_finance",
+   "rotulo": "Visão das contas de outros bancos",
+   "familia": "operar",
+   "familia_rotulo": "Operar sem fricção",
+   "mecanismo": "Com Open Finance, o app puxa saldo e extrato das outras instituições para uma tela só.",
+   "resolve": "A empresa fecha o caixa sem abrir cinco bancos, e o banco enxerga mais para dar limite.",
+   "produtos": [
+    "conta"
+   ]
+  },
+  {
+   "id": "pix_venda_sem_taxa",
+   "rotulo": "Receber venda no Pix sem taxa",
+   "familia": "receber",
+   "familia_rotulo": "Receber mais rápido",
+   "mecanismo": "A venda recebida por Pix não paga taxa de adquirência.",
+   "resolve": "Em ticket baixo o Pix sem taxa vale mais que qualquer desconto de maquininha.",
+   "produtos": [
+    "antecipa",
+    "conta"
+   ]
+  },
+  {
+   "id": "cambio_liquidacao_rapida",
+   "rotulo": "Câmbio liquidado na hora",
+   "familia": "receber",
+   "familia_rotulo": "Receber mais rápido",
+   "mecanismo": "O fechamento de câmbio cai convertido na conta no mesmo dia, sem espera de liquidação.",
+   "resolve": "Exportador de pequeno porte recebe e já usa, em vez de esperar dias pelo valor líquido.",
+   "produtos": [
+    "cambio"
+   ]
+  },
+  {
+   "id": "iof_no_total",
+   "rotulo": "IOF já embutido na parcela",
+   "familia": "custo",
+   "familia_rotulo": "Custo que cai com uso",
+   "mecanismo": "O banco inclui o IOF no valor financiado e distribui entre as parcelas.",
+   "resolve": "A empresa não leva um débito inesperado de IOF no dia da liberação.",
+   "produtos": [
+    "giro",
+    "bem"
+   ]
+  }
+ ],
+ "estados": {
+  "lida": "Página oficial lida. Mecanismo que não aparece aqui não foi encontrado na página — não é prova de que o banco não ofereça.",
+  "url_falhou": "O emissor publicou endereço e a página não veio. Dívida do projeto, não do produto.",
+  "sem_url": "O dado regulado não traz endereço para este produto. Dívida do emissor."
+ },
+ "instituicoes": [
+  {
+   "chave": "BANCO BRADESCO SA",
+   "nome": "BANCO BRADESCO SA",
+   "curto": "Bradesco",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/antecipacao-de-recebiveis.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Antecipação de Recebíveis | Empréstimos e Financiamentos | Bradesco"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "Antecipe o valor de suas vendas pelo App ou Net Empresa",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/antecipacao-de-recebiveis.shtm",
+       "escopo": "produto"
+      },
+      "antecipacao_imediata": {
+       "trecho": "Antecipe o valor das suas vendas a prazo com cartão e receba à vista.",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/antecipacao-de-recebiveis.shtm",
+       "escopo": "produto"
+      },
+      "recebimento_d0": {
+       "trecho": "Valor depositado em conta no mesmo dia.",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/antecipacao-de-recebiveis.shtm",
+       "escopo": "produto"
+      }
+     }
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/imoveis/index.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Bradesco Empresas e Negócios"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.178,
+     "selo_preco": 2,
+     "valor": [
+      0.99,
+      2.13
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {
+      "prazo_longo": {
+       "trecho": "Até 48 meses para pagar",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/imoveis/index.shtm",
+       "escopo": "produto"
+      },
+      "carencia_primeira_parcela": {
+       "trecho": "Até 62 dias de carência para pagamento da 1ª Parcela",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/imoveis/index.shtm",
+       "escopo": "produto"
+      }
+     }
+    },
+    "cartao": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/index.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Bradesco Corporate l Conheça os Cartões"
+      },
+      {
+       "url": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/taxas-dos-cartoes-de-credito.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Taxas de Cartões de Crédito"
+      },
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/parcerias-e-oportunidades/index.shtm#cartorios",
+       "lido_em": "2026-12-15",
+       "titulo": "Parcerias e Oportunidades | Bradesco"
+      },
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/cartoes/taxas-dos-cartoes-de-credito",
+       "lido_em": "2026-12-15",
+       "titulo": "Taxas de Cartões de Crédito"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "plataforma_pj": {
+       "trecho": "CONHEÇA OS CARTÕES VANTAGENS DOS CARTÕES PORTAL CARTÕES PJ SALA VIP SERVIÇOS SOLUÇÕES DE PAGAMENTO PORTAL DE PAGAMENTOS B2B",
+       "fonte": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/index.shtm",
+       "escopo": "produto"
+      },
+      "pontos_programa": {
+       "trecho": "Sua empresa recebe pontos pelas despesas e pode escolher a melhor forma de usar.",
+       "fonte": "https://banco.bradesco/html/corporate/solucoes-integradas/cartoes/index.shtm",
+       "escopo": "produto"
+      },
+      "carencia_primeira_parcela": {
+       "trecho": "até 36 meses, já inclusa carência de até 120 dias",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/parcerias-e-oportunidades/index.shtm#cartorios",
+       "escopo": "produto"
+      },
+      "linha_fomento": {
+       "trecho": "BNDES Finame Máquinas e Equipamentos:",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/parcerias-e-oportunidades/index.shtm#cartorios",
+       "escopo": "produto"
+      },
+      "assessoria": {
+       "trecho": "Sua empresa conta com uma plataforma completa de investimentos com amplo portfólio de produtos, recomendação de carteiras com base na análise de perfil do investidor e assessoria especializa",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/parcerias-e-oportunidades/index.shtm#cartorios",
+       "escopo": "produto"
+      },
+      "fopag_digital": {
+       "trecho": "Soluções de RH - Folha de Pagamento, entre outras",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/parcerias-e-oportunidades/index.shtm#cartorios",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Todas as informações que a sua empresa precisa para analisar o crédito de um cliente, seja ele consumidor ou empresa, de um jeito simples, fácil de usar e 100% digital.",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/parcerias-e-oportunidades/index.shtm#cartorios",
+       "escopo": "produto"
+      }
+     }
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Cheque Empresarial Bradesco | Limites em Conta-Corrente | Bradesco"
+      },
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Cheque Empresarial Bradesco | Limites em Conta-Corrente | Bradesco"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "limite_recomposto": {
+       "trecho": "Limite de crédito rotativo disponível em conta-corrente para uso emergencial",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "escopo": "pagina"
+      },
+      "juros_carencia_limite": {
+       "trecho": "Até 5 dias sem juros*",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "escopo": "pagina"
+      },
+      "encargo_sobre_uso": {
+       "trecho": "Encargo somente sobre o valor usado",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "escopo": "pagina"
+      },
+      "validade_limite": {
+       "trecho": "Limite com prazo de 60 dias de validade",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "escopo": "pagina"
+      },
+      "data_encargo_escolhida": {
+       "trecho": "Escolha a data de pagamento dos encargos",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "escopo": "pagina"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "A contratação pode ser feita diretamente nas agências do Bradesco, bem como pelo app PJ",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/cheque-flex.shtm",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://banco.bradesco/html/classic/produtos-servicos/tipos-de-conta/index.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Bradesco – Para Você | Tipos de Contas"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.815,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Capital de Giro | Empréstimos e Financiamentos | Bradesco"
+      },
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/conta-garantida.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Capital de Giro Flex | Limites em Conta-Corrente | Bradesco"
+      },
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/credito-socioambiental.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito Socioambiental | Crédito | Bradesco"
+      },
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/limite-rotativo-flex.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Giro Empresarial Bradesco | Limites em Conta-Corrente | Bradesco"
+      },
+      {
+       "url": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/microcredito-produtivo-orientado.shtm",
+       "lido_em": "2026-12-15",
+       "titulo": "Microcrédito Produtivo Orientado | Empréstimos e Financiamentos | Bradesco"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.71,
+     "selo_preco": 3,
+     "valor": [
+      3.69,
+      3.69
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Microcredito produtivo orientado",
+     "mec": {
+      "taxa_por_garantia": {
+       "trecho": "Taxas diferenciadas, de acordo com a garantia da operação.",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+       "escopo": "produto"
+      },
+      "carencia_primeira_parcela": {
+       "trecho": "Pague a 1ª parcela em até 90 dias",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+       "escopo": "produto"
+      },
+      "prazo_longo": {
+       "trecho": "Prazo de até 6 anos para pagar",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+       "escopo": "produto"
+      },
+      "fopag_digital": {
+       "trecho": "** Somente para a Empresa que tem a Folha de Pagamento no Bradesco.",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/capital-de-giro/INDEX.shtm",
+       "escopo": "produto"
+      },
+      "limite_recomposto": {
+       "trecho": "Crédito rotativo para o capital de giro da sua empresa",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/conta-garantida.shtm",
+       "escopo": "produto"
+      },
+      "encargo_sobre_uso": {
+       "trecho": "Encargos somente sobre o valor usado",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/conta-garantida.shtm",
+       "escopo": "produto"
+      },
+      "data_encargo_escolhida": {
+       "trecho": "Escolha da data de pagamento de encargos",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/conta-garantida.shtm",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "ANTECIPAÇÃO DE RECEBÍVEIS Agora também pelo aplicativo Bradesco Net Empresa Celular",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/conta-garantida.shtm",
+       "escopo": "produto"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "Limite pré-aprovado para eventuais necessidades de caixa",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/limite-rotativo-flex.shtm",
+       "escopo": "produto"
+      },
+      "microcredito_orientado": {
+       "trecho": "Microcrédito Produtivo Orientado | Empréstimos e Financiamentos | Bradesco",
+       "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/microcredito-produtivo-orientado.shtm",
+       "escopo": "produto"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 18,
+   "n_paginas": 14,
+   "n_preco": 3
+  },
+  {
+   "chave": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+   "nome": "CONFEDERACAO DAS COOPERATIVAS DO SICREDI - CONFEDERACAO SICREDI",
+   "curto": "Sicredi",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito para empresas: PEAC, capital de giro e mais"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.359,
+     "selo_preco": 4,
+     "valor": [
+      1.79,
+      2.2
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Outros titulos descontados",
+     "mec": {
+      "fundo_aval": {
+       "trecho": "Crédito para empresas: PEAC, capital de giro e mais",
+       "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "escopo": "pagina"
+      },
+      "linha_fomento": {
+       "trecho": "Crédito para empresas: PEAC, capital de giro e mais",
+       "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito para empresas: PEAC, capital de giro e mais"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.265,
+     "selo_preco": 4,
+     "valor": [
+      1.09,
+      3.21
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {
+      "fundo_aval": {
+       "trecho": "Crédito para empresas: PEAC, capital de giro e mais",
+       "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "escopo": "pagina"
+      },
+      "linha_fomento": {
+       "trecho": "Crédito para empresas: PEAC, capital de giro e mais",
+       "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "cartao": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://www.sicredi.com.br/site/cartoes/cartao-sicredi-empresarial/"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "lido_em": "2026-12-15",
+       "titulo": "Conta empresarial Sicredi: abra a conta PJ da sua empresa"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "Para MEI, a abertura pode ser online, conforme a cooperativa.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "gerente_dedicado": {
+       "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "plataforma_pj": {
+       "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "multiusuario_alcada": {
+       "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "fopag_digital": {
+       "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "cota_capital": {
+       "trecho": "Após receber o contato da equipe, envie os dados e integralize a cota de capital social.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "pix_pj": {
+       "trecho": "Pix PJ sem custo pelos canais digitais.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "agregacao_open_finance": {
+       "trecho": "Gestão no Organizador PJ via Open Finance.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "conciliacao": {
+       "trecho": "Receba vendas de várias máquinas de cartões na sua conta PJ do Sicredi e simplifique a conciliação do caixa.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "cashback_compras": {
+       "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "parcelamento_fatura": {
+       "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "pontos_programa": {
+       "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "A contratação de crédito pré-aprovado também pode estar disponível, conforme a cooperativa e perfil da empresa.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "taxa_por_relacionamento": {
+       "trecho": "A partir daí, a empresa tem direito a voto nas assembleias e participa dos resultados, apurados conforme o relacionamento ao longo do ano e a decisão da assembleia.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "lido_em": "2026-12-15",
+       "titulo": "Conta empresarial Sicredi: abra a conta PJ da sua empresa"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.056,
+     "selo_preco": 5,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta poupanca",
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "Para MEI, a abertura pode ser online, conforme a cooperativa.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "gerente_dedicado": {
+       "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "plataforma_pj": {
+       "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "multiusuario_alcada": {
+       "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "fopag_digital": {
+       "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "cota_capital": {
+       "trecho": "Após receber o contato da equipe, envie os dados e integralize a cota de capital social.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "pix_pj": {
+       "trecho": "Pix PJ sem custo pelos canais digitais.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "agregacao_open_finance": {
+       "trecho": "Gestão no Organizador PJ via Open Finance.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "conciliacao": {
+       "trecho": "Receba vendas de várias máquinas de cartões na sua conta PJ do Sicredi e simplifique a conciliação do caixa.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "cashback_compras": {
+       "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "parcelamento_fatura": {
+       "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "pontos_programa": {
+       "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "A contratação de crédito pré-aprovado também pode estar disponível, conforme a cooperativa e perfil da empresa.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      },
+      "taxa_por_relacionamento": {
+       "trecho": "A partir daí, a empresa tem direito a voto nas assembleias e participa dos resultados, apurados conforme o relacionamento ao longo do ano e a decisão da assembleia.",
+       "fonte": "https://www.sicredi.com.br/site/conta-empresarial/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito para empresas: PEAC, capital de giro e mais"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.155,
+     "selo_preco": 4,
+     "valor": [
+      1.49,
+      3.8
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Microcredito produtivo orientado",
+     "mec": {
+      "fundo_aval": {
+       "trecho": "Crédito para empresas: PEAC, capital de giro e mais",
+       "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "escopo": "pagina"
+      },
+      "linha_fomento": {
+       "trecho": "Crédito para empresas: PEAC, capital de giro e mais",
+       "fonte": "https://www.sicredi.com.br/site/credito/para-empresa/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.0,
+     "selo_preco": 3,
+     "valor": [
+      0.0947,
+      0.1
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade debito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 16,
+   "n_paginas": 5,
+   "n_preco": 5
+  },
+  {
+   "chave": "BANCO DO BRASIL SA",
+   "nome": "BANCO DO BRASIL S.A.",
+   "curto": "Banco do Brasil",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+       "lido_em": "2026-12-15",
+       "titulo": "ACL - Antecipação Crédito Lojista - Portal BB"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.5,
+     "selo_preco": 1,
+     "valor": [
+      0.4166,
+      0.5
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto duplicatas",
+     "mec": {
+      "antecipacao_outras_credenciadoras": {
+       "trecho": "O que você precisa saber: ser afiliado à credenciadora Cielo, Rede, Getnet ou Safrapay.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+       "escopo": "produto"
+      },
+      "opt_in_agenda": {
+       "trecho": "Autorização ao BB para consulta às agendas de cartões (Opt-In), que pode ser feita pelo BB Digital PJ.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+       "escopo": "produto"
+      },
+      "plataforma_pj": {
+       "trecho": "Autorização ao BB para consulta às agendas de cartões (Opt-In), que pode ser feita pelo BB Digital PJ.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+       "escopo": "produto"
+      },
+      "taxa_por_relacionamento": {
+       "trecho": "Taxas de juros: definidas de acordo com o relacionamento da empresa com o BB.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+       "escopo": "produto"
+      },
+      "antecipacao_imediata": {
+       "trecho": "Principais benefícios: com a Antecipação você recebe o valor das vendas feitas com cartões de crédito imediatamente na conta corrente da sua empresa.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+       "escopo": "produto"
+      },
+      "sem_garantia_adicional": {
+       "trecho": "Contratação sem burocracia: pode ser realizada diretamente no BB Digital PJ e sem necessidade de garantias adicionais.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/antecipar-as-vendas/antecipacao-credito-lojista-acl/",
+       "escopo": "produto"
+      }
+     }
+    },
+    "bem": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://www.bb.com.br/pbb/pagina-inicial/corporate/produtos-e-servicos/credito/equilibrar-fluxo-de-caixa/bb-capital-de-giro#/"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "cartao": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://www.bb.com.br/eloempresarialinternacional"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "cheque": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://www.bb.com.br/pbb/pagina-inicial/empresas/produtos-e-servicos/comercio-exterior/solucoes-internacionais#/"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+       "lido_em": "2026-12-15",
+       "titulo": "Conta PJ BB: abra a conta empresa digital do seu negócio"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.611,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {
+      "fopag_digital": {
+       "trecho": "Para manter os compromissos, você usufrui da fopag digital, além de pagamento de tributos e fornecedores.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+       "escopo": "produto"
+      },
+      "assessoria": {
+       "trecho": "Desfrute de uma experiência completa com assessoria especializada em crédito, investimentos e negócios internacionais.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+       "escopo": "produto"
+      },
+      "plataforma_pj": {
+       "trecho": "Com o BB Digital PJ, tenha uma plataforma intuitiva e o mais completo programa de pontos do mercado.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+       "escopo": "produto"
+      },
+      "pontos_programa": {
+       "trecho": "Com o BB Digital PJ, tenha uma plataforma intuitiva e o mais completo programa de pontos do mercado.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+       "escopo": "produto"
+      },
+      "boleto_canais": {
+       "trecho": "Emissão de boletos em canais digitais ou pelo WhatsApp.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+       "escopo": "produto"
+      },
+      "gestao_cobranca": {
+       "trecho": "Cobrança Bancária: emissão de boletos e serviços diferenciados como negativação Serasa e gestão on-line.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/contas/conta-empresa/",
+       "escopo": "produto"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+       "lido_em": "2026-12-15",
+       "titulo": "Microcrédito Produtivo Orientado - MPO - Portal BB"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.643,
+     "selo_preco": 3,
+     "valor": [
+      0.4333,
+      0.4333
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO acima de365 dias",
+     "mec": {
+      "microcredito_orientado": {
+       "trecho": "Com o Microcrédito Produtivo Orientado (MPO), o seu negócio conta com recursos para atender as necessidades de Capital de Giro e de aquisição de equipamentos, móveis, ferramentas e demais it",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+       "escopo": "produto"
+      },
+      "iof_zero": {
+       "trecho": "Alíquota zero de Imposto sobre Operações Financeiras (IOF).",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+       "escopo": "produto"
+      },
+      "devolucao_encargos": {
+       "trecho": "Devolução de parte dos encargos financeiros quando os pagamentos acontecem em dia.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+       "escopo": "produto"
+      },
+      "carencia_primeira_parcela": {
+       "trecho": "Prazo: o prazo é de 04 a 18 meses, com carência de até 45 dias.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+       "escopo": "produto"
+      },
+      "sem_garantia_adicional": {
+       "trecho": "Garantias: pessoais, podendo ser avaliada a dispensa da garantia.",
+       "fonte": "https://www.bb.com.br/site/pro-seu-negocio/credito/mpo/",
+       "escopo": "produto"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 15,
+   "n_paginas": 3,
+   "n_preco": 3
+  },
+  {
+   "chave": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA",
+   "nome": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+   "curto": "RecargaPay",
+   "produtos": {
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://recargapay.com.br/terms",
+       "lido_em": "2026-12-15",
+       "titulo": "Termos e Condições de Uso | RecargaPay"
+      },
+      {
+       "url": "https://recargapay.com.br/parceiro/pagamento-contas",
+       "lido_em": "2026-12-15",
+       "titulo": "Seja um agente de pagamentos e ganhe até R$ 1,00 por boleto! | RecargaPay"
+      },
+      {
+       "url": "https://recargapay.com.br/pagamento-de-contas",
+       "lido_em": "2026-12-15",
+       "titulo": "Pagar contas e boletos com cartão de crédito em até 18x | RecargaPay"
+      },
+      {
+       "url": "https://recargapay.com.br/abrir-conta",
+       "lido_em": "2026-12-15",
+       "titulo": "Abra sua conta digital grátis | RecargaPay"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.091,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {
+      "agregacao_open_finance": {
+       "trecho": "Do Sistema Financeiro Aberto (Open Finance)",
+       "fonte": "https://recargapay.com.br/terms",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Os procedimentos de cancelamento e alteração das Assinaturas especiais estão disponíveis em: Gerenciamento de Assinaturas no App RecargaPay.",
+       "fonte": "https://recargapay.com.br/terms",
+       "escopo": "produto"
+      },
+      "sem_garantia_adicional": {
+       "trecho": "A RecargaPay envidará esforços razoáveis para o cancelamento, sem garantia de êxito, respeitando os limites legais e operacionais do sistema de pagamentos.",
+       "fonte": "https://recargapay.com.br/terms",
+       "escopo": "produto"
+      },
+      "opt_in_agenda": {
+       "trecho": "Autorização para consulta e compartilhamento de informações da agenda de recebíveis:",
+       "fonte": "https://recargapay.com.br/terms",
+       "escopo": "produto"
+      },
+      "antecipacao_outras_credenciadoras": {
+       "trecho": "Para essa solução, a RECARGAPAY atua como subcredenciadora de credenciadoras (\"Credenciadoras\"), responsáveis pelo processamento das transações realizadas por meio do Link de Pagamento.",
+       "fonte": "https://recargapay.com.br/terms",
+       "escopo": "produto"
+      },
+      "seguro_incluso": {
+       "trecho": "O Usuário poderá contratar o empréstimo sem a contratação do Seguro Prestamista.",
+       "fonte": "https://recargapay.com.br/terms",
+       "escopo": "produto"
+      },
+      "prorrogacao_parcela": {
+       "trecho": "Uso de cartões de crédito para adiar o pagamento de faturas de outros cartões de crédito via operação de pagamento pelo App.",
+       "fonte": "https://recargapay.com.br/terms",
+       "escopo": "produto"
+      },
+      "aluguel_zero": {
+       "trecho": "Transforme seu celular em maquininha e receba pagamentos por aproximação na hora, sem aluguel e sem mensalidade.",
+       "fonte": "https://recargapay.com.br/parceiro/pagamento-contas",
+       "escopo": "produto"
+      },
+      "prazo_longo": {
+       "trecho": "No RecargaPay, você paga mais de 1.600 tipos de boletos de contas, parcelando em até 18x e até mesmo faturas atrasadas.",
+       "fonte": "https://recargapay.com.br/pagamento-de-contas",
+       "escopo": "produto"
+      },
+      "parcelamento_fatura": {
+       "trecho": "No RecargaPay, você paga mais de 1.600 tipos de boletos de contas, parcelando em até 18x e até mesmo faturas atrasadas.",
+       "fonte": "https://recargapay.com.br/pagamento-de-contas",
+       "escopo": "produto"
+      },
+      "isencao_por_cesta": {
+       "trecho": "Conta gratuita para você e para o seu negócio.",
+       "fonte": "https://recargapay.com.br/abrir-conta",
+       "escopo": "produto"
+      },
+      "cashback_compras": {
+       "trecho": "até 2% de cashback em todas as compras",
+       "fonte": "https://recargapay.com.br/abrir-conta",
+       "escopo": "produto"
+      },
+      "pix_pj": {
+       "trecho": "Receba de clientes via Pix sem custo por transação.",
+       "fonte": "https://recargapay.com.br/abrir-conta",
+       "escopo": "produto"
+      },
+      "pix_venda_sem_taxa": {
+       "trecho": "A Conta PJ RecargaPay é gratuita, sem mensalidade, e inclui Pix sem taxas para receber de clientes, Tap to Pay (celular vira maquininha), link de pagamento e saldo rendendo 120% do CDI até R",
+       "fonte": "https://recargapay.com.br/abrir-conta",
+       "escopo": "produto"
+      },
+      "anuidade_por_uso": {
+       "trecho": "A anuidade depende do cartão: alguns têm anuidade zero e outros têm isenção conforme o uso.",
+       "fonte": "https://recargapay.com.br/abrir-conta",
+       "escopo": "produto"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 15,
+   "n_paginas": 4,
+   "n_preco": 1
+  },
+  {
+   "chave": "CAIXA ECONOMICA FEDERAL",
+   "nome": "CAIXA ECONOMICA FEDERAL",
+   "curto": "Caixa",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.caixa.gov.br/empresa/credito-financiamento/antecipacao-de-receitas/desconto-de-cheques/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Desconto de Cheque Caixa e Cheque Pré-Datado"
+      },
+      {
+       "url": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Capital de Giro para sua empresa | CAIXA"
+      },
+      {
+       "url": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Solução para pagamentos e recebimentos para sua empresa | CAIXA"
+      },
+      {
+       "url": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/recebimentos/pix-automatico/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Pix Automático | CAIXA"
+      },
+      {
+       "url": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/recebimentos/azulzinha/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "azulzinha, a maquininha da CAIXA"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.76,
+     "selo_preco": 1,
+     "valor": [
+      1.99,
+      3.65
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto cheques",
+     "mec": {
+      "limite_recomposto": {
+       "trecho": "Como o limite de desconto é recomposto?",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/antecipacao-de-receitas/desconto-de-cheques/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "aluguel_zero": {
+       "trecho": "Aluguel zero e taxas reduzidas!",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "gerente_dedicado": {
+       "trecho": "Confira nossas condições especiais com o seu Gerente PJ CAIXA.",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "prazo_longo": {
+       "trecho": "Antecipe os recursos a receber do Ministério da Saúde ou do Fundo Nacional de Saúde e conte com até 120 meses para pagar em prestações fixas.",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "linha_fomento": {
+       "trecho": "Contrate o PRONAMPE na CAIXA, a parceira das micro e pequenas empresas",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "fundo_aval": {
+       "trecho": "Crédito Especial Empresa – PEAC FGI",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Economize oferecendo aos seus funcionários os benefícios do PAT (Programa de Alimentação do Trabalhador) de forma segura, prática, ágil e com gestão 100% online.",
+       "fonte": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "​Com o frotaCAIXA você realiza a gestão e o controle do abastecimento dos veículos da sua empresa e conta com cartão com limite pré-aprovado para abastecimento em mais de 10 mil postos em to",
+       "fonte": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "antecipacao_imediata": {
+       "trecho": "Receba à vista o valor das suas vendas à prazo e mantenha o fluxo de caixa da sua empresa equilibrado.",
+       "fonte": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "api_erp": {
+       "trecho": "Troca de informações por arquivo, por api ou pelo",
+       "fonte": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/recebimentos/pix-automatico/Paginas/default.aspx",
+       "escopo": "produto"
+      }
+     }
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito CAIXA"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "garantia_real_melhora_taxa": {
+       "trecho": "Você pode usar sua casa ou sua aplicação financeira como garantia e conseguir melhores condições nas linhas de empréstimo da CAIXA.",
+       "fonte": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/cheque-empresa/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Cheque Empresa Caixa, Crédito Direto na sua Conta"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "limite_recomposto": {
+       "trecho": "O Cheque Empresa é uma linha de crédito rotativo que dá à sua empresa agilidade necessária para as despesas do dia a dia, sejam inesperadas ou emergências.",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/cheque-empresa/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "juros_dias_uteis": {
+       "trecho": "Os juros são cobrados apenas pelos dias úteis de utilização do limite.",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/cheque-empresa/Paginas/default.aspx",
+       "escopo": "produto"
+      }
+     }
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.caixa.gov.br/voce/poupanca-e-investimentos/poupanca/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Poupança - Tipos de Investimento | CAIXA"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.889,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "​Abertura e movimentação pelo App CAIXA com atendimento digital personalizado!",
+       "fonte": "https://www.caixa.gov.br/voce/poupanca-e-investimentos/poupanca/Paginas/default.aspx",
+       "escopo": "produto"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/credito-especial/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito Especial CAIXA Empresas - Capital de Giro"
+      },
+      {
+       "url": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito CAIXA"
+      },
+      {
+       "url": "https://www.caixa.gov.br/empresa/credito-financiamento/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito e financiamento para sua empresa | CAIXA"
+      },
+      {
+       "url": "https://www.caixa.gov.br/empresa/credito-financiamento/Paginas/default.aspx",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito e financiamento para sua empresa | CAIXA"
+      }
+     ],
+     "falha": {
+      "motivo": "página de erro do próprio site",
+      "url": "https://www.caixa.gov.br/ehttps://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/girocaixaempresarialfgi-peac/Paginas/default.aspx"
+     },
+     "preco_posicao": 0.198,
+     "selo_preco": 1,
+     "valor": [
+      0.41,
+      4.56
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {
+      "fopag_digital": {
+       "trecho": "Com recursos de uso livre, você tem autonomia para direcionar o crédito conforme a necessidade da sua empresa – seja para equilibrar o fluxo de caixa, reforçar estoques, honrar compromissos ",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/credito-especial/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "gerente_dedicado": {
+       "trecho": "Para atender da melhor forma às necessidades do seu negócio, a CAIXA oferece opções de crédito nas modalidades pós-fixada e pré-fixada, com condições definidas conforme o perfil e porte da s",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/credito-especial/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "prazo_longo": {
+       "trecho": "Capital de giro com taxas pós-fixadas indexadas à TR, com prazo de até 60 meses para pagamento.",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/credito-especial/Paginas/default.aspx",
+       "escopo": "produto"
+      },
+      "garantia_real_melhora_taxa": {
+       "trecho": "Você pode usar sua casa ou sua aplicação financeira como garantia e conseguir melhores condições nas linhas de empréstimo da CAIXA.",
+       "fonte": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+       "escopo": "pagina"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Realize a compra e a distribuição do vale-transporte dos seus colaboradores de forma rápida, descomplicada, 100% online e economize até 20% todo mês.",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/Paginas/default.aspx",
+       "escopo": "pagina"
+      },
+      "aluguel_zero": {
+       "trecho": "Aluguel zero e taxas reduzidas!",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/Paginas/default.aspx",
+       "escopo": "pagina"
+      },
+      "antecipacao_imediata": {
+       "trecho": "Receba à vista o valor das suas vendas à prazo e mantenha o fluxo de caixa da sua empresa equilibrado.",
+       "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/Paginas/default.aspx",
+       "escopo": "pagina"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 13,
+   "n_paginas": 12,
+   "n_preco": 3
+  },
+  {
+   "chave": "BANCO INTER",
+   "nome": "BANCO INTER",
+   "curto": "Inter",
+   "produtos": {
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://blog.inter.co/como-funciona-o-financiamento-de-carros/",
+       "lido_em": "2026-12-15",
+       "titulo": ""
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.655,
+     "selo_preco": 4,
+     "valor": [
+      2.599,
+      2.599
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {
+      "fopag_digital": {
+       "trecho": "Comprovante de rendimentos (folha de pagamento, declaração de IRPF, extrato bancário ou outros);",
+       "fonte": "https://blog.inter.co/como-funciona-o-financiamento-de-carros/",
+       "escopo": "produto"
+      }
+     }
+    },
+    "cartao": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://inter.co/negocie/",
+       "lido_em": "2026-12-15",
+       "titulo": "Negociação de Dívidas Simples e 100% Online - Inter"
+      },
+      {
+       "url": "https://inter.co/pra-voce/cartoes/",
+       "lido_em": "2026-12-15",
+       "titulo": "Cartão de Crédito Sem Anuidade Com Programa de Pontos - Inter"
+      },
+      {
+       "url": "https://inter.co/pra-voce/cartoes/carteiras-digitais/",
+       "lido_em": "2026-12-15",
+       "titulo": "Pagamento Por Aproximação Com Carteiras Digitais é Inter!"
+      },
+      {
+       "url": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
+       "lido_em": "2026-12-15",
+       "titulo": "Inter Loop: O programa de pontos e benefícios do Inter"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "Negociação de Dívidas Simples e 100% Online - Inter",
+       "fonte": "https://inter.co/negocie/",
+       "escopo": "produto"
+      },
+      "anuidade_por_uso": {
+       "trecho": "Cartão de Crédito Sem Anuidade Com Programa de Pontos - Inter",
+       "fonte": "https://inter.co/pra-voce/cartoes/",
+       "escopo": "produto"
+      },
+      "pontos_programa": {
+       "trecho": "Cartão de Crédito Sem Anuidade Com Programa de Pontos - Inter",
+       "fonte": "https://inter.co/pra-voce/cartoes/",
+       "escopo": "produto"
+      },
+      "isencao_por_cesta": {
+       "trecho": "Ao abrir sua conta gratuita, você já ganha o Inter Gold (crédito sujeito à análise).",
+       "fonte": "https://inter.co/pra-voce/cartoes/",
+       "escopo": "produto"
+      },
+      "cashback_compras": {
+       "trecho": "Use seu cartão de crédito Inter e ganhe pontos para trocar por cashback na conta, milhas, descontos na fatura, investimentos e cashback extra no Inter Shop.",
+       "fonte": "https://inter.co/pra-voce/cartoes/",
+       "escopo": "produto"
+      },
+      "pix_pj": {
+       "trecho": "Aqui, você não paga mensalidades e ainda faz transferências e Pix saques ilimitados.",
+       "fonte": "https://inter.co/pra-voce/cartoes/",
+       "escopo": "produto"
+      },
+      "parcelamento_fatura": {
+       "trecho": "Como parcelar a fatura do meu cartão Inter no Super App?",
+       "fonte": "https://inter.co/pra-voce/cartoes/",
+       "escopo": "produto"
+      },
+      "clube_vantagens": {
+       "trecho": "o programa de benefícios e vantagens do Inter.",
+       "fonte": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
+       "escopo": "produto"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "Não tem limite de crédito pré-aprovado?",
+       "fonte": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
+       "escopo": "produto"
+      }
+     }
+    },
+    "cheque": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "curta demais para descrever produto",
+      "url": "https://inter.co/tarifas/"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://inter.co/canais-de-atendimento/",
+       "lido_em": "2026-12-15",
+       "titulo": "Atendimento Inter"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.222,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://inter.co/pra-voce/emprestimos/home-equity",
+       "lido_em": "2026-12-15",
+       "titulo": "Home Equity | Empréstimo Com Garantia de Imóvel - Inter"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.75,
+     "selo_preco": 3,
+     "valor": [
+      4.4517,
+      4.56
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Microcredito produtivo orientado",
+     "mec": {
+      "garantia_real_melhora_taxa": {
+       "trecho": "Home Equity | Empréstimo Com Garantia de Imóvel - Inter",
+       "fonte": "https://inter.co/pra-voce/emprestimos/home-equity",
+       "escopo": "produto"
+      },
+      "portabilidade_credito": {
+       "trecho": "Você pode economizar e reduzir o valor das parcelas do seu empréstimo atual.",
+       "fonte": "https://inter.co/pra-voce/emprestimos/home-equity",
+       "escopo": "produto"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 12,
+   "n_paginas": 7,
+   "n_preco": 3
+  },
+  {
+   "chave": "BCO MERCANTIL DO BRASIL SA",
+   "nome": "BCO MERCANTIL DO BRASIL S.A.",
+   "curto": "Mercantil",
+   "produtos": {
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://bancomercantil.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Banco Mercantil: o melhor ecossistema do público 50+ | Banco Mercantil"
+      },
+      {
+       "url": "https://bancomercantil.com.br/empresas/emprestimos-e-financiamentos",
+       "lido_em": "2026-12-15",
+       "titulo": "Empréstimos e financiamentos para empresas: como contratar? | Banco Mercantil"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.958,
+     "selo_preco": 4,
+     "valor": [
+      4.4517,
+      4.56
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {
+      "clube_vantagens": {
+       "trecho": "Meu+: assistências com até 90% de desconto",
+       "fonte": "https://bancomercantil.com.br/",
+       "escopo": "pagina"
+      },
+      "garantia_real_melhora_taxa": {
+       "trecho": "CRÉDITO COM GARANTIA DE VEÍCULOS",
+       "fonte": "https://bancomercantil.com.br/empresas/emprestimos-e-financiamentos",
+       "escopo": "produto"
+      },
+      "gerente_dedicado": {
+       "trecho": "Para contratar, procure o gerente de relacionamento da sua empresa.",
+       "fonte": "https://bancomercantil.com.br/empresas/emprestimos-e-financiamentos",
+       "escopo": "produto"
+      }
+     }
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://bancomercantil.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Banco Mercantil: o melhor ecossistema do público 50+ | Banco Mercantil"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "clube_vantagens": {
+       "trecho": "Meu+: assistências com até 90% de desconto",
+       "fonte": "https://bancomercantil.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "conta": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://example.com/mobile-banking"
+     },
+     "preco_posicao": 0.889,
+     "selo_preco": 4,
+     "valor": [
+      2000.0,
+      2000.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+       "lido_em": "2026-12-15",
+       "titulo": "Empréstimo consignado INSS com menores taxas | Mercantil | Banco Mercantil"
+      },
+      {
+       "url": "https://bancomercantil.com.br/emprestimos/antecipacao-saque-aniversario-fgts",
+       "lido_em": "2026-12-15",
+       "titulo": "Empréstimo FGTS: antecipe seu saque-aniversário online | Banco Mercantil"
+      },
+      {
+       "url": "https://bancomercantil.com.br/emprestimos/pessoal/antecipacao-de-recebiveis",
+       "lido_em": "2026-12-15",
+       "titulo": "Empréstimo Antecipação de Recebíveis | Banco Mercantil | Banco Mercantil"
+      },
+      {
+       "url": "https://bancomercantil.com.br/portabilidade",
+       "lido_em": "2026-12-15",
+       "titulo": "Portabilidade no Mercantil: Empréstimo e Benefício INSS | Banco Mercantil"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "clube_vantagens": {
+       "trecho": "Meu+: assistências com até 90% de desconto",
+       "fonte": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+       "escopo": "produto"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "Se você já tiver um limite pré-aprovado disponível no aplicativo e for aprovado, o dinheiro cai na sua conta na hora.",
+       "fonte": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+       "escopo": "produto"
+      },
+      "taxa_por_relacionamento": {
+       "trecho": "Descontos ou até gratuidade na mensalidade da conta-corrente, de acordo com o seu relacionamento com o Banco Mercantil.",
+       "fonte": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+       "escopo": "produto"
+      },
+      "prazo_longo": {
+       "trecho": "Prazo de até 108 meses:",
+       "fonte": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+       "escopo": "produto"
+      },
+      "isencao_por_cesta": {
+       "trecho": "Clientes do Mercantil são isentos da Tarifa de Confecção de Cadastro!",
+       "fonte": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+       "escopo": "produto"
+      },
+      "quitacao_antecipada": {
+       "trecho": "Caso queira realizar a amortização de parcelas ou a quitação antecipada, você pode solicitar o boleto com o desconto proporcional de juros falando com a Mel no WhatsApp ou em nossas agências",
+       "fonte": "https://bancomercantil.com.br/emprestimos/consignado-inss",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Empréstimo FGTS: antecipe seu saque-aniversário online | Banco Mercantil Pular para o conteúdo principal",
+       "fonte": "https://bancomercantil.com.br/emprestimos/antecipacao-saque-aniversario-fgts",
+       "escopo": "produto"
+      },
+      "recebimento_d0": {
+       "trecho": "Antecipe seu saque-aniversário com o Mercantil e receba o dinheiro na hora",
+       "fonte": "https://bancomercantil.com.br/emprestimos/antecipacao-saque-aniversario-fgts",
+       "escopo": "produto"
+      },
+      "portabilidade_credito": {
+       "trecho": "Portabilidade Banco Mercantil: traga seu empréstimo ou benefício",
+       "fonte": "https://bancomercantil.com.br/portabilidade",
+       "escopo": "produto"
+      }
+     }
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.545,
+     "selo_preco": 2,
+     "valor": [
+      1.98,
+      1.98
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 11,
+   "n_paginas": 7,
+   "n_preco": 3
+  },
+  {
+   "chave": "CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA",
+   "nome": "CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA",
+   "curto": "CloudWalk",
+   "produtos": {
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://ajuda.infinitepay.io/pt-BR/articles/8671635-como-encerrar-minha-conta-infinitepay",
+       "lido_em": "2026-12-15",
+       "titulo": "Como encerrar minha conta InfinitePay? | Central de Ajuda da InfinitePay"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.636,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {
+      "aluguel_zero": {
+       "trecho": "MaquininhaMáquina de cartão grátisAcesse sua conta 🔒",
+       "fonte": "https://ajuda.infinitepay.io/pt-BR/articles/8671635-como-encerrar-minha-conta-infinitepay",
+       "escopo": "produto"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "lido_em": "2026-12-15",
+       "titulo": "InfinitePay | Cédula de Crédito Bancário"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.056,
+     "selo_preco": 4,
+     "valor": [
+      0.3,
+      3.4
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {
+      "pix_venda_sem_taxa": {
+       "trecho": "Venda com taxa zero no Pix",
+       "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "escopo": "produto"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "Limite pré-aprovado e livre de anuidade",
+       "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "escopo": "produto"
+      },
+      "anuidade_por_uso": {
+       "trecho": "Limite pré-aprovado e livre de anuidade",
+       "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "escopo": "produto"
+      },
+      "pontos_programa": {
+       "trecho": "O programa de recompensas da InfinitePay",
+       "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "escopo": "produto"
+      },
+      "pix_pj": {
+       "trecho": "Pix grátis, emissão de boletos, cartões e mais",
+       "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "escopo": "produto"
+      },
+      "gestao_cobranca": {
+       "trecho": "a) O EMITENTE incorrer em processo de insolvência civil, entrar em processo de liquidação extrajudicial, tiver sua falência decretada ou requerer recuperação judicial, dissolução amigável ou",
+       "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "escopo": "produto"
+      },
+      "seguro_incluso": {
+       "trecho": "Parágrafo Terceiro - O valor do prêmio do seguro prestamista e sua forma de pagamento serão informados previamente ao EMITENTE, e eventuais solicitações de cancelamento do seguro formalizado",
+       "fonte": "https://www.infinitepay.io/legal/cedula-credito-bancario",
+       "escopo": "produto"
+      }
+     }
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.364,
+     "selo_preco": 2,
+     "valor": [
+      0.75,
+      3.15
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade debito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 8,
+   "n_paginas": 2,
+   "n_preco": 3
+  },
+  {
+   "chave": "STONE PAGAMENTOS SA",
+   "nome": "STONE PAGAMENTOS S.A.",
+   "curto": "Stone",
+   "produtos": {
+    "conta": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://conta.stone.com.br/login"
+     },
+     "preco_posicao": 0.727,
+     "selo_preco": 4,
+     "valor": [
+      2.0,
+      6.5
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.stone.com.br/capital-de-giro",
+       "lido_em": "2026-12-15",
+       "titulo": "Empréstimo para PJ: Capital de giro Stone pro seu caixa nunca para | Stone"
+      },
+      {
+       "url": "https://www.stone.com.br/limite-da-conta",
+       "lido_em": "2026-12-16",
+       "titulo": "Limite da Conta: o crédito rápido para o seu negócio. | Stone"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.648,
+     "selo_preco": 4,
+     "valor": [
+      1.0,
+      7.99
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO acima de365 dias",
+     "mec": {
+      "prazo_longo": {
+       "trecho": "Parcelas em até 36 meses",
+       "fonte": "https://www.stone.com.br/capital-de-giro",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Contrate direto pelo app ou converse com nosso time pra tirar dúvidas.",
+       "fonte": "https://www.stone.com.br/capital-de-giro",
+       "escopo": "produto"
+      },
+      "pagamento_por_retencao": {
+       "trecho": "Suas vendas pagam as parcelas",
+       "fonte": "https://www.stone.com.br/capital-de-giro",
+       "escopo": "produto"
+      },
+      "linha_fomento": {
+       "trecho": "COM APOIO DO BNDES E DO SEBRAE",
+       "fonte": "https://www.stone.com.br/capital-de-giro",
+       "escopo": "produto"
+      },
+      "fundo_aval": {
+       "trecho": "FGI PEAC: CAPITAL DE GIRO FACILITADO PELO BNDES COM TAXAS A PARTIR DE 1,75% AO MÊS",
+       "fonte": "https://www.stone.com.br/capital-de-giro",
+       "escopo": "produto"
+      },
+      "credito_pre_aprovado": {
+       "trecho": "Clientes elegíveis recebem uma oferta pré-aprovada de empréstimo já com valor aprovado de retenção automática, que inclui a taxa de juros e a quantidade de parcelas fixas, tudo transparente ",
+       "fonte": "https://www.stone.com.br/capital-de-giro",
+       "escopo": "produto"
+      },
+      "iof_no_total": {
+       "trecho": "No empréstimo da Stone, o valor do IOF já está incluso no total a pagar do seu empréstimo, distribuído entre o total de parcelas.",
+       "fonte": "https://www.stone.com.br/capital-de-giro",
+       "escopo": "produto"
+      }
+     }
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.273,
+     "selo_preco": 2,
+     "valor": [
+      0.62,
+      3.79
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 7,
+   "n_paginas": 2,
+   "n_preco": 3
+  },
+  {
+   "chave": "NU PAGAMENTOS SA - INSTITUICAO DE PAGAMENTO",
+   "nome": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "curto": "Nubank",
+   "produtos": {
+    "cartao": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://nubank.com.br/contratos",
+       "lido_em": "2026-12-15",
+       "titulo": "Contratos | Nubank"
+      },
+      {
+       "url": "https://nubank.com.br/contratos/contrato-cartao-de-credito-para-menores-de-idade",
+       "lido_em": "2026-12-15",
+       "titulo": "Contrato de Cartão de Crédito para Menores de idade"
+      },
+      {
+       "url": "https://nubank.com.br/contratos/termos-e-condicoes-transferir-limite",
+       "lido_em": "2026-12-15",
+       "titulo": "Termo e Condições da função Transferir Limite | Nubank"
+      },
+      {
+       "url": "https://nubank.com.br/contratos/contrato-cartao-nu-empresas",
+       "lido_em": "2026-12-15",
+       "titulo": "Contratos de Cartão Nu Empresas | Nubank"
+      },
+      {
+       "url": "https://nubank.com.br/mobile-web-views/pj-debit-card-contract.html",
+       "lido_em": "2026-12-15",
+       "titulo": "Contrato do Cartão PJ - Nubank"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "parcelamento_fatura": {
+       "trecho": "Juros de parcelamento da fatura",
+       "fonte": "https://nubank.com.br/contratos",
+       "escopo": "produto"
+      },
+      "recebimento_d0": {
+       "trecho": "Tarifas do Link de Pagamento com recebimento em 1 dia",
+       "fonte": "https://nubank.com.br/contratos",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Caso a Contratante queira solicitar a redução de Limite de Crédito, a Contratante poderá assim proceder por meio do aplicativo, através de ajuste na barra de Limite de Crédito, ou entrar em ",
+       "fonte": "https://nubank.com.br/mobile-web-views/pj-debit-card-contract.html",
+       "escopo": "produto"
+      },
+      "limite_recomposto": {
+       "trecho": "O Limite de Crédito será recomposto automaticamente em até 3 dias úteis após o pagamento da Fatura.",
+       "fonte": "https://nubank.com.br/mobile-web-views/pj-debit-card-contract.html",
+       "escopo": "produto"
+      },
+      "gestao_cobranca": {
+       "trecho": "Exemplos: ônus ou custas, despesas com registros cartoriais e gastos judiciais ou extrajudiciais, protestos, elaboração de cadastros ou outros custos para manter a segurança, manutenção, com",
+       "fonte": "https://nubank.com.br/contratos/contrato-cartao-de-credito-para-menores-de-idade",
+       "escopo": "produto"
+      }
+     }
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://nubank.com.br/contratos/termos-e-condicoes-conta-nubank",
+       "lido_em": "2026-12-15",
+       "titulo": "Contrato de Conta | Nubank"
+      },
+      {
+       "url": "https://nubank.com.br/contatos",
+       "lido_em": "2026-12-15",
+       "titulo": "Contatos | Nubank"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.182,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      6.5
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {
+      "agregacao_open_finance": {
+       "trecho": "Você pode consentir o compartilhamento de dados dos seus produtos e serviços financeiros em outras instituições por meio do ecossistema do Open Finance.",
+       "fonte": "https://nubank.com.br/contratos/termos-e-condicoes-conta-nubank",
+       "escopo": "produto"
+      },
+      "gestao_cobranca": {
+       "trecho": "ônus ou custas, despesas com registros cartoriais e gastos judiciais ou extrajudiciais, protestos, elaboração de cadastros ou outros custos para manter a segurança, manutenção, comprov",
+       "fonte": "https://nubank.com.br/contratos/termos-e-condicoes-conta-nubank",
+       "escopo": "produto"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://nubank.com.br/contratos/termos-e-condicoes-emprestimo-pessoal",
+       "lido_em": "2026-12-15",
+       "titulo": "Contrato e regulamento do Empréstimo Pessoal | Nubank"
+      },
+      {
+       "url": "https://nubank.com.br/transparencia/cessao-creditos-desenrola",
+       "lido_em": "2026-12-15",
+       "titulo": "Cessão de créditos do programa Desenrola"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.575,
+     "selo_preco": 4,
+     "valor": [
+      0.7,
+      11.95
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO acima de365 dias",
+     "mec": {
+      "fundo_aval": {
+       "trecho": "Todo o processo segue as regras do Fundo Garantidor de Operações (FGO) do Banco do Brasil e está em acordo com o que foi instituído na Lei Nº 14.690, de 3 de outubro de 2023.",
+       "fonte": "https://nubank.com.br/transparencia/cessao-creditos-desenrola",
+       "escopo": "produto"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 7,
+   "n_paginas": 9,
+   "n_preco": 2
+  },
+  {
+   "chave": "BCO VOTORANTIM SA",
+   "nome": "BCO VOTORANTIM S.A.",
+   "curto": "BV",
+   "produtos": {
+    "antecipa": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.0,
+     "selo_preco": 1,
+     "valor": [
+      0.86,
+      6.45
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Outros direitos creditorios descontados",
+     "mec": {}
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bv.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito para suas conquistas | banco BV"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.621,
+     "selo_preco": 4,
+     "valor": [
+      1.38,
+      3.37
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "100% online, pelo App BV ou site.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "prazo_longo": {
+       "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "parcela_fixa": {
+       "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "clube_vantagens": {
+       "trecho": "Escolha seu cartão com benefícios, de cashback a descontos, além de assistência veicular 24h.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "cashback_compras": {
+       "trecho": "Cartões de crédito com cashback.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bv.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito para suas conquistas | banco BV"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "100% online, pelo App BV ou site.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "prazo_longo": {
+       "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "parcela_fixa": {
+       "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "clube_vantagens": {
+       "trecho": "Escolha seu cartão com benefícios, de cashback a descontos, além de assistência veicular 24h.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "cashback_compras": {
+       "trecho": "Cartões de crédito com cashback.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.0,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bv.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crédito para suas conquistas | banco BV"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 1.0,
+     "selo_preco": 3,
+     "valor": [
+      15.88,
+      15.88
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {
+      "contratacao_digital_produto": {
+       "trecho": "100% online, pelo App BV ou site.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "prazo_longo": {
+       "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "parcela_fixa": {
+       "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "clube_vantagens": {
+       "trecho": "Escolha seu cartão com benefícios, de cashback a descontos, além de assistência veicular 24h.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      },
+      "cashback_compras": {
+       "trecho": "Cartões de crédito com cashback.",
+       "fonte": "https://www.bv.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 5,
+   "n_paginas": 3,
+   "n_preco": 4
+  },
+  {
+   "chave": "BCO SAFRA SA",
+   "nome": "BCO SAFRA S.A.",
+   "curto": "Safra",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.safra.com.br/sobre/open-finance.htm",
+       "lido_em": "2026-12-15",
+       "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.582,
+     "selo_preco": 1,
+     "valor": [
+      1.3,
+      6.02
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto duplicatas",
+     "mec": {
+      "agregacao_open_finance": {
+       "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "fopag_digital": {
+       "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "gerente_dedicado": {
+       "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.safra.com.br/sobre/open-finance.htm",
+       "lido_em": "2026-12-15",
+       "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.375,
+     "selo_preco": 4,
+     "valor": [
+      0.69,
+      1.64
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS OUTROS BENS",
+     "mec": {
+      "agregacao_open_finance": {
+       "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "fopag_digital": {
+       "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "gerente_dedicado": {
+       "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "cartao": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.safra.com.br",
+       "lido_em": "2026-12-15",
+       "titulo": "Banco Safra: excelência para os seus investimentos | Safra"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "agregacao_open_finance": {
+       "trecho": "Conta completa Créditos e financiamentos Câmbio turismo Seguros Conta global Conta para menores App Safra Renegociação Open Finance Safra para médicos",
+       "fonte": "https://www.safra.com.br",
+       "escopo": "produto"
+      },
+      "fopag_digital": {
+       "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros ",
+       "fonte": "https://www.safra.com.br",
+       "escopo": "produto"
+      },
+      "pontos_programa": {
+       "trecho": "Programa de pontos, salas VIP ao redor do mundo e sofisticação em cada experiência.",
+       "fonte": "https://www.safra.com.br",
+       "escopo": "produto"
+      },
+      "gerente_dedicado": {
+       "trecho": "Relacionamento personalizado com acesso direto ao seu gerente;",
+       "fonte": "https://www.safra.com.br",
+       "escopo": "produto"
+      }
+     }
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.safra.com.br/sobre/open-finance.htm",
+       "lido_em": "2026-12-15",
+       "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "agregacao_open_finance": {
+       "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "fopag_digital": {
+       "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "gerente_dedicado": {
+       "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.333,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.safra.com.br/sobre/open-finance.htm",
+       "lido_em": "2026-12-15",
+       "titulo": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.463,
+     "selo_preco": 5,
+     "valor": [
+      1.24,
+      1.24
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Conta garantida",
+     "mec": {
+      "agregacao_open_finance": {
+       "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "fopag_digital": {
+       "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      },
+      "gerente_dedicado": {
+       "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e ",
+       "fonte": "https://www.safra.com.br/sobre/open-finance.htm",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 1.0,
+     "selo_preco": 2,
+     "valor": [
+      6.29,
+      6.29
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 4,
+   "n_paginas": 5,
+   "n_preco": 5
+  },
+  {
+   "chave": "CONFEDERACAO NACIONAL DAS COOPERATIVAS DO SICOOB",
+   "nome": "Confederacao Nacional das Cooperativas do Sicoob",
+   "curto": "Sicoob",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicoob.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sicoob | Seja um Cooperado e Participe dos Resultados"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.244,
+     "selo_preco": 4,
+     "valor": [
+      0.6,
+      3.99
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto cheques",
+     "mec": {
+      "pontos_programa": {
+       "trecho": "Coopera Programa de Fidelidade e Marketplace",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Abra uma conta para eles pelo App Sicoob.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "recebimento_d0": {
+       "trecho": "Receba o dinheiro na hora para usar como quiser.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "cota_capital": {
+       "trecho": "e participação nos resultados da cooperativa.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicoob.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sicoob | Seja um Cooperado e Participe dos Resultados"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.17,
+     "selo_preco": 4,
+     "valor": [
+      0.57,
+      2.53
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {
+      "pontos_programa": {
+       "trecho": "Coopera Programa de Fidelidade e Marketplace",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Abra uma conta para eles pelo App Sicoob.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "recebimento_d0": {
+       "trecho": "Receba o dinheiro na hora para usar como quiser.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "cota_capital": {
+       "trecho": "e participação nos resultados da cooperativa.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "cartao": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://www.sicoobcard.com.br/"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.444,
+     "selo_preco": 5,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sicoob.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sicoob | Seja um Cooperado e Participe dos Resultados"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.266,
+     "selo_preco": 4,
+     "valor": [
+      0.4,
+      4.14
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Capital giro rotativo",
+     "mec": {
+      "pontos_programa": {
+       "trecho": "Coopera Programa de Fidelidade e Marketplace",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Abra uma conta para eles pelo App Sicoob.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "recebimento_d0": {
+       "trecho": "Receba o dinheiro na hora para usar como quiser.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      },
+      "cota_capital": {
+       "trecho": "e participação nos resultados da cooperativa.",
+       "fonte": "https://www.sicoob.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.091,
+     "selo_preco": 2,
+     "valor": [
+      0.1,
+      7.0
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade debito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 4,
+   "n_paginas": 3,
+   "n_preco": 5
+  },
+  {
+   "chave": "BCO DO NORDESTE DO BRASIL SA",
+   "nome": "BCO DO NORDESTE DO BRASIL S.A.",
+   "curto": "Banco do Nordeste",
+   "produtos": {
+    "antecipa": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.471,
+     "selo_preco": 3,
+     "valor": [
+      1.2996,
+      1.2996
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto cheques",
+     "mec": {}
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bnb.gov.br/cartao-bnb",
+       "lido_em": "2026-12-15",
+       "titulo": "Cartão BNB – crédito rotativo pré-aprovado para aquisição de bens, insumos e capital de gi"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.045,
+     "selo_preco": 4,
+     "valor": [
+      0.1036,
+      0.1036
+     ],
+     "unidade": "% a.m. + índice",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {
+      "credito_pre_aprovado": {
+       "trecho": "Cartão BNB – crédito rotativo pré-aprovado para aquisição de bens, insumos e capital de giro - Portal Banco do Nordeste",
+       "fonte": "https://www.bnb.gov.br/cartao-bnb",
+       "escopo": "produto"
+      },
+      "limite_recomposto": {
+       "trecho": "Cartão BNB – crédito rotativo pré-aprovado para aquisição de bens, insumos e capital de giro - Portal Banco do Nordeste",
+       "fonte": "https://www.bnb.gov.br/cartao-bnb",
+       "escopo": "produto"
+      },
+      "linha_fomento": {
+       "trecho": "rotativo pré-aprovado com recursos do FNE para",
+       "fonte": "https://www.bnb.gov.br/cartao-bnb",
+       "escopo": "produto"
+      },
+      "anuidade_por_uso": {
+       "trecho": "Pagamento com débito da fatura em conta-corrente e isenção de anuidade.",
+       "fonte": "https://www.bnb.gov.br/cartao-bnb",
+       "escopo": "produto"
+      }
+     }
+    },
+    "cartao": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bnb.gov.br/pt/empresas/",
+       "lido_em": "2026-12-15",
+       "titulo": "Para Empresas - Soluções financeiras e apoio ao seu negócio - Banco do Nordeste - Portal B"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "credito_pre_aprovado": {
+       "trecho": "Crédito rotativo pré-aprovado para aquisição de bens e capital de giro.",
+       "fonte": "https://www.bnb.gov.br/pt/empresas/",
+       "escopo": "produto"
+      },
+      "limite_recomposto": {
+       "trecho": "Crédito rotativo pré-aprovado para aquisição de bens e capital de giro.",
+       "fonte": "https://www.bnb.gov.br/pt/empresas/",
+       "escopo": "produto"
+      },
+      "linha_fomento": {
+       "trecho": "Atendimento Agências do Banco do Nordeste Unidades de Atendimento do Crediamigo Unidades de Atendimento do Agroamigo Aplicativos Soluções Digitais Seja Nosso Cliente Fale Conosco Canal de De",
+       "fonte": "https://www.bnb.gov.br/pt/empresas/",
+       "escopo": "produto"
+      }
+     }
+    },
+    "giro": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.643,
+     "selo_preco": 1,
+     "valor": [
+      1.61,
+      3.6
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 4,
+   "n_paginas": 2,
+   "n_preco": 3
+  },
+  {
+   "chave": "PICPAY",
+   "nome": "PICPAY",
+   "curto": "PicPay",
+   "produtos": {
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://picpay.com/pt-br/pj",
+       "lido_em": "2026-12-15",
+       "titulo": "Para Empresas"
+      },
+      {
+       "url": "https://picpay.com/pt-br/pj/conta-pj",
+       "lido_em": "2026-12-15",
+       "titulo": "Conta PJ"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.364,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      9.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {
+      "pix_venda_sem_taxa": {
+       "trecho": "Envie ou receba pagamentos via Pix sem taxas extras",
+       "fonte": "https://picpay.com/pt-br/pj",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Abra uma conta gratuitamente, 100% digital, completa e sem burocracia.",
+       "fonte": "https://picpay.com/pt-br/pj",
+       "escopo": "produto"
+      },
+      "isencao_por_cesta": {
+       "trecho": "Abra uma conta gratuitamente, 100% digital, completa e sem burocracia.",
+       "fonte": "https://picpay.com/pt-br/pj",
+       "escopo": "produto"
+      },
+      "agregacao_open_finance": {
+       "trecho": "Como conectar contas PJ de outros bancos pelo Open Finance",
+       "fonte": "https://picpay.com/pt-br/pj",
+       "escopo": "produto"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://cdn.picpay.com/apps/webviews/termos-gerais.pdf",
+       "lido_em": "2026-12-15",
+       "titulo": ""
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 4,
+   "n_paginas": 3,
+   "n_preco": 1
+  },
+  {
+   "chave": "BCO SANTANDER (BRASIL) SA",
+   "nome": "BCO SANTANDER (BRASIL) S.A.",
+   "curto": "Santander",
+   "produtos": {
+    "antecipa": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.139,
+     "selo_preco": 1,
+     "valor": [
+      1.25,
+      4.85
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto cheques",
+     "mec": {}
+    },
+    "bem": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.481,
+     "selo_preco": 2,
+     "valor": [
+      1.38,
+      2.25
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {}
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.santander.com.br/empresas/emprestimos/limite-da-conta",
+       "lido_em": "2026-12-15",
+       "titulo": "Limite da conta | Santander Empresas"
+      },
+      {
+       "url": "https://www.santander.com.br/blog/educacao-financeira/gestao-de-limites",
+       "lido_em": "2026-12-15",
+       "titulo": "Gestão de Limites para transações – Blog Santander"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "juros_carencia_limite": {
+       "trecho": "Santander Master para Empresas: 5 dias sem juros no limite da conta¹ ao cadastrar e manter o CNPJ como chave pix.",
+       "fonte": "https://www.santander.com.br/empresas/emprestimos/limite-da-conta",
+       "escopo": "produto"
+      },
+      "limite_recomposto": {
+       "trecho": "Quando o limite utilizado é coberto, o valor disponível volta automaticamente ao valor do limite aprovado.",
+       "fonte": "https://www.santander.com.br/empresas/emprestimos/limite-da-conta",
+       "escopo": "produto"
+      },
+      "gerente_dedicado": {
+       "trecho": "Outra opção é entrar em contato com o seu gerente de relacionamento, pedir por mais informações e solicitar a contratação do Limite da Conta.",
+       "fonte": "https://www.santander.com.br/empresas/emprestimos/limite-da-conta",
+       "escopo": "produto"
+      }
+     }
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.667,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.143,
+     "selo_preco": 1,
+     "valor": [
+      0.12,
+      0.12
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 3,
+   "n_paginas": 2,
+   "n_preco": 4
+  },
+  {
+   "chave": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO SA",
+   "nome": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+   "curto": "ASA",
+   "produtos": {
+    "cartao": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://empresaa1.com/creditcards_closing_process"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.asa.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "ASA | Gerando valor através de gerações"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.818,
+     "selo_preco": 4,
+     "valor": [
+      3.0,
+      3000.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {
+      "credito_pre_aprovado": {
+       "trecho": "Pré-aprovado, sem custo de habilitação e sem cobrança se não usar.",
+       "fonte": "https://www.asa.com.br/",
+       "escopo": "pagina"
+      },
+      "garantia_real_melhora_taxa": {
+       "trecho": "Use seus investimentos como garantia",
+       "fonte": "https://www.asa.com.br/",
+       "escopo": "pagina"
+      },
+      "cambio_liquidacao_rapida": {
+       "trecho": "Traga dólares de volta para o Brasil, com o câmbio para real feito na hora e o valor líquido disponível na sua conta.",
+       "fonte": "https://www.asa.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.asa.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "ASA | Gerando valor através de gerações"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.889,
+     "selo_preco": 5,
+     "valor": [
+      4.4517,
+      4.56
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {
+      "credito_pre_aprovado": {
+       "trecho": "Pré-aprovado, sem custo de habilitação e sem cobrança se não usar.",
+       "fonte": "https://www.asa.com.br/",
+       "escopo": "pagina"
+      },
+      "garantia_real_melhora_taxa": {
+       "trecho": "Use seus investimentos como garantia",
+       "fonte": "https://www.asa.com.br/",
+       "escopo": "pagina"
+      },
+      "cambio_liquidacao_rapida": {
+       "trecho": "Traga dólares de volta para o Brasil, com o câmbio para real feito na hora e o valor líquido disponível na sua conta.",
+       "fonte": "https://www.asa.com.br/",
+       "escopo": "pagina"
+      }
+     }
+    }
+   },
+   "n_mecanismos": 3,
+   "n_paginas": 2,
+   "n_preco": 2
+  },
+  {
+   "chave": "CIELO SA",
+   "nome": "CIELO S.A.",
+   "curto": "Cielo",
+   "produtos": {
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.cielo.com.br/pix/termo-de-uso/",
+       "lido_em": "2026-12-15",
+       "titulo": "Termo de uso"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.455,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {
+      "api_erp": {
+       "trecho": "API E-commerce Experiência de pagamento completa",
+       "fonte": "https://www.cielo.com.br/pix/termo-de-uso/",
+       "escopo": "produto"
+      },
+      "recebimento_d0": {
+       "trecho": "Pix Receba o dinheiro na hora",
+       "fonte": "https://www.cielo.com.br/pix/termo-de-uso/",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "regulam a abertura da Conta Pix na Cielo e o seu uso por meio do aplicativo Cielo Gestão (“App”).",
+       "fonte": "https://www.cielo.com.br/pix/termo-de-uso/",
+       "escopo": "produto"
+      }
+     }
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.455,
+     "selo_preco": 2,
+     "valor": [
+      1.7175,
+      7.5
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 3,
+   "n_paginas": 1,
+   "n_preco": 2
+  },
+  {
+   "chave": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+   "nome": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+   "curto": "Sisprime",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sisprimedobrasil.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sisprime"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.969,
+     "selo_preco": 4,
+     "valor": [
+      7.1875,
+      12.9028
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto cheques",
+     "mec": {}
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sisprimedobrasil.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sisprime"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 1.0,
+     "selo_preco": 4,
+     "valor": [
+      2.5324,
+      8.6293
+     ],
+     "unidade": "% a.m. + índice",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {}
+    },
+    "cartao": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sisprimedobrasil.com.br/categoria_produto/cartoes-sisprime/",
+       "lido_em": "2026-12-15",
+       "titulo": "Cartões Sisprime Mastercard® - Sisprime"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sisprimedobrasil.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sisprime"
+      },
+      {
+       "url": "https://www.sisprimedobrasil.com.br/categoria_produto/conta-corrente/",
+       "lido_em": "2026-12-16",
+       "titulo": "Conta Corrente - Sisprime"
+      },
+      {
+       "url": "https://www.sisprimedobrasil.com.br/produto/cheque-especial/",
+       "lido_em": "2026-12-16",
+       "titulo": "Cheque Especial - Sisprime"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {
+      "credito_pre_aprovado": {
+       "trecho": "Crédito pré-aprovado e agregado à conta corrente do cooperado para atender as eventuais necessidades.",
+       "fonte": "https://www.sisprimedobrasil.com.br/categoria_produto/conta-corrente/",
+       "escopo": "produto"
+      },
+      "juros_carencia_limite": {
+       "trecho": "10 dias sem juros (PF).",
+       "fonte": "https://www.sisprimedobrasil.com.br/produto/cheque-especial/",
+       "escopo": "produto"
+      }
+     }
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sisprimedobrasil.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sisprime"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 1.0,
+     "selo_preco": 4,
+     "valor": [
+      2000.0,
+      2000.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.sisprimedobrasil.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Sisprime"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.125,
+     "selo_preco": 4,
+     "valor": [
+      0.17,
+      5.0
+     ],
+     "unidade": "% a.m. + índice",
+     "rotulo_preco": "CAPITAL GIRO acima de365 dias",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 2,
+   "n_paginas": 8,
+   "n_preco": 4
+  },
+  {
+   "chave": "CREFISA SA CFI",
+   "nome": "CREFISA S.A. CFI",
+   "curto": "Crefisa",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.crefisa.com.br/produtos/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade."
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.308,
+     "selo_preco": 4,
+     "valor": [
+      1.0,
+      1.0
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto duplicatas",
+     "mec": {}
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.crefisa.com.br",
+       "lido_em": "2026-12-15",
+       "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade."
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.444,
+     "selo_preco": 3,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {
+      "recebimento_d0": {
+       "trecho": "e receba no mesmo dia!",
+       "fonte": "https://www.crefisa.com.br",
+       "escopo": "produto"
+      },
+      "contratacao_digital_produto": {
+       "trecho": "Pelo App Crefisa Mais, você faz seu empréstimo 100% online, sem sair de casa.",
+       "fonte": "https://www.crefisa.com.br",
+       "escopo": "produto"
+      }
+     }
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.crefisa.com.br/produtos/",
+       "lido_em": "2026-12-15",
+       "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade."
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.611,
+     "selo_preco": 4,
+     "valor": [
+      1.0,
+      1.0
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 2,
+   "n_paginas": 3,
+   "n_preco": 3
+  },
+  {
+   "chave": "BCO DO ESTADO DO RS SA",
+   "nome": "BCO DO ESTADO DO RS S.A.",
+   "curto": "Banrisul",
+   "produtos": {
+    "antecipa": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "página de erro do próprio site",
+      "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx"
+     },
+     "preco_posicao": 0.615,
+     "selo_preco": 1,
+     "valor": [
+      1.39,
+      2.65
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto duplicatas",
+     "mec": {}
+    },
+    "bem": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "página de erro do próprio site",
+      "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx"
+     },
+     "preco_posicao": 0.636,
+     "selo_preco": 4,
+     "valor": [
+      2.0,
+      2.55
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS OUTROS BENS",
+     "mec": {}
+    },
+    "cartao": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "página de erro do próprio site",
+      "url": "https://banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "cheque": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "página de erro do próprio site",
+      "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.167,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "página de erro do próprio site",
+      "url": "https://www.banrisul.com.br/bob/link/bobw00hn_404.aspx?aspxerrorpath=/bob/link/bobw03hn_conteudo_lista.aspx"
+     },
+     "preco_posicao": 0.667,
+     "selo_preco": 1,
+     "valor": [
+      1.3003,
+      15.8999
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Capital giro rotativo",
+     "mec": {}
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.727,
+     "selo_preco": 2,
+     "valor": [
+      3.5096,
+      4.69
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 5
+  },
+  {
+   "chave": "BCO GUANABARA SA",
+   "nome": "BCO GUANABARA S.A.",
+   "curto": "Guanabara",
+   "produtos": {
+    "antecipa": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bancoguanabara.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Página Inicial | Banco Guanabara"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.846,
+     "selo_preco": 3,
+     "valor": [
+      4.4517,
+      15.0
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto duplicatas",
+     "mec": {}
+    },
+    "bem": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bancoguanabara.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Página Inicial | Banco Guanabara"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 1.0,
+     "selo_preco": 4,
+     "valor": [
+      4.4517,
+      4.56
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {}
+    },
+    "cheque": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.bancoguanabara.com.br/",
+       "lido_em": "2026-12-15",
+       "titulo": "Página Inicial | Banco Guanabara"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://example.com/mobile-banking"
+     },
+     "preco_posicao": 0.944,
+     "selo_preco": 4,
+     "valor": [
+      2000.0,
+      2000.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://empresaa1.com/personal_loans"
+     },
+     "preco_posicao": 0.875,
+     "selo_preco": 5,
+     "valor": [
+      4.4517,
+      4.56
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Microcredito produtivo orientado",
+     "mec": {}
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.636,
+     "selo_preco": 2,
+     "valor": [
+      1.98,
+      1.98
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 3,
+   "n_preco": 5
+  },
+  {
+   "chave": "BCO BMG SA",
+   "nome": "BCO BMG S.A.",
+   "curto": "BMG",
+   "produtos": {
+    "bem": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.818,
+     "selo_preco": 4,
+     "valor": [
+      4.0,
+      4.0
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS OUTROS BENS",
+     "mec": {}
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.278,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.917,
+     "selo_preco": 3,
+     "valor": [
+      3.0023,
+      3.0023
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 3
+  },
+  {
+   "chave": "BCO SOFISA SA",
+   "nome": "BCO SOFISA S.A.",
+   "curto": "Sofisa",
+   "produtos": {
+    "antecipa": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.923,
+     "selo_preco": 3,
+     "valor": [
+      4.4517,
+      15.0
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto duplicatas",
+     "mec": {}
+    },
+    "cheque": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://www.sofisa.com.br"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.722,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.734,
+     "selo_preco": 1,
+     "valor": [
+      1.65,
+      2.42
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO até 365 dias",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 3
+  },
+  {
+   "chave": "COOPERATIVA CENTRAL DE CREDITO UNICRED DO BRASIL - UNICRED DO BRASIL",
+   "nome": "COOPERATIVA CENTRAL DE CREDITO UNICRED DO BRASIL - UNICRED DO BRASIL",
+   "curto": "Unicred",
+   "produtos": {
+    "antecipa": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.481,
+     "selo_preco": 4,
+     "valor": [
+      1.25,
+      3.69
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Desconto duplicatas",
+     "mec": {}
+    },
+    "bem": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.352,
+     "selo_preco": 4,
+     "valor": [
+      1.3,
+      2.17
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.553,
+     "selo_preco": 4,
+     "valor": [
+      0.4,
+      4.0
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO acima de365 dias",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 3
+  },
+  {
+   "chave": "GETNET ADQUIRENCIA E SERVICOS PARA MEIOS DE PAGAMENTO S A",
+   "nome": "GETNET ADQUIRENCIA E SERVICOS PARA MEIOS DE PAGAMENTO S A",
+   "curto": "Getnet",
+   "produtos": {
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.0,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://site.getnet.com.br/terms"
+     },
+     "preco_posicao": 0.25,
+     "selo_preco": 4,
+     "valor": [
+      2.64,
+      9.3
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Microcredito produtivo orientado",
+     "mec": {}
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.182,
+     "selo_preco": 2,
+     "valor": [
+      0.21,
+      0.21
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 3
+  },
+  {
+   "chave": "ITAU UNIBANCO SA",
+   "nome": "ITAU UNIBANCO S.A.",
+   "curto": "Itaú",
+   "produtos": {
+    "antecipa": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.253,
+     "selo_preco": 1,
+     "valor": [
+      1.49,
+      1.99
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Antecipacao fatura cartao credito",
+     "mec": {}
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.556,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.283,
+     "selo_preco": 5,
+     "valor": [
+      1.07,
+      8.69
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Conta garantida",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 3
+  },
+  {
+   "chave": "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
+   "nome": "MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA",
+   "curto": "Mercado Pago",
+   "produtos": {
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.mercadopago.com.br/ajuda/Quero-excluir-minha-conta_4087",
+       "lido_em": "2026-12-15",
+       "titulo": "Como cancelo minha conta?"
+      },
+      {
+       "url": "https://www.mercadopago.com.br/signup/fiscal-splitter",
+       "lido_em": "2026-12-15",
+       "titulo": "Insira seu CPF ou CNPJ"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.545,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      5.9
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://www.mercadopago.com.br/ajuda/termos-e-politicas_194",
+       "lido_em": "2026-12-15",
+       "titulo": "Políticas do Mercado Pago"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.794,
+     "selo_preco": 4,
+     "valor": [
+      1.1715,
+      12.1522
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "CAPITAL GIRO acima de365 dias",
+     "mec": {}
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.818,
+     "selo_preco": 2,
+     "valor": [
+      3.6759,
+      3.6759
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 3,
+   "n_preco": 3
+  },
+  {
+   "chave": "PAGSEGURO",
+   "nome": "PAGSEGURO",
+   "curto": "PagBank",
+   "produtos": {
+    "cartao": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://empresaa1.com/creditcards_closing_process"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "lida",
+     "fontes": [
+      {
+       "url": "https://faq.pagbank.com.br/duvida/como-criar-uma-conta-pagbank/383#rmcl",
+       "lido_em": "2026-12-15",
+       "titulo": "Como criar uma conta PagBank? - Dúvidas | PagBank"
+      },
+      {
+       "url": "https://faq.pagbank.com.br/duvida/como-encerrar-minha-conta-pagbank/351#rmcl",
+       "lido_em": "2026-12-15",
+       "titulo": "Como encerrar minha conta PagBank? - Dúvidas | PagBank"
+      },
+      {
+       "url": "https://faq.pagbank.com.br/duvida/no-consigo-encerrar-minha-conta-pagbank-por-qu/1683",
+       "lido_em": "2026-12-15",
+       "titulo": "Não consigo encerrar minha conta PagBank. Por quê? - Dúvidas | PagBank"
+      },
+      {
+       "url": "https://faq.pagbank.com.br/duvida/o-que--saldo-bloqueado-na-minha-conta-pagbank/361",
+       "lido_em": "2026-12-15",
+       "titulo": "O que é saldo bloqueado na minha conta PagBank? - Dúvidas | PagBank"
+      },
+      {
+       "url": "https://faq.pagbank.com.br/duvida/como-criar-uma-conta-pagbank/383",
+       "lido_em": "2026-12-15",
+       "titulo": "Como criar uma conta PagBank? - Dúvidas | PagBank"
+      }
+     ],
+     "falha": null,
+     "preco_posicao": 0.909,
+     "selo_preco": 4,
+     "valor": [
+      9.9,
+      9.9
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://empresaa1.com/personal_loans"
+     },
+     "preco_posicao": 0.625,
+     "selo_preco": 4,
+     "valor": [
+      4.4517,
+      4.56
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Microcredito produtivo orientado",
+     "mec": {}
+    },
+    "maquininha": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.909,
+     "selo_preco": 2,
+     "valor": [
+      4.99,
+      7.99
+     ],
+     "unidade": "% da venda",
+     "rotulo_preco": "Taxa desconto modalidade credito",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 5,
+   "n_preco": 3
+  },
+  {
+   "chave": "BANCO BTG PACTUAL SA",
+   "nome": "BANCO BTG PACTUAL S.A.",
+   "curto": "BTG",
+   "produtos": {
+    "antecipa": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.5,
+     "selo_preco": 3,
+     "valor": [
+      3.7,
+      3.7
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Outros direitos creditorios descontados",
+     "mec": {}
+    },
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.056,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 2
+  },
+  {
+   "chave": "BCO CITIBANK SA",
+   "nome": "BCO CITIBANK S.A.",
+   "curto": "Citibank",
+   "produtos": {
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.833,
+     "selo_preco": 1,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta deposito a vista",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.857,
+     "selo_preco": 1,
+     "valor": [
+      1.4,
+      1.4
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Conta garantida",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 2
+  },
+  {
+   "chave": "SHOPEE",
+   "nome": "SHOPEE",
+   "curto": "Shopee",
+   "produtos": {
+    "conta": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://example.com/mobile-banking"
+     },
+     "preco_posicao": 0.273,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://help.shopee.com.br/portal/4/article/76318?previousPage=other+articles"
+     },
+     "preco_posicao": 0.375,
+     "selo_preco": 4,
+     "valor": [
+      3.0,
+      14.0
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Microcredito produtivo orientado",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 2
+  },
+  {
+   "chave": "AYMORE CFI SA",
+   "nome": "AYMORE CFI S.A.",
+   "curto": "Aymoré",
+   "produtos": {
+    "bem": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.833,
+     "selo_preco": 4,
+     "valor": [
+      4.03,
+      4.03
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 1
+  },
+  {
+   "chave": "BANCO HYUNDAI CAPITAL BRASIL",
+   "nome": "BANCO HYUNDAI CAPITAL BRASIL",
+   "curto": "Hyundai",
+   "produtos": {
+    "bem": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.5,
+     "selo_preco": 4,
+     "valor": [
+      2.33,
+      2.33
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 1
+  },
+  {
+   "chave": "BCO BRADESCO FINANC SA",
+   "nome": "BCO BRADESCO FINANC. S.A.",
+   "curto": "Bradesco Financ.",
+   "produtos": {
+    "bem": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 0.667,
+     "selo_preco": 4,
+     "valor": [
+      2.98,
+      2.98
+     ],
+     "unidade": "% a.m.",
+     "rotulo_preco": "Financiamento de AQUISICAO BENS VEICULOS AUTOMOTORES",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 1
+  },
+  {
+   "chave": "PAGUEVELOZ INSTITUICAO DE PAGAMENTO LTDA",
+   "nome": "PAGUEVELOZ INSTITUICAO DE PAGAMENTO LTDA",
+   "curto": "Pagueveloz",
+   "produtos": {
+    "conta": {
+     "estado": "sem_url",
+     "fontes": [],
+     "falha": null,
+     "preco_posicao": 1.0,
+     "selo_preco": 4,
+     "valor": [
+      16.66,
+      199.0
+     ],
+     "unidade": "R$",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 1
+  },
+  {
+   "chave": "QI SCD SA",
+   "nome": "QI SCD S.A.",
+   "curto": "QI",
+   "produtos": {
+    "cheque": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://qitech.app//personal_unarranged_account_overdraft"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    },
+    "conta": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://qitech.app/mobile-banking"
+     },
+     "preco_posicao": 0.0,
+     "selo_preco": 4,
+     "valor": [
+      0.0,
+      0.0
+     ],
+     "unidade": "R$/mês",
+     "rotulo_preco": "Conta pagamento pre paga",
+     "mec": {}
+    },
+    "giro": {
+     "estado": "url_falhou",
+     "fontes": [],
+     "falha": {
+      "motivo": "endereço publicado, página não capturada",
+      "url": "https://qitech.app//business_loans"
+     },
+     "preco_posicao": null,
+     "selo_preco": null,
+     "valor": null,
+     "unidade": null,
+     "rotulo_preco": null,
+     "mec": {}
+    }
+   },
+   "n_mecanismos": 0,
+   "n_paginas": 0,
+   "n_preco": 1
+  }
+ ]
+}
