@@ -1,0 +1,278 @@
+Para seu negócio
+Login EmpresasQuero ser Nu Empresas
+Contrato de Cartão
+Vigência: 19/08/2026
+1. Serviços que podem vir na sua fatura
+Isso significa que além do cartão de crédito, você terá acesso a outros produtos na função crédito.
+1. Saque de valores
+Serviço que permite que você retire dinheiro com o seu cartão na função crédito, no país ou no exterior, nas redes de saque, por meio de uma operação de empréstimo. Para o saque no exterior, tarifas poderão ser cobradas pela rede de saque.
+2. Pix no crédito
+Serviço que permite que você faça pagamentos instantâneos por meio do Pix utilizando a função crédito. O Pix é realizado ainda que você não tenha valores na sua conta, por meio de um empréstimo que será cobrado na sua fatura.
+3. Boleto no crédito
+Serviço que permite que você pague boletos na função crédito. O pagamento do boleto é realizado ainda que você não tenha valores na sua conta, por meio de um empréstimo que será cobrado na sua fatura.
+2. Cartão de Crédito
+Função crédito
+Permite que você realize compras hoje que serão pagas futuramente.
+Análise de crédito
+Primeiro, o Nubank realizará uma análise de crédito de você e do seu perfil, que poderá ser aprovada ou reprovada, conforme as políticas de crédito do Nubank.
+E se a análise de crédito for reprovada?
+O Nubank poderá fazer novas análises no futuro. Se você for aprovado depois, você será avisado.
+Para ter acesso à função crédito, é necessário que:
+MEI ou Sociedade Unipessoal
+A empresa precisa ser uma MEI ou Sociedade Unipessoal
+Titularidade do Cartão
+O representante legal precisa ser titular de um cartão de crédito Nubank pessoa física
+Conta Nu Empresas
+Você precisa ter uma conta Nu Empresas ativa
+Obrigações em dia
+Você precisa estar em dia com as suas obrigações contratuais
+Limite de Crédito
+Você pode usar o seu cartão de crédito Nu Empresas até o valor do seu limite disponível. Toda vez que você usar o cartão ou uma de suas funcionalidades, o valor será descontado do limite. Ele voltará a ficar disponível em até 3 dias úteis do pagamento da fatura.
+O seu limite pode ser comprometido com:
+Compras no crédito
+(à vista ou parceladas).
+Valores reservados para compras
+ainda não concluídas (pré-autorizações).
+Juros, impostos
+parcelamento de fatura, renegociações e outros encargos previstos neste contrato.
+Alterações do limite
+1. Como alterar seu limite?
+Você pode solicitar a redução por meio do ajuste na barra de limite de crédito no aplicativo ou em contato com o Nubank.
+2. O Nubank pode reduzir seu limite sem você pedir?
+Sim, a qualquer momento, conforme a lei aplicável. Você será avisado dessa redução com
+de antecedência ou no prazo previsto pela regulamentação em vigor.
+3. O Nubank pode oferecer um aumento de limite?
+Em algumas ocasiões, o Nubank pode te oferecer um aumento de limite. O aumento de limite só acontecerá se você aceitar a oferta.
+Compras no Cartão
+É possível fazer compras à vista ou de forma parcelada.
+Compras Parceladas
+Opção oferecida apenas para estabelecimentos do Brasil.
+Desconto do valor total da compra no seu limite na hora.
+Podem ter juros mensais, que serão informados no momento da compra pelo próprio estabelecimento.
+O Nubank não é responsável pela recusa do seu cartão em estabelecimentos.
+Compras internacionais
+Você poderá usar o seu cartão de crédito em outros países para fazer compras ou saques em moeda estrangeira. Também poderá comprar em sites internacionais, desde que siga as regras do Banco Central do Brasil sobre operações de câmbio.
+A taxa de câmbio usada pelo Nubank é baseada na média do mercado de varejo para pessoas físicas. Ela pode ser um pouco acima ou abaixo da taxa média do Banco Central do Brasil.
+1. Compras em dólar
+O Nubank converterá o valor para reais, com base na cotação do dia da autorização da compra.
+2. Compras em outra moeda
+O Nubank primeiro converterá o valor para o dólar e, depois, para o real.
+Mesmo que o estabelecimento mostre o valor em reais, essa conversão ainda acontecerá:
+Real → Dólar → Real (valores aproximados).
+Tributos e regras de câmbio
+Você pagará os tributos envolvidos na conversão do valor e envio de dinheiro para o exterior. Esses valores vão aparecer na sua fatura. Se o Nubank não conseguir mandar o valor para fora do país, você será responsável por pagar o valor de variação do câmbio quando o envio for autorizado.
+O Nubank informará ao Banco Central do Brasil sobre as transações que você fizer fora do Brasil. Ele poderá compartilhar esses dados com a Receita Federal ou outro órgão público, a qualquer momento.
+E se acontecer algo com o cartão?
+Em casos de perda, extravio, furto ou fraude, não se preocupe! É só seguir os passos abaixo.
+Fale com o Nubank pelos canais de atendimento.
+Seu cartão de crédito poderá ser bloqueado e cancelado na hora.Basta acessar a aba
+ou a Central de Ajuda e Segurança do Nubank.
+Envie o boletim de ocorrência ao Nubank.
+Conteste cobranças relacionadas a perda, roubo ou fraude do seu cartão.
+após a transação para fazer isso. Se não contestar, o Nubank entenderá que você concordou com a compra.
+Peça a 2ª via do seu cartão de crédito.
+Você autoriza o Nubank a atualizar o novo número do cartão nos estabelecimentos que fazem cobranças recorrentes. Isso somente será feito com estabelecimentos aprovados pela bandeira. Se não quiser essa atualização, é só pedir.
+Mas, lembre-se:
+qualquer transação autorizada por senha ou qualquer uso com má-fé, indevido ou suspeito do seu cartão de crédito será de sua exclusiva responsabilidade.
+3. O que é a fatura?
+Documento eletrônico disponibilizado mensalmente nos canais do Nubank que apresenta todas as transações realizadas por você na sua conta pós-paga no mês anterior.
+1. Composição da fatura
+A sua fatura indicará:
+a. Gastos feitos com seu cartão de crédito, tanto nas compras à vista quanto parceladas
+b. Gastos feitos com os outros serviços disponibilizados na sua conta pós-pagas (Pix no crédito, boleto no crédito, saque, etc.)
+c. Juros e impostos
+d. Pagamentos da fatura realizados antes do seu fechamento
+e. Valor total da fatura
+f. Pagamento mínimo para não entrar em atraso
+g. Limite de crédito disponível
+h. Limite de crédito utilizado
+i. Taxas e encargos aplicados, incluindo os de atraso
+j. Custo efetivo total
+k. Créditos e estornos
+2. Contestação de valores
+O Nubank não será responsável pelos casos em que o produto ou serviço comprado não for entregue, vier com defeito ou com uma diferença no preço.
+Confira todos os valores lançados na sua fatura. Se discordar de algum deles, e forem compras realizadas com seu cartão Nubank Mastercard, você terá até
+da data de compra para contestá-lo. Durante esse período, o Nubank poderá suspender a cobrança do valor contestado, mas você precisará pagar o restante da sua fatura.
+O valor contestado poderá ocupar parte do seu limite até o fim da análise. Se você não fizer a contestação no prazo indicado, o Nubank entenderá que você concordou com os valores cobrados.
+3. Pagamento da fatura
+Você poderá pagar a sua fatura pelos meios disponíveis no aplicativo do Nubank. Caso você escolha pagar com boleto, lembre-se de apenas usar boletos gerados no aplicativo do Nubank.
+Como faço para pagar a fatura?
+Para pagar, escolha entre as seguintes opções:
+1. Pagamento total
+Você paga o seu saldo e libera seu limite, sem juros ou multa.
+Sempre a melhor escolha!
+2. Pagamento parcelado
+Pelo aplicativo, você dá uma entrada e divide o saldo atual em parcelas fixas com juros e IOF que cabem no seu bolso.
+Ideal para quando você precisar de mais tempo para pagar.
+3. Pagamento mínimo (crédito rotativo)
+Você pagará um valor entre o mínimo, que será apresentado a você na fatura, e o total devido. O saldo restante será cobrado com juros rotativo indicados na sua fatura e IOF. O valor dos juros aumenta diariamente, e você poderá quitar quando quiser.
+Ideal para quando você tiver certeza que vai pagar o valor total devido em poucos dias.
+3.1. Parcelamento do saldo rotativo
+4. Pagamento abaixo do mínimo
+Ao pagar um valor menor que o mínimo ou não efetuar nenhum pagamento, você entrará em atraso. Além de todos os encargos, como juros, IOF e multa, você terá o seu cartão bloqueado e poderá ter seu CPF negativado.
+Nunca é uma boa escolha, veja abaixo mais detalhes sobre falta ou atraso no pagamento.
+Falta ou atraso no pagamento
+1. O que acontece em caso de atraso do pagamento da fatura?
+Se houver atraso no pagamento de obrigações deste contrato, seu cartão será bloqueado e poderá ser cancelado, independente de notificação. Neste caso, o seu nome poderá ser incluído em órgãos de proteção de crédito, e você poderá ter suas obrigações cobradas antecipadamente.
+Fique ciente de que o atraso no pagamento poderá ter impactos em outros produtos que você tenha contratado com o Nubank.
+2. Como será calculado o valor da fatura em atraso?
+O valor da fatura em atraso será calculado conforme a Resolução CMN 4.882/2020, considerando:• o total das compras e lançamentos ainda não pagos• juros de mora de 1% ao mês• multa de 2% sobre o valor vencido• IOF• outros encargosConsulte os valores atualizados pelo aplicativo ou canais de atendimento.
+3. Como os juros serão calculados?
+Os juros serão calculados de forma composta (capitalizados diariamente considerando-se um mês de 30 dias). Você poderá consultar a porcentagem de juros por meio da sua fatura.
+4. A fatura poderá continuar sendo cobrada após o cancelamento do cartão?
+Sim. A fatura continuará válida e poderá ser cobrada normalmente.
+4. Devedor Solidário
+O Devedor Solidário é o Usuário-Mestre (sócio autorizado a abrir, movimentar e encerrar a Conta Nu Empresas) que responde solidariamente com a empresa por todas as obrigações deste contrato.
+1. Obrigações do devedor solidário
+Cumprir as obrigações de pagamento junto com a empresa.
+Responder pela inadimplência da empresa.
+Autorizar o Nubank a coletar, tratar e compartilhar seus dados cadastrais, financeiros e pessoais com instituições financeiras, do grupo do Nubank ou não, para viabilizar a análise e a contratação dos financiamentos previstos neste Contrato.
+O Devedor Solidário confere poderes ao Nubank para negociar crédito, efetuar cobranças e liquidar débitos, nos termos da legislação.
+O Devedor Solidário renuncia expressamente a qualquer benefício de ordem, divisão ou excussão, nos termos do Código Civil.
+4. Atualização do Devedor Solidário
+Em caso de substituição do Devedor Solidário, a empresa deverá comunicar a atualização ao Nubank e indicar um novo Devedor Solidário para honrar as dívidas e obrigações da empresa.O Nubank não se responsabiliza por eventuais consequências decorrentes da falta ou do atraso dessa comunicação.
+5. Cancelamento da conta por CNPJ irregular
+Ao contratar os serviços aqui descritos, você terá os seguintes direitos:
+1. Pagamento Antecipado
+Pagar antecipadamente mediante desconto proporcional nos juros, conforme previsto em lei.
+2. Direito de Arrependimento
+Para compras realizadas de forma online ou por telefone em que você se arrependa, você tem até 7 dias para cancelar essa compra diretamente com o estabelecimento. Não se esqueça de pedir o comprovante de cancelamento e o reembolso ao estabelecimento.
+3. Acesso à fatura
+Você poderá acessar sua fatura, a qualquer momento, pelo aplicativo ou, após fechada, acessando o aplicativo mensalmente e solicitando seu envio para o e-mail cadastrado.
+Ao contratar os serviços aqui descritos, você terá os seguintes deveres:
+1. Conferir o pagamento das suas faturas
+Conferir o pagamento das suas faturas, para evitar o bloqueio do seu cartão e o término deste contrato.
+2. Pagar eventuais encargos
+Pagar eventuais encargos aplicáveis à função contratada. Consultar valores
+3. Ler a Política de Privacidade do Nubank
+Ler a Política de Privacidade do Nubank e seguir as suas regras, que também fazem parte deste contrato. Ler Política
+4. Cuidar do seu cartão e memorizar as suas senhas
+Cuidar do seu cartão e memorizar as suas senhas para impedir que outras pessoas o utilizem sem sua autorização. Lembre-se também de não exibi-lo em locais públicos e nas redes sociais. Se você fizer isso, o Nubank poderá cancelar o seu cartão para sua segurança.
+5. Manter o seu aplicativo atualizado
+Manter o seu aplicativo atualizado e possuir smartphone que tenha os requisitos mínimos determinados pelo Nubank.
+6. Atualizar e manter atualizados os seus dados cadastrais
+Atualizar e manter atualizados os seus dados cadastrais, informando ao Nubank sobre qualquer alteração. Lembre-se de manter seu e-mail sempre atualizado para que o Nubank possa realizar os procedimentos de segurança necessários.
+7. E se uma cláusula for descumprida?
+O Nubank poderá cancelar ou bloquear o seu cartão, em todas as funções contratadas. Veja abaixo as hipóteses de bloqueio da conta e de encerramento do contrato.
+Bloqueio do cartão
+Hipóteses de bloqueio
+• Dados cadastrais suspeitos
+Se houver alguma dúvida ou inconsistência nas suas informações pessoais (como nome, endereço, etc.)
+• Movimentações fora do seu padrão
+Caso você comece a fazer transações muito diferentes do seu habitual (valores muito altos, em locais incomuns, etc.)
+• Suspeita de crimes financeiros
+Se houver qualquer indício de que o seu cartão e a sua conta do Nubank estão sendo usados para atividades ilegais, como lavagem de dinheiro.
+• Uso indevido da conta
+Se você desrespeitar qualquer regra dos contratos que assinou com o Nubank.
+• Problemas com transações
+Se houver suspeita de fraude em transações no seu cartão ou se ocorrer alguma falha técnica no sistema durante a transação.
+• Falta de envio de documentos
+Se o Nubank pedir para você enviar novos documentos ou atualizar suas informações e você não o fizer.
+• Atraso no pagamento
+Caso você tenha alguma fatura ou dívida em atraso com o Nubank.
+• Uso do cartão de forma ilegal
+Se o Nubank perceber movimentações suspeitas ou irregulares, como, por exemplo, participação de jogos de azar, a sua conta e o seu cartão poderão ser bloqueados.
+Encerramento do contrato
+1. Rescisão imotivada
+Por meio de comunicação ao Nubank, a qualquer momento e sem explicar o motivo.
+Por meio de comunicação a você, por escrito, com
+15 dias de antecedência
+, a qualquer momento e sem precisar explicar o motivo, desde que observado o aviso prévio.
+2. Rescisão motivada
+O Nubank encerrar seu contrato, a qualquer momento, com efeito imediato, nas seguintes hipóteses:
+• Restrições no seu nome
+Se você tiver o nome negativado (em serviços como SPC/Serasa) ou outras restrições de crédito. Informações cadastrais irregulares Se forem encontradas irregularidades graves nos seus dados cadastrais, conforme as normas do Banco Central do Brasil.
+• Atividades suspeitas
+Caso o Nubank identifique movimentações muito fora do seu padrão de uso, utilização do seu cartão e da sua conta Nubank de forma ilegal, suspeita de crimes financeiros (como lavagem de dinheiro), informações cadastrais inconsistentes.
+• Atualização cadastral
+Se você não enviar novos documentos para comprovar sua identidade e renda quando o Nubank solicitar.
+• Análise cadastral inicial
+Caso a análise inicial cadastral não seja satisfatória por discricionariedade do Nubank.
+3. Outras hipóteses de rescisão motivada
+• Uso incorreto do cartão
+Se você usar o seu cartão de crédito ou a sua conta do Nubank de uma forma que desrespeite as regras do contrato que você assinou.
+• Cartão parado
+Se você não movimentar o seu cartão por 12 meses seguidos.
+• Uso indevido da marca
+Se você usar a marca ou qualquer propriedade intelectual do Nubank sem autorização.
+•Comunicação ofensiva
+Se você usar linguagem ou materiais desrespeitosos ao se comunicar com o Nubank ou seus funcionários.
+• Falecimento ou incapacidade
+Autorização de Dados do SCR
+Você autoriza o Nubank, a qualquer tempo e conforme a regulamentação aplicável, inclusive após o término do contrato, a:
+consultar seus dados no SCR.
+compartilhar com o Banco Central do Brasil dados e informações relativos a dívidas vencidas e a vencer, coobrigações, garantias e limites de crédito, para fins de registro e integração ao Sistema de Informações de Crédito (SCR).
+fornecer tais informações a terceiros contratados para controle e cobrança, para análise de crédito e execução deste contrato.Você declara que eventual consulta anterior, para fins de celebração deste contrato, contou com a sua prévia autorização.
+Acesso aos dados do SCR
+Você poderá ter acesso aos dados do SCR pelos meios colocados à sua disposição pelo Banco Central do Brasil.
+9. Disposições finais
+Ao aderir a este contrato, você precisa saber de algumas informações importantes.
+Caso haja qualquer valor devido, o Nubank poderá cobrar o valor integral devido a qualquer momento.
+O Nubank poderá cancelar automaticamente um cartão com categoria desatualizada e reemitir um novo para você.
+Título executivo
+São considerados dias úteis, para fins desse contrato, aqueles indicados na lista da Febraban.
+Documentos complementares
+As mensagens que o Nubank te enviar, seja por e-mail, push notification, aplicativo de mensagem ou SMS e telas da jornada do aplicativo, farão parte deste contrato. Validade do contrato Este contrato começa a valer no momento do seu aceite e permanecerá válido por tempo indeterminado.
+Informações Verídicas
+Alterações e atualizações do contrato
+O Nubank pode alterar o contrato a qualquer momento. Nesse caso, será enviado um aviso por escrito com
+de antecedência. Se você não concordar com a mudança, poderá encerrar o contrato. O Nubank também poderá oferecer ou parar de oferecer produtos e serviços para o seu cartão. Se, mesmo assim, você continuar usando o cartão, o Nubank entenderá que você concordou com as novas condições.
+Comunicações com órgãos administrativos
+O Nubank poderá compartilhar os seus dados pessoais com alguns órgãos, como Banco Central do Brasil, Receita Federal do Brasil e o Conselho de Controle de Atividades Financeiras (COAF).
+Relação entre você e o Nubank
+Ao aceitar os termos e condições do Nubank, você estará iniciando um relacionamento com todas as empresas do grupo Nubank, podendo adquirir ou usar os demais produtos oferecidos pelo aplicativo.
+Políticas de descontos
+Cláusula mandato Você autoriza e nomeia a Nu Pagamentos como sua procuradora, com poderes especiais, para:
+Negociar e obter crédito perante instituições financeiras autorizadas a operar, outorgando-lhe poderes especiais para assinar contratos de financiamento.
+Abrir conta para movimentar os valores financiados, acertar prazos, juros e ônus da dívida e repactuar taxas de juros.
+Emitir títulos representativos do débito perante as instituições financeiras ou, ainda, substabelecer em todo ou em parte os poderes aqui outorgados.
+Você autoriza e nomeia a Nu Financeira como sua procuradora, com poderes especiais e expressos, exclusivamente para regularizar eventual saldo devedor do seu cartão, podendo:
+Contratar, em seu nome, financiamento do seu saldo devedor junto a instituição financeira.
+Constituir-se devedora solidária e principal pagadora do financiamento e dos juros incidentes, renunciando ao benefício de ordem.
+Em caso de inadimplência, liquidar o débito perante a instituição financeira credora.
+Cobrar de você diretamente os valores pagos nos termos do item (iii), acrescidos dos encargos contratados, ficando sub-rogada nos direitos do credor.
+Ceder a terceiros os créditos que detiver em razão desses financiamentos, inclusive em garantia, respeitados o sigilo bancário e a legislação de proteção de dados.
+Você autoriza expressamente a Nu Financeira a praticar esses atos ainda que figure, ao mesmo tempo, como procuradora e como parte.
+10. Principais canais de contato
+Fale com nossos atendentes pelo chat no app Nubank, disponível 24h por dia, ou se preferir, ligue para a Central de Atendimento de acordo com a sua região. Use os canais de Ouvidoria para situações nas quais você já tenha passado pela Central de Atendimento e ela não tenha solucionado a sua demanda.
+Precisa de uma ajuda agora?
+Entre em contato com nosso atendimento através do chat. Basta abrir o chat no app.
+Central de Atendimento
+Capitais e Regiões metropolitanas
+Demais Localidades
+Página da Ouvidoria
+Para situações em que você já tenha passado pela Central de Atendimento e ela não tenha solucionado sua demanda.
+Canal de atendimento em libras
+Este contrato está sendo celebrado com:
+Nu Pagamentos S.A - Instituição de Pagamento - Emissor dos meios de pagamento
+CNPJ: 18.236.120/0001-58
+Rua Capote Valente, nº 120, 01º ao 08º andar, 09º andar, conjunto 902, e 16º andar, Pinheiros, CEP 05409-000, São Paulo - SP
+Nu Financeira S.A. - Sociedade de Crédito, Financiamento e Investimento - Entidade prestadora de serviços financeiros
+CNPJ: 30.680.829/0001-4
+Rua Capote Valente, nº 120, 12° ao 15° andares, Pinheiros, CEP 05409-000, São Paulo - SP
+Seja qual for sua necessidade, o Nubank tem uma solução
+Política de privacidade
+Política de segurança
+Ética, Compliance e ESG
+Sobre investimentos
+Relatórios financeiros
+Convenção de Boletos
+Cessão de Créditos (Desenrola)
+Trabalhe com a gente
+Comunidade do Nu
+Nu Estados Unidos
+Seja um fornecedor
+Sala de Imprensa
+Perguntas frequentes
+Portal de suporte ao falecimento
+Atendimento em dias úteis das 8h às 18h (horário de Brasília)
+Formulário de Solicitação
+Procedimentos de Ouvidoria
+Fale com a gente
+Todos os Canais de atendimento
+Capitais e regiões metropolitanas
+Demais localidades
+Chamadas do Nubank
+Portal de Relacionamento com Autoridades Judiciais e Administrativas
+© 2026 Nu Pagamentos S.A - Instituição de Pagamento. 18.236.120/0001-58. Rua Capote Valente, 39 - São Paulo, SP - 05409-000
+Contratos de Cartão Nu Empresas | Nubank

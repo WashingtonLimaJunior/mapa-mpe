@@ -1,0 +1,460 @@
+Termos e Condições de Uso | RecargaPay
+Ir para o conteúdo[1]
+Ir para o menu principal[2]
+Ir para o menu secundário[3]
+Menu RecargaPay
+Pix com cartão de crédito
+Cartão de crédito
+Cartão Platinum
+Rendimento CDI
+Pague contas e boletos
+Recarga de transporte
+Recarga de celular
+Renegociação de dívidas
+Conta PJ grátis
+Cartão Empreendedor
+Link de pagamento
+Seja um agente de pagamentos
+Impulsione seu negócio
+Entrar Abrir conta grátis
+TERMOS E CONDIÇÕES DE USO
+O uso do Aplicativo, incluindo os Serviços prestados através do Aplicativo, estão sujeitos aos termos aqui contidos e às condições complementares e subsidiárias determinadas pela RECARGAPAY e informadas aos Usuários através do Aplicativo, devendo ainda ser respeitadas quaisquer outras leis ou regulamentos nacionais ou internacionais aplicáveis e a política de privacidade.
+Considera-se que qualquer usuário que acessar o Aplicativo, seja ocasionalmente ou frequentemente ou utilizar qualquer um dos Serviços prestados no mesmo, será considerado como tendo aceito e concordado com os termos e condições aqui previstos. Consequentemente, todos os Usuários devem ler estes Termos e Condições de Uso cautelosamente antes de utilizar o Aplicativo.
+É parte integrante destes Termos e Condições de Uso, a Política de Privacidade disponível no endereço recargapay.com.br/privacy, assim como todas os termos específicos, páginas e demais links presentes através do Aplicativo que contenham informações que gerem direitos e/ou obrigações aos Usuários e anunciantes.
+01. Status de Usuário
+02. Serviços oferecidos pela RECARGAPAY
+03. Fornecimento de dados bancários de visualização
+04. Modalidade de Pagamento
+05. Cessão de Recebíveis
+06. Contrato Através do Aplicativo
+07. Prazo da Oferta e Preço
+08. Utilização das Informações Submetidas ao Aplicativo
+09. Violação de Sistema ou Banco de Dados
+10. Propriedade Intelectual
+11. Do Sistema Financeiro Aberto (Open Finance)
+12. Produtos de Investimento
+13. Produtos de Seguro
+14. Links ou Hyperlinks
+15. Edição e atualização dos Dados do usuário. Acesso ao histórico de transações. Cancelamento da conta. Suspensão de Serviços.
+16. Penalidades: Suspensão, Bloqueio e/ou Exclusão da Conta
+17. Funcionamento do Aplicativo
+18. Indenização
+19. Taxas e Cobrança
+20. Notificações
+22. Autorização de Compensação e Retenção de Créditos
+23. Da inativação de contas de pagamento
+24. Jurisdição e Legislação Vigente
+25. Alterações e/ou Modificações
+26. Disposições Gerais
+27. Lista de Empresas Parceiras da RecargaPay
+28. Documentos RP Financeira
+29. Contratos e Regulamentos
+30. Canais de Atendimento
+a) Informações pessoais
+Os serviços que requerem cadastro foram desenvolvidos somente para o uso pessoal do Usuário, portanto, a conta deve ser utilizada somente pelo Usuário e a utilização por outra pessoa que não o Usuário é estritamente proibida. O Usuário cadastrado tem a obrigação de guardar e proteger seus dados de acesso e de informar imediatamente a RECARGAPAY no caso de perda de sigilo.
+O Usuário tem ainda a obrigação de atualizar as informações pessoais armazenadas nos registros, conforme necessário, e notificar a RECARGAPAY sempre que houver uma alteração relacionada à informação referida.
+A RECARGAPAY se reserva o direito de solicitar qualquer informação adicional de modo a verificar as informações pessoais do Usuário, bem como o direito de suspender temporariamente ou permanentemente os Usuários cujas informações não puderam ser confirmadas.
+A RECARGAPAY está autorizada a rejeitar qualquer solicitação de cadastro ou cancelar qualquer cadastro previamente aceito, sem atribuir qualquer razão para tal, e sem conferir qualquer direito ao Usuário.
+De acordo com a Política de Privacidade adotada pela RECARGAPAY, todas as informações pessoais fornecidas pelos Usuários devem ser tratadas e armazenadas adequadamente a todo tempo, visando a privacidade.
+A RECARGAPAY não será responsável por interceptações ilegais ou violação de seus sistemas ou bases de dados por pessoas não autorizadas, tampouco se responsabilizará pela indevida utilização da informação obtida por esses meios.
+A RECARGAPAY empregará os melhores esforços para que se cumpram elevados padrões de segurança e privacidade dos dados pessoais de seus Usuários, mediante a assinatura de acordos ou convênios, os quais estabelecerão a responsabilidade de tais provedores de serviços pelo uso indevido dos dados cadastrais e informações pessoais dos Usuários.
+Uma vez cadastrado no site, a RECARGAPAY não venderá, alugará ou compartilhará a Informação Pessoal ou os dados cadastrais de seus Usuários, exceto nas formas estabelecidas na Política de Privacidade. Será feito tudo o que estiver ao alcance no sentido de proteger a privacidade da Informação Pessoal e dos dados cadastrais.
+A RECARGAPAY coopera com as autoridades competentes e com terceiros para garantir o cumprimento das leis, salvaguardar a integridade e a segurança do site e de seus Usuários, impedir atividades ilegais, tais como lavagem de dinheiro, terrorismo e seu financiamento, fraudes e outros.
+b) Capacidade Legal dos Usuários
+A RecargaPay não se responsabiliza por qualquer restrição ou limitação imposta, que poderá ser ajustada conforme o julgamento e a política interna da empresa.
+No que se refere aos representantes legais de pessoas jurídicas, os Usuários devem possuir poderes suficientes para agir em nome da entidade representada e limitá-la aos termos aqui contidos. Se o Usuário não dispuser de tais poderes suficientes, ou agir além do âmbito autorizado, ele será responsabilizado pessoalmente.
+Também não poderão contratar e/ou utilizar os serviços aqueles Usuários que tenham sido suspensos ou inabilitados da plataforma da RECARGAPAY, temporária ou definitivamente.
+O aplicativo, tanto na sua versão "Web" quanto "Móvel", oferece aos Usuários uma ampla variedade de serviços, conforme se detalha na continuação desta seção 02 dos Termos e Condições de Uso em função dos quais os Usuários poderão acessar mais benefícios em caso de optar pela modalidade de assinatura (os “Serviços”).
+A utilização do aplicativo em sua versão "Web" estará disponível exclusivamente aos usuários assinantes do serviço Prime+.
+O Aplicativo indicará os custos da assinatura mensal, que dá acesso aos Serviços e demais condições eventualmente aplicáveis, previstos nestes Termos e Condições ou nas Condições Particulares.
+Os Serviços oferecidos através da solução da RECARGAPAY encontram-se definidos abaixo:
+a) Serviço de recarga de crédito para celulares pré-pagos.
+Através do Aplicativo, os Usuários poderão realizar recargas de crédito para seus celulares pré-pagos, de acordo com as operadoras conveniadas à RecargaPay. As informações detalhadas sobre o serviço de recarga podem ser acessadas durante a jornada do aplicativo.
+b) Serviço de Pagamento de Contas.
+I. A RecargaPay atua como Correspondente prestadora de serviços do Banco Itaú Unibanco S.A. e do Banco Rendimento S.A., destinados a pagamento de contas, nos termos da Resolução 3.954/2011, do Conselho Monetário Nacional, e está autorizado a realizar os seguintes serviços:
+Boleto (a vencer ou vencidos).
+Banco Rendimento:
+Boleto (a vencer ou vencidos), faturas de concessionárias* (a vencer ou vencidas), tributos municipais (a vencer).
+*As faturas de concessionárias estão condicionadas aos convênios com as empresas de acordo aos nossos parceiros.
+II. A RECARGAPAY é parceira da Celcoin Instituição de Pagamento SA, que fornece a solução tecnológica para processamento e pagamento de contas. Essa solução permite que os usuários da RECARGAPAY realizem as transações de pagamento através da plataforma RecargaPay.
+Quanto aos horários de pagamentos e canais de atendimento de nossos parceiros, atenção:
+Os boletos, faturas de concessionárias e tributos pagos no dia do vencimento, podem ser pagos até as 23h, somente em dias úteis, considerados conforme a tabela de feriados nacionais.
+Celcoin Instituição de Pagamento SA:
+Através do Aplicativo, os Usuários poderão realizar o pagamento de contas e serviços, em seu nome ou de terceiros, de títulos conveniados com a solução RECARGAPAY (o “Pagamento de Contas”). Para tal finalidade, os Usuários deverão cumprir com o procedimento estabelecido no Aplicativo e seguir os passos aí descritos para gerir o Pagamento de Contas, segundo seja o caso.
+Os meios e demais modalidades de pagamento autorizados para o Pagamento de Contas, assim como os limites aplicáveis a cada meio de pagamento selecionado pelo Usuário, serão regidos por estes Termos e Condições de Uso e pelo previsto nos termos e condições particulares, que correspondam.
+Os pagamentos de contas estão sujeitos às regras de compensação bancária do(s) banco(s) parceiro(s) da RECARGAPAY. No comprovante de pagamento, você verá o nome da Instituição Financeira que processou o pagamento.
+A RecargaPay atua como participante indireta no sistema de pagamento instantâneo do Banco Central do Brasil ("SPI"), por intermédio do Banco BTG Pactual S.A, ora participante direto do SPI, para disponibilização e efetivação do serviços de pagamento PIX aos seus Usuários.
+Para operações recebidas por meio do Pix que sejam suspeitas de fraude ou que seja verificada falha operacional nos sistemas das instituições envolvidas na transação, você autoriza a RecargaPay a devolver tais valores, bem como bloquear os recursos mantidos na sua Carteira da RecargaPay, de forma automática para a origem da transação.
+O pagamento de contas ou convênios com Cartão de Crédito ou débito estão sujeitos a um custo adicional, podendo haver isenções conforme constante na Tabela de Tarifas ou regras da assinatura Prime+.
+O usuário declara ciência de que poderá cancelar a solicitação de pagamento de boletos de cobrança realizados após as 20:00 (vinte) horas até, no máximo, as 06:00 (seis) horas da manhã do dia seguinte à data de realização da transação (não aplicável ao pagamento de boletos de consumo e guias de tributos).
+c) Serviço de recarga de crédito eletrônico para cartão de transporte público.
+Através do Aplicativo, o Usuário poderá adquirir crédito para a recarga eletrônica do seu cartão do transporte público, de acordo com as condições e para as regiões e cidades que ao tempo da recarga estejam conveniadas com a RECARGAPAY, cuja listagem é periodicamente ajustada e disponibilizada no próprio aplicativo.
+O Usuário reconhece que é unicamente responsável pelas informações inseridas na plataforma da RECARGAPAY, bem como pelas transações realizadas no aplicativo, no que diz respeito ao registro da numeração do cartão de transporte para posterior recarga de créditos, devendo, portanto, conferir todos os dados no momento do cadastro.
+A partir disso, o Usuário está ciente que, no caso de registro equivocado da numeração, e esta for válida em consulta realizada pelo sistema, ao realizar a recarga de forma equivocada não há a possibilidade de reaver/cancelar o crédito, tendo em vista que a partir do momento que a recarga é aprovada, o valor é disponibilizado imediatamente no cartão ao qual o crédito foi direcionado.
+Em todo caso, o Usuário reconhece e aceita que a única responsabilidade da RECARGAPAY é a de fornecer um espaço através do Aplicativo para que o Usuário efetue a compra de crédito eletrônico para o seu cartão de transporte público, não sendo responsável pelo bom funcionamento do cartão antes referido, nem por outras questões vinculadas ao uso do mesmo.
+d) Assinaturas especiais
+Os procedimentos de cancelamento e alteração das Assinaturas especiais estão disponíveis em: Gerenciamento de Assinaturas no App RecargaPay.
+Serviço “RecargaPay Prime+”
+A RecargaPay oferece para os usuários Prime+, em condições não aplicáveis aos usuários em período de teste inicial, o acesso à Plataforma Skeelo e a cessão definitiva de uso das cópias de obras literárias digitais aos usuários, nos formatos de livro digital (e-book) e áudio livros (audiobooks), conforme regulamento do parceiro: https://skeelo.com/termos/.
+A RecargaPay esclarece que o acesso à plataforma digital Skeelo poderá ser contratado pelos demais usuários não aderentes ao Prime+, em contrato apartado e dentro do próprio aplicativo Skeelo (disponível nas stores Apple Pay e Google Pay), através dos procedimentos no regulamento da parceira, sem qualquer participação da RecargaPay.
+A RecagaPay se reserva ao direito de aplicar um limite máximo de valor e quantidade de transações no período de um mês, podendo ou não permitir transações com valores e quantidades superiores ou inferiores aos limites pré-estabelecidos de acordo com critérios próprios de análise de risco.
+O limite de que trata o parágrafo anterior também se aplica aos pagamentos realizados através de Cartão de Crédito e destinados a outros Bancos, cartões de crédito, empréstimos e varejo a serem realizados mediante o pagamento de taxa de 2,99%** sobre o valor da operação, independentemente do valor.
+*O limite de valor transacional é concedido de acordo com a análise de perfil do cliente e também estará sujeito ao preenchimento de cadastro completo e validação de documentos, e análise de relacionamento com o usuário, com adequação às normas internas da RecargaPay, políticas de compliance e antifraude.
+**Limites não aplicáveis para pagamentos realizados na modalidade Pix.
+e) Consulta a dados cadastrais nos órgãos de proteção ao crédito
+A consulta de dados cadastrais de pessoas físicas (CPF) ou jurídicas (CNPJ) nos órgãos de proteção ao crédito somente poderá ser realizada por consulentes que com estes mantenham ou pretendam manter relação comercial ou creditícia.
+Nos termos do §1.º do art. 9.º do Decreto 7.829/2012 o usuário RECARGAPAY que pretenda fazer consulta a esses dados sensíveis, declara, para todos os fins e efeitos, preencher um dos seguintes requisitos:
+Ser pessoa natural (física) ou jurídica, nos termos da lei, que mantém ou pretende manter relação comercial com profissional(is) liberal(is) e/ou trabalhador(es) autônomo(s) e utilizar as informações apresentadas nesta consulta, especificamente, para subsidiar tal(is) decisão(ões) de negócios; ou
+Exercer as minhas atividades na condição de profissional liberal ou trabalhador autônomo.
+O usuário do aplicativo RECARGAPAY, está ciente, sob pena de responsabilização civil e criminal, que:
+As informações apresentadas nesta consulta são CONFIDENCIAIS e somente poderão ser utilizadas para fins de auxílio e subsídio nos procedimentos de decisão de negócios próprios, sendo vedada a sua comercialização ou cessão, a qualquer título;
+É expressamente proibido o armazenamento, reprodução total ou parcial e/ou divulgação das informações apresentadas nesta consulta à terceiros ou, ainda, por qualquer outro meio e/ou forma;
+As informações apresentadas nesta consulta não poderão ser utilizadas, em nenhuma hipótese, para fins ilícitos, abusivos ou, ainda, para a prática de atos atentatórios à dignidade da justiça e aos direitos de terceiros.
+O usuário do aplicativo RECARGAPAY declara, ainda, admitir que:
+As informações apresentadas nesta consulta não são desabonadoras, não devendo constituir-se em fator restritivo à concretização de negócios, responsabilizando-se integralmente por qualquer questionamento, judicial ou extrajudicial, que venha a ser apresentado nesse sentido;
+Na eventual responsabilização da RECARGAPAY, em razão do mau uso ou descumprimento das obrigações estabelecidas neste termo ou vinculada às informações apresentadas em suas consultas, ensejarão responsabilização do Usuário pelo ressarcimento de todos os custos e despesas incorridos, em especial, mas não se limitando, a custas, honorários advocatícios.
+f) Aquisição de serviços ou produtos na modalidade pós-paga
+A RECARGAPAY possibilita aos seus usuários selecionados de acordo com análise de crédito exclusiva da RECARGAPAY a efetuar compras dos produtos e serviços prestados através do aplicativo na modalidade pós-paga até os limites de prestação e de crédito atribuídos individualmente a cada usuário, os quais poderão ser alterados a qualquer tempo a exclusivo critério da RECARGAPAY.
+As compras de mercadorias e/ou serviços disponíveis no aplicativo RECARGAPAY ou estabelecimentos conveniados poderão ser parceladas ou terem o pagamento diferido para uma data fixa de vencimento, com ou sem acréscimo de encargos financeiros, nas condições que a RECARGAPAY estabelecer previamente, divulgadas no próprio aplicativo e no momento da transação.
+Taxa de serviço
+Caso o pagamento seja efetivado pelo usuário através de transferência bancária, depósito bancário, em lotéricas ou correios, ou boleto bancário até o prazo especificado pela RECARGAPAY para cada caso, a RECARGAPAY não cobrará juros, apenas a sua taxa de serviço pelo uso da modalidade pós paga no valor informado no próprio aplicativo no momento da transação e disponível no Histórico de transações.
+Caso o pagamento seja efetivado pelo usuário através de cartão de crédito, poderá ser acrescida uma cobrança de taxa, cuja natureza e valor serão informados pela RECARGAPAY no momento da aquisição do serviço.
+Atraso no pagamento
+Caso o pagamento se dê após o prazo, informado pela RECARGAPAY no momento em que foi realizada a transação, será cobrado, além da taxa de serviço aplicável, 2% de multa sobre o valor total da compra e 1% de juros ao mês.
+Caso o pagamento não seja efetuado, o usuário se declara ciente de que a RECARGAPAY poderá debitar automaticamente através de/dos cartão/ões de crédito do usuário registrado/s na RECARGAPAY, sendo acrescida uma cobrança no valor informado, de tempo em tempo, pela RECARGAPAY no próprio aplicativo. Os pagamentos efetuados somente serão considerados quitados após a compensação bancária.
+É facultado ao Usuário questionar os débitos contra ele lançados, mediante contestação dirigida à RECARGAPAY através da nossa Central de ajuda.
+g) Transferências de saldo entre Usuários (Peer-to-Peer)
+Através do Aplicativo, os Usuários poderão efetuar transferências de saldo disponível na carteira virtual da RECARGAPAY para a carteira virtual da RecargaPay de outro Usuário. A RECARGAPAY se reserva o direito de limitar o serviço no caso de detectar comportamentos fraudulentos ou realizados com má fé.
+Os descontos e promoções oferecidos pela RECARGAPAY que estiverem vigentes, não se aplicam às transações realizadas com o uso de dinheiro total ou parcialmente recebido através da transferência entre usuários (modalidade Peer-to-Peer).
+Todas as transferências entre usuários, realizadas com Cartão de Crédito, serão efetuadas mediante pagamento de taxa decorrente da operação de aporte ("Cash In") na carteira de pagamento antes da operação de transferência, conforme estabelecido na Tabela de Tarifas sobre o valor da operação, independentemente do valor.
+h) Correspondente bancário para empréstimos
+O crédito na conta de pagamento RecargaPay costuma levar até 1 dia útil para ser efetivado, contudo, em situações excepcionais, poderá ser realizado em maior prazo, conforme os termos e condições específicos.
+O usuário se declara ciente de que poderá cancelar a solicitação de empréstimo em até 07 dias corridos, a contar da data de sua concessão, desde que não tenha utilizado os valores emprestados e que possua Saldo suficiente em sua Carteira de Pagamento para cobrir os valores do empréstimo e o pagamento do IOF da transação.
+Os empréstimos serão concedidos a critério exclusivo da RecargaPay de acordo com características específicas do perfil do solicitante, incluindo análise de restrições e de risco envolvidos, e os valores concedidos poderão ser majorados ou minorados, sem aviso prévio, pela RecargaPay, com o passar do tempo.
+O Usuário autoriza desde já, de forma irretratável e irrenunciável, a RecargaPay, conforme o exclusivo critério desta, a endossar ou ceder fiduciariamente a uma Empresa Parceira parte ou todos os direitos e créditos determinados na CCB ou Contrato de Empréstimo, conforme os Termos e condições específicos, acima citados.
+i) Da Conta de Pagamento (“Carteira Virtual / Wallet”)
+Contestações e Estornos:
+Em casos de contestação de pagamentos realizados por meio de cartão de crédito que resultem na reversão ou no cancelamento da transação, os valores correspondentes serão estornados pela RecargaPay à conta de pagamento do Usuário (“Carteira Virtual/Wallet”).
+Para os casos de compras e/ou pagamentos efetivados no RECARGAPAY com subsequente contestação indevida no cartão de crédito (“chargeback”) efetuada pelo titular do cartão, a RecargaPay poderá se valer da inclusão do usuário nos cadastros de banco de dados de restrição de crédito, tais como, SCPC, Serasa entre outros caso o pagamento não seja prontamente efetivado por outra forma.
+Ao contestar uma transação operada, processada ou liquidada por meio do Aplicativo, o Usuário autoriza, de forma irrevogável e irretratável, que a RecargaPay adote, em seu nome, se necessário, as medidas cabíveis para tentar cancelar transações subsequentes intermediadas pela empresa, incluindo solicitação de estorno, reversão ou bloqueio dos valores, sempre que tecnicamente possível.
+Essa autorização será usada somente quando houver relação direta entre a transação contestada e a operação subsequente. A RecargaPay envidará esforços razoáveis para o cancelamento, sem garantia de êxito, respeitando os limites legais e operacionais do sistema de pagamentos.
+A RecargaPay não garante a efetivação do cancelamento, mas compromete-se a envidar os esforços razoáveis e diligentes para alcançar esse resultado, respeitando os limites legais e operacionais do sistema de pagamentos.
+Restrições de Uso da Wallet:
+O Usuário declara, de forma expressa, que não utilizará sua conta de pagamento ou qualquer outro produto ou serviço disponibilizado por meio do Aplicativo para realizar ou receber pagamentos relacionados a apostas ou jogos. Esta vedação se aplica integralmente a todos os produtos e serviços oferecidos pela RecargaPay, tanto para usuários pessoas físicas quanto jurídicas.
+O descumprimento desta cláusula poderá ensejar a adoção de medidas restritivas pela RecargaPay, incluindo, mas não se limitando à suspensão ou ao encerramento da conta do Usuário, por justo motivo.
+Nesse contexto, o Usuário assume integral responsabilidade por assegurar que todas as suas atividades financeiras realizadas na plataforma estejam em estrita conformidade com a legislação e a regulamentação vigentes.
+Rendimento da Wallet:
+A RecargaPay, no exercício de suas atribuições e em conformidade com as normas regulatórias vigentes, poderá aplicar automaticamente o saldo disponível na Conta de Pagamento do Usuário em títulos públicos federais.
+O Usuário reconhece e concorda que a RecargaPay poderá, a seu exclusivo critério, conceder benefícios relacionados à rentabilização dos valores mantidos em sua Conta de Pagamento, com base nos rendimentos eventualmente gerados por tais aplicações.
+Os critérios, prazos e procedimentos aplicáveis serão definidos em regulamento específico.
+Autorização para consulta e compartilhamento de informações da agenda de recebíveis:
+O Usuário autoriza, ainda, que a RecargaPay compartilhe essas informações com parceiros, representantes e terceiros contratados, desde que exclusivamente para os fins acima descritos.
+Esta autorização permanecerá válida enquanto perdurar a relação contratual entre o Usuário e a RecargaPay. O Usuário poderá revogar esta autorização a qualquer tempo, mediante solicitação expressa através dos canais oficiais de atendimento da RecargaPay, hipótese em que poderá haver impacto na continuidade da prestação de determinados serviços.
+A RecargaPay compromete-se a tratar os dados pessoais e financeiros coletados em conformidade com a legislação vigente, em especial a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), adotando medidas técnicas e administrativas adequadas para garantir a segurança, confidencialidade e integridade das informações.
+j) Cartão de Crédito RECARGAPAY
+O cartão de crédito emitido pela RECARGAPAY é um cartão de crédito, virtual ou físico, de uso pessoal e intransferível, que pode ser utilizado pelo Usuário para o pagamento de compras de bens e/ou serviços à vista ou parcelado ("Cartão de Crédito RecargaPay"), entre outras operações que estarão descritas no Contrato Cartão de Crédito RecargaPay.
+A inclusão e o uso do Cartão de Crédito RecargaPay em wallets digitais estão sujeitos às regras e condições estabelecidas por cada wallet digital. É responsabilidade do Usuário conhecer e cumprir essas regras, bem como as políticas de uso e segurança da wallet digital utilizada.
+Não obstante a observância das regras gerais do Aplicativo RECARGAPAY, as regras específicas para a ativação e uso do Cartão de Crédito RecargaPay deverão ser lidas e observadas, conforme disposto no "Contrato Cartão de Crédito RecargaPay" que deverá ser devidamente lido e aceito pelo Usuário no momento da contratação do referido Cartão dentro de sua jornada no Aplicativo.
+Este é um serviço opcional e disponível mediante solicitação do Usuário do Aplicativo RECARGAPAY.
+k) Boleto de Cobrança
+A RECARGAPAY disponibiliza a seus Usuários a funcionalidade de criação de boleto para cobrança de valores através do Aplicativo. Essa aplicação está disponível tanto para usuários Pessoa Física quanto Jurídica.
+Os Usuários poderão gerar o boleto de cobrança de forma simples e rápida seguindo dentro do Aplicativo os seguintes passos:
+1º Acessar o Aplicativo e escolher a opção "Cobrar";
+2º Escolher a opção "Boleto";
+3º Definir o valor de cobrança e preencher os dados do pagador;
+4º Confirmar a criação do boleto de cobrança;
+5º Pronto, agora é só compartilhar o boleto com o pagador da forma que desejar.
+O Usuário declara estar ciente de que a RECARGAPAY não é responsável pelos dados que o Usuário fornece para a criação do documento de cobrança. Além disso, a RECARGAPAY poderá solicitar a qualquer momento, informações detalhadas sobre qualquer boleto emitido, incluindo, mas não se limitando a razão da emissão do boleto e os documentos relacionados ao emissor.
+O Usuário deve conferir as informações antes de criar o boleto e entrar em contato com a RECARGAPAY se houver alguma divergência ou erro.
+O boleto de cobrança não pode ser utilizado para aporte na conta própria e possui limites diferenciados para cada tipo de Usuário, os quais poderão ser acessados pelo usuário durante a jornada no aplicativo.
+Por fim, o Usuário declara estar ciente de que será cobrada uma taxa por cada boleto pago no momento da compensação e uma taxa adicional por cada boleto não pago através do débito na wallet, caso o limite de boletos gratuitos por mês seja ultrapassado, as quais estão dispostas na Tabela de Tarifas.
+l) Link de Pagamento
+O cliente do Usuário que utilizar os serviços da RECARGAPAY apenas para o pagamento via Link de Pagamento gerado pelo Usuário da RECARGAPAY, não terá a criação de conta de pagamento e de chave pix de maneira automática.
+Para essa solução, a RECARGAPAY atua como subcredenciadora de credenciadoras ("Credenciadoras"), responsáveis pelo processamento das transações realizadas por meio do Link de Pagamento.
+A funcionalidade será disponibilizada na página inicial do Aplicativo, junto aos demais produtos disponíveis, sendo que o Usuário seja habilitado e credenciado ao sistema de pagamentos da RECARGAPAY, este deverá passar por uma análise de risco, seguir as normas de segurança previstas na legislação vigente e ter seu cadastro como aprovado pela RECARGAPAY.
+Ao utilizar a solução Link de Pagamento da RECARGAPAY, o Usuário:
+(i) declara que possui CPF ou CNPJ ativo e válido, que não atua em segmento ilegal e que não desenvolve atividade contrária à legislação vigente;
+(ii) autoriza a RECARGAPAY a compartilhar seus dados com a Credenciadora, para viabilizar seu credenciamento ao sistema do Credenciadora;
+(iii) realizará o preenchimento correto e repassará as informações relacionadas a descrição do valor dos produtos e serviços ofertados, bem como solicitará que seu cliente indique os dados de pagamento corretamente para efetivação da transação;
+(iv) declara ciência de que as transações realizadas através do Link de Pagamentos terão o valor mínimo e máximo indicados na respectiva tela do Aplicativo, bem como que, na hipótese de parcelamento do pagamento, o número máximo de parcelas será aquele indicado na respectiva tela do Aplicativo na qual o Usuário poderá imputá-lo;
+(v) declara ciência de que a liquidação das transações realizadas através do Link de Pagamentos será feita na sua Conta de Pagamento pela RECARGAPAY (domicílio bancário) por meio da Credenciadora, observadas as regras do arranjo de pagamento do qual a RECARGAPAY faz parte;
+(vii) autoriza o compartilhamento dos dados inseridos no Link de pagamento com a Credenciadora, bem como assume total responsabilidade pelo valor da transação, possibilidade de parcelamento, número de parcelas, tempo de disponibilidade e dados do destinatário a serem imputados;
+(viii) declara ciência e concorda que a RECARGAPAY não se responsabiliza pelo conteúdo, correção, veracidade, autenticidade, completude ou atualização dos dados que são fornecidos pelo Usuário e terceiro, ao utilizar essa funcionalidade;
+(ix) compromete-se á, sempre que solicitado, disponibilizar à RECARGAPAY todas as informações e documentos necessários para o procedimento de chargeback/disputas das transações contestadas pelos seus clientes
+(xi) reconhece que a RECARGAPAY não responde, sob hipótese alguma, pela ausência ou pelo atraso na liquidação das transações pela Credenciadora, por quaisquer danos morais, materiais, diretos ou indiretos, lucros cessantes ou perdas de receita decorrentes de qualquer falha, interrupção, mau funcionamento, atraso ou lentidão no sistema de parceiros e/ou terceiros;
+(xii) reconhece que todo sistema que depende de rede mundial de computadores está sujeito a falhas e indisponibilidade que, portanto, não acarretarão na responsabilização da RECARGAPAY e/ou da Credenciadora;
+(xvii) Ainda que haja antecipação, o Usuário permanecerá responsável pela existência, validade e regularidade das transações, inclusive em casos de chargeback, cancelamento ou estorno, nos termos deste Termo.
+O Usuário poderá ser descredenciamento do sistema de pagamentos da RECARGAPAY de forma automática e não ter mais acesso a solução Link de Pagamento nos casos de (i)
+Cancelamento da Conta de Pagamento
+: Se o Usuário cancelar sua Conta de Pagamento na RECARGAPAY, o acesso ao Link de Pagamento será automaticamente suspenso. Isso ocorre porque a Conta de Pagamento é essencial para viabilizar as transações realizadas com o Link de Pagamento; (ii)
+Descumprimento destes Termos
+: O descumprimento de qualquer obrigação prevista nestes Termos. Isso inclui, por exemplo, o uso indevido do Link de Pagamento, a realização de transações fraudulentas ou a violação de outras regras estabelecidas pela RECARGAPAY, e/ou (iii)
+Violação de Leis e Normas
+: A violação de leis e normas relacionadas à atividade do Usuário ou às operações realizadas com o Link de Pagamento também pode resultar no descredenciamento e na perda do acesso à solução. Isso inclui, por exemplo, o não cumprimento de obrigações fiscais, a lavagem de dinheiro ou outras práticas ilegais.
+A RECARGAPAY poderá, a seu exclusivo critério, suspender ou descontinuar funcionalidades específicas dos serviços de "Link de Pagamento", incluindo, mas não se limitando à aceitação de determinados meios de pagamento, em razão de alterações legais, regulatórias, operacionais, comerciais, estratégicas ou de inviabilidade técnica.
+ap To Pay da RecargaPa
+Para utilizar a solução
+O Usuário é igualmente responsável por fornecer à RecargaPay (i) informações precisas e completas sobre as transações realizadas através da solução
+, incluindo valores e descrições dos produtos ou serviços oferecidos aos seus clientes; e (ii) dados e informações dos clientes finais que efetuarem pagamentos por meio da solução
+Tap To Pay da RecargaPay
+. Além disso, o Usuário deve assegurar que os comprovantes de venda sejam devidamente enviados e entregues aos seus clientes finais, em conformidade com as exigências legais e fiscais aplicáveis.
+Além das regras gerais de uso do Aplicativo RecargaPay, devem ser observadas as regras específicas para ativação e utilização da
+, conforme estabelecido nos "Termos Gerais de Contratação de Produtos e Serviços de Pagamento e Credenciamento ao Sistema RecargaPay". Esses termos contêm as condições específicas de credenciamento e uso da solução, que devem ser lidas e aceitas pelo Usuário no momento da contratação.
+Por fim, a RecargaPay não se responsabiliza por falhas ou interrupções na solução
+decorrentes de problemas técnicos no dispositivo móvel do Usuário, incompatibilidades de software ou outras questões fora de seu controle, nem por danos ou prejuízos resultantes do uso inadequado da
+pelo Usuário ou pela violação das políticas e termos de uso estabelecidos pela RecargaPay.03. Fornecimento de dados bancários de visualização
+n) Subcorrespondente bancário para Crédito Consignado Privado
+Caso seja de interesse do Usuário, ele deverá informar à RECARGAPAY os seus Dados de Conta e autorizá-la expressamente, na qualidade de mandatária, a acessar seus Dados Financeiros Pessoais disponibilizados no sistema de internet banking das instituições financeiras.
+O Usuário está plenamente ciente e concorda que ao fornecer os seus Dados Pessoais e os seus Dados de Conta bancária à RECARGAPAY, o Usuário autoriza a RECARGAPAY a usar os robôs de busca dos Dados Financeiros Pessoais junto a cada instituição financeira informada pelo Usuário, sempre de maneira automatizada e sem qualquer possibilidade de acesso para realizar transações bancárias.
+O Usuário está ciente e concorda que a RECARGAPAY não integra e não pode ser considerada como uma extensão das instituições financeiras das quais os Dados Financeiros Pessoais são extraídos pelos sistemas automatizados de validação de dados, não sendo a RECARGAPAY responsável pelos produtos e/ou serviços oferecidos por estas, seja de maneira solidária ou subsidiária.
+A menos que esteja especificado de outra forma em casos especiais ou ofertas relacionadas a determinados produtos ou Serviços, os produtos e Serviços oferecidos através do Aplicativo devem ser pagos através de:
+Cartão de Crédito ou Débito:
+(b) A RECARGAPAY declara que os pagamentos que não forem processados pelo cartão de crédito principal cadastrado no aplicativo, sejam eles de qualquer natureza, tal como, pagamento de contas, empréstimo e afins, serão processados automaticamente através dos demais cartões cadastrados ou descontados de valores constantes na wallet do Usuário.
+Boleto Bancário:
+RECARGAPAY poderá emitir um boleto bancário o qual, ao ser pago pelo Usuário, gerará um depósito na carteira virtual do Usuário conforme o valor do boleto correspondente.
+Transferência Bancária:
+O Usuário poderá depositar dinheiro na carteira virtual mediante transferência bancária para fins de crédito na carteira virtual RECARGAPAY. Os valores disponíveis na carteira virtual poderão ser utilizados pelos Usuários para pagar os Serviços contratados através do Aplicativo.
+Depósito Bancário, em Lotéricas ou Correios:
+O Usuário poderá depositar dinheiro na carteira virtual mediante depósito em instituição bancária, lotéricas ou correios habilitados, para fins de crédito na carteira virtual RECARGAPAY. Os valores disponíveis na carteira virtual poderão ser utilizados pelos Usuários para pagar os Serviços contratados através do Aplicativo.
+Wallet Pay (Carteiras Digitais):
+A RECARGAPAY poderá permitir a realização de pagamentos por meio de carteiras digitais disponibilizadas por terceiros (“Wallet Pay”), incluindo, mas não se limitando a, Google Pay, Apple Pay e Samsung Pay, quando disponíveis e habilitados.
+A Wallet Pay consiste em tecnologia que permite ao Usuário realizar pagamentos utilizando cartão previamente cadastrado na carteira digital do respectivo provedor, mediante tokenização dos dados do cartão e autenticação realizada no dispositivo do Usuário.
+A utilização do Wallet Pay depende de: (i) dispositivo compatível; (ii) da habilitação do cartão pelo emissor; e (iii) da acessibilidade dos termos e políticas do provedor da carteira digital.
+O cadastro, a exclusão e a gestão do cartão na carteira digital são realizadas diretamente no ambiente do provedor correspondente, não sendo administrados pela RECARGAPAY.
+A RECARGAPAY não armazena dados completos do cartão, credenciais biométricas ou senhas relacionadas às carteiras digitais e não se responsabiliza por falhas técnicas, indisponibilidade, decisões de autorização, fraudes, contestações ou estornos, cuja responsabilidade seguirá as regras do respectivo arranjo de pagamento e do emissor do cartão.
+Quando o cartão utilizado for emitido pelo próprio RECARGAPAY, aplica-se às regras previstas no contrato específico do Cartão RecargaPay.
+A RECARGAPAY poderá disponibilizar aos Usuários do Aplicativo e aos pagadores que realizarem transações por meio de Link de Pagamento ("Usuário Pagador") a funcionalidade "Click to Pay", solução de checkout digital baseada no padrão internacional EMV® Secure Remote Commerce (SRC), que permite a utilização de cartões previamente cadastrados junto à respectiva bandeira participante.
+O Click to Pay funciona como um repositório digital de cartões administrados pela bandeira participante, permitindo que o Usuário e o Usuário Pagador utilizem cartões previamente cadastrados em sua conta Click to Pay sem a necessidade de inserir manualmente os dados do cartão a cada transação.
+6.2.1 Elegibilidade e Cadastro
+A identificação do Usuário e/ou do Usuário Pagador poderá ocorrer por meio do e-mail e/ou número de telefone previamente cadastrados junto à bandeira participante, podendo a jornada variar conforme a existência de cadastro ativo.
+O cadastro, a manutenção, a exclusão de cartões e a gestão do perfil Click to Pay são realizados exclusivamente na plataforma da respectiva bandeira ou nos canais do emissor do cartão, não sendo administrados pela RECARGAPAY.
+6.2.2 Disponibilidade da Funcionalidade
+A disponibilização do Click to Pay dependerá de: (i) da integração técnica da respectiva bandeira; (ii) da disponibilidade do emissor do cartão; e (iii) da habilitação do estabelecimento ou do ambiente digital para essa forma de pagamento.
+A RECARGAPAY não garante a disponibilidade contínua ou ininterrupta da funcionalidade.
+6.2.3 Autenticação e Segurança
+Determinadas transações realizadas por meio do Click to Pay poderão exigir autenticação adicional, incluindo autenticação biométrica, chaves de acesso (Passkeys), autenticação multifator ou outros mecanismos de segurança disponibilizados pela bandeira ou pelo emissor do cartão.
+A RECARGAPAY não armazena dados completos do cartão, credenciais biométricas, chaves de acesso ou senhas no contexto do Click to Pay.
+6.2.4 Responsabilidades
+(i) não é responsável pela criação, manutenção, segurança ou disponibilidade da conta Click to Pay mantida pela bandeira;
+(ii) não se responsabiliza por decisões de autorização, recusas de transação, falhas de autenticação, indisponibilidade de solução, fraudes, contestações ou estornos (estornos), cuja responsabilidade será definida conforme as regras do respectivo arranjo de pagamento;
+(iii) não se responsabiliza por problemas relacionados à qualidade, entrega ou execução de produtos e serviços adquiridos junto a terceiros.
+As transações realizadas por meio do Click to Pay, inclusive quando efetuadas via Link de Pagamento, permanecem sustentadas às regras de proteção de pagamento e às regras do emissor do cartão, inclusive no que se refere à contestação e estorno.
+Deve-se consultar o item - 12 da Política de Privacidade da RECARGAPAY sobre os procedimentos de armazenamento de informações do cartão de crédito do Usuário.
+A RECARGAPAY se reserva o direito de apresentar determinadas condições de aquisição dependendo da modalidade de pagamento selecionada pelo Usuário.
+A cessão de recebíveis do Usuário oriundos de transações de pagamento realizadas por meio da Plataforma da RecargaPay para fins da implementação dos aportes imediatos na Wallet do Usuário, nos termos do parágrafo acima, deverá observar as seguintes condições:
+Preço da Cessão: Quando o Usuário solicitar o aporte imediato de recurso em sua Wallet ou realizar o pagamento de Serviços por meio da utilização do Cartão de Crédito dentro da plataforma RecargaPay, a RECARGAPAY informará os valores que irão compor o preço da cessão de recebíveis, quando aplicável.
+Por intermédio da RECARGAPAY, provedores e/ou parceiros oferecem produtos e/ou Serviços que podem ser aceitos através do "aceite eletrônico" ao utilizar os métodos fornecidos pelo Aplicativo.
+Uma vez aceita, a oferta não pode ser desfeita pelo Usuário, exceto em circunstâncias excepcionais.
+Todas as aquisições feitas pelos Usuários devem ser condicionadas à aprovação da transação pelos operadores de pagamento selecionados pelos Usuários. Uma vez que a transação é aprovada, a RECARGAPAY prossegue com a concretização do serviço solicitado pelo usuário. Caso a transação seja rejeitada, nenhuma transação será concretizada.
+A RECARGAPAY se reserva o direito de modificar os preços e Serviços publicados no Aplicativo sem prévio aviso, assim como modificar os termos e condições para a aquisição de produtos e serviços oferecidos pelo Aplicativo.
+O Usuário declara ciência das condições destes Termos de Uso ao utilizar o aplicativo RECARGAPAY e, ainda, que por motivos regulatórios, de prevenção à lavagem de dinheiro, processo de Conheça seu cliente (KYC), legítimo interesse na proteção ao usuário e cumprimento de deveres contratuais entre a RecargaPay e seus parceiros e fornecedores, será realizada a coleta, tratamento e utilização de:
+O usuário declara ciência, também, de que seus Dados Pessoais poderão ser compartilhados com as Instituições Parceiras Acesso Digital (números de documentos de identificação, como RG e CPF, SELFIE e cópia de documentos pessoais) e Serasa Experian (número de CPF).
+Conforme adiante disposto na Política de Privacidade, as informações pessoais do Usuário aqui referidas devem ter como objetivo confirmar as ordens de pagamento e aprimorar a publicidade e informação dos produtos e Serviços oferecidos. Em nenhuma circunstância, a RECARGAPAY deve divulgar ou compartilhar informações financeiras de Usuários.
+A RECARGAPAY não vende, aluga, arrenda ou divulga as informações pessoais dos Usuários a quaisquer terceiros de outras formas que não aquelas publicadas na Política de Privacidade.
+Os dados dos usuários fornecidos à RECARGAPAY poderão ser enriquecidos por banco de dados de empresas públicas, privadas e/ou terceiras, ficando desde já previamente aprovado pelo usuário a utilização de tais dados pela RECARGAPAY, devendo os mesmos serem utilizados conforme parâmetros definidos na nossa Política de Privacidade.
+Para as transações que se constatem ser fraude, a RECARGAPAY poderá divulgar as informações de seus Usuários, sem seu prévio aviso, para empresas terceiras, sejam elas públicas e/ou privadas, tais como, mas sem se limitar, adquirentes, bancos, instituições financeiras, entre outros, com o intuito de colaborar para a apuração dos fatos que decorreram em tal fraude.
+A utilização deste Aplicativo não garante quaisquer direitos expressos ou implícitos ou licenças sobre quaisquer direitos de propriedade intelectual da RECARGAPAY ou de terceiros.
+A RECARGAPAY reserva todos os direitos de propriedade intelectual e outros direitos ao Aplicativo. É estritamente proibida a cópia, distribuição, armazenamento, manuseio ou disposição do Aplicativo.
+O Sistema Financeiro Aberto, conhecido como Open Finance, é uma iniciativa do Banco Central do Brasil ("BCB") que viabiliza, a partir da iniciação dos pagamentos, o compartilhamento padronizado de dados pessoais e transacionais ("Dados") dos Usuários entre as instituições participantes e autorizadas a funcionar pelo BCB.
+Para usufruir dos Serviços Open Finance, o Usuário deverá manifestar seu Consentimento, conforme o fluxo estabelecido no Aplicativo da RecargaPay ou das demais instituições participantes, quando exigido, conforme a modalidade do serviço.
+12.1. Acesso a Produtos de Investimento da RP FINANCEIRA
+A RECARGAPAY disponibiliza aos seus usuários, por meio do Aplicativo, a funcionalidade de acesso ao ambiente digital da
+RP FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO
+("RP FINANCEIRA")
+inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda (“CNPJ/MF”) sob o nº 44.431.743/0001-91, instituição financeira autorizada a funcionar pelo Banco Central do Brasil ("BCB"). A RP FINANCEIRA integra o conglomerado prudencial da RecargaPay, formado pelas empresas do grupo que exercem atividades financeiras reguladas e supervisionadas pelo BCB.
+O Usuário reconhece que quaisquer investimentos realizados com a RP FINANCEIRA são feitos por sua conta e risco, devendo avaliar, de forma independente, a adequação dos produtos financeiros aos seus objetivos e perfil de investimento.
+Os detalhes específicos sobre os produtos de investimento, condições operacionais, prazos, riscos, taxas e demais disposições aplicáveis estarão descritos em termos e condições específicos, disponibilizados ao Usuário pela RP FINANCEIRA no momento da contratação do respectivo produto e serviço, por meio da integração com o Aplicativo.
+12.2. Aplicações Financeiras na RP FINANCEIRA
+Nos casos em que o Usuário optar por realizar aplicações financeiras com a RP FINANCEIRA, a RECARGAPAY poderá, mediante autorização do Usuário, conforme o fluxo estabelecido no
+Termo de Adesão para Uso da Conta de Investimento RP FINANCEIRA
+operacionalizar as transferências de recursos entre a conta de pagamento do Usuário e a RP FINANCEIRA.
+Em nenhuma hipótese a RECARGAPAY gerenciará recursos dos Usuários ou deterá fundos transferidos em razão das aplicações financeiras realizadas na RP FINANCEIRA.
+12.3. Dados Compartilhados
+Para viabilizar o acesso dos Usuários ao ambiente da RP FINANCEIRA, a RECARGAPAY poderá compartilhar dados pessoais dos Usuários, como nome, CPF, endereço e informações cadastrais, estritamente para fins de atendimento a requisitos regulatórios e de compliance da RP FINANCEIRA.
+O compartilhamento de dados observará as diretrizes da Política de Privacidade disponível no endereço recargapay.com.br/privacy.
+13.1) Seguros Zurich – RecargaPay como Estipulante:
+A RECARGAPAY atua como
+13.1.1. Produtos disponíveis
+Por meio do Aplicativo, o Usuário poderá aderir às apólices coletivas estipuladas pela RECARGAPAY junto à Seguradora, que contemplam, entre outras coberturas que poderão ser oferecidas durante a vigência da parceria, proteção contra
+Roubo ou Furto Qualificado
+Saque ou Compra sob Coação
+Transações Financeiras Protegidas
+Bolsa Protegida
+13.1.2. Papel da RECARGAPAY como Estipulante:
+Na qualidade de Estipulante, a RECARGAPAY é responsável exclusivamente pela operacionalização da oferta, adesão, cobrança do prêmio e envio de comunicações aos segurados,
+não atuando como Seguradora, corretora ou intermediária financeira do seguro
+. A RECARGAPAY não assume risco do contrato de seguro, não realiza aceitação de risco, não administra sinistros, não procede ao pagamento de indenizações e não responde, em qualquer hipótese, pela cobertura securitária, pela análise ou liquidação de sinistros, ou pela prestação dos serviços de seguro propriamente ditos, que são de responsabilidade integral e exclusiva da Seguradora.
+13.1.3. Remuneração e Exclusividade:
+A RECARGAPAY, na qualidade de Estipulante, declara que é remunerada com
+45% (quarenta e cinco por cento) do Prêmio Líquido
+, a cada pagamento, a título de pró-labore. A RECARGAPAY informa, ainda, manter contrato de exclusividade com a Seguradora para comercialização dos produtos de seguro descritos nesta Seção 13.1. Tais informações são reiteradas durante a jornada de contratação, antes da efetivação da adesão.
+13.1.4. Contratação e Documentação:
+bilhete de seguro
+pelo número de WhatsApp informado durante a adesão.
+13.1.5. Cobrança do Prêmio:
+O prêmio mensal do seguro, conforme plano contratado,
+O Usuário poderá revogar a autorização de débito recorrente a qualquer momento, de forma simples e gratuita, pelos canais de atendimento da RECARGAPAY disponíveis no Aplicativo. O pedido de revogação será processado e impedirá cobranças futuras, sem prejuízo do prêmio relativo ao período de cobertura já em curso e devidamente pago.
+Qualquer alteração no valor do prêmio, na periodicidade de cobrança ou nas condições do plano será comunicada ao Usuário com antecedência prévia, antes da vigência da alteração, por meio de notificação no Aplicativo e/ou pelo e-mail cadastrado, garantindo o direito de cancelamento sem ônus antes da primeira cobrança sob as novas condições.
+13.1.6. Falta de Pagamento:
+13.1.7. Sinistros e Atendimento:
+13.1.8. Compartilhamento de Dados:
+O Usuário declara estar ciente e autoriza expressamente o compartilhamento, entre a RECARGAPAY e a Seguradora, de seus dados pessoais, cadastrais, financeiros e transacionais necessários à oferta, contratação, administração, cobrança, gestão de sinistros e renovação do seguro, bem como ao cumprimento de obrigações legais e regulatórias aplicáveis, em conformidade com a
+Lei nº 13.709/2018 (LGPD)
+e com a Política de Privacidade e Tratamento de Dados disponível em recargapay.com.br/privacy. O Usuário poderá, ainda, consultar a política de privacidade da Seguradora em www.zurich.com.br.
+13.1.9. Autonomia do Contrato de Seguro:
+O contrato de seguro firmado entre o Usuário e a Seguradora, por intermédio da RECARGAPAY enquanto Estipulante,
+é autônomo e independente dos demais produtos e serviços contratados por meio do Aplicativo
+. Nos termos da regulamentação aplicável e das condições gerais da apólice, o certificado individual poderá permanecer em vigor ainda que o Usuário perca o vínculo direto com a RECARGAPAY, desde que mantido o pagamento do prêmio e observadas as demais condições contratuais.
+13.2) Seguros Prudential – RecargaPay como Representante de Seguros
+Representante de Seguros
+13.2.1. Produtos disponíveis:
+Por meio do Aplicativo, o Usuário pessoa física poderá contratar, diretamente com a Prudential, os seguintes produtos, conforme disponibilidade: (a)
+Seguro Prestamista
+, vinculado ao empréstimo contratado por meio do Aplicativo (“Empréstimo Segurado”), com coberturas de Morte por qualquer causa e Perda de Renda, nos planos, capitais e prazos apresentados ao Usuário durante a jornada de contratação, podendo contemplar título de capitalização vinculado, com sorteio nas condições informadas na contratação; e (b)
+Seguros de Acidentes Pessoais
+, contratados de forma autônoma e não vinculada a qualquer operação de crédito, com as coberturas, planos e capitais apresentados ao Usuário durante a jornada de contratação. Outros produtos da Prudential poderão ser disponibilizados durante a vigência da parceria, observadas as condições informadas na respectiva jornada.
+13.2.2. Contratação Facultativa:
+A contratação de qualquer seguro da Prudential é
+e não constitui condição para a concessão, a aprovação, as condições ou a manutenção do empréstimo ou de qualquer outro produto ou serviço oferecido por meio do Aplicativo. O Usuário poderá contratar o empréstimo sem a contratação do Seguro Prestamista.
+13.2.3. Papel da RECARGAPAY como Representante de Seguros:
+Na qualidade de Representante de Seguros, a RECARGAPAY atua em nome e por conta da Prudential na oferta, na contratação por meios digitais, na arrecadação do prêmio e no envio de comunicações aos segurados,
+não atuando como Seguradora, corretora, estipulante ou intermediária financeira do seguro
+. A RECARGAPAY não assume risco do contrato de seguro, não realiza aceitação de risco, não regula nem liquida sinistros, não procede ao pagamento de indenizações e não responde pela cobertura securitária, que é de responsabilidade integral e exclusiva da Prudential. O pagamento do prêmio realizado pelo Usuário à RECARGAPAY tem efeito liberatório perante a Prudential.
+13.2.4. Remuneração e Exclusividade:
+13.2.5. Contratação e Documentação:
+13.2.6. Pagamento do Prêmio – Seguro Prestamista:
+O prêmio do Seguro Prestamista é
+13.2.7. Pagamento do Prêmio – Seguros de Acidentes Pessoais:
+A primeira renovação do seguro poderá ocorrer de forma automática, conforme informado na contratação. As renovações subsequentes dependerão de autorização prévia e expressa do Usuário.
+13.2.8. Falta de Pagamento – Seguros de Acidentes Pessoais:
+13.2.9. Arrependimento e Cancelamento:
+13.2.10. Sinistros e Atendimento:
+13.2.11. Compartilhamento de Dados:
+O Usuário declara estar ciente e autoriza expressamente o compartilhamento, entre a RECARGAPAY e a Prudential, de seus dados pessoais, cadastrais, financeiros e transacionais necessários à oferta, contratação, administração, cobrança, regulação de sinistros e renovação do seguro, bem como ao cumprimento de obrigações legais e regulatórias aplicáveis, em conformidade com a
+e com a Política de Privacidade e Tratamento de Dados disponível em recargapay.com.br/privacy. O Usuário poderá, ainda, consultar a política de privacidade da Prudential em www.prudential.com.br.
+13.2.12. Vigência e Autonomia:
+O Seguro Prestamista é vinculado ao Empréstimo Segurado e vigora pelo prazo nele previsto, nos termos das condições gerais da apólice. Os Seguros de Acidentes Pessoais
+são autônomos e independentes de quaisquer operações de crédito e dos demais produtos e serviços contratados por meio do Aplicativo
+, permanecendo em vigor enquanto mantido o pagamento do prêmio e observadas as demais condições contratuais.
+Links ou Hyperlinks direcionados para o Aplicativo: A inclusão de qualquer "hyperlink" ou link em uma página da web que não seja o Aplicativo, direcionado para qualquer página da web do Aplicativo, deve ser feita somente com expresso consentimento da RECARGAPAY.
+Em nenhuma hipótese a RECARGAPAY deve ser considerada responsável pelos conteúdos ou informações das páginas da web que contêm links para o Aplicativo. O fato de uma página da web fornecer um hyperlink para o Aplicativo não implica que a RECARGAPAY tenha conhecimento de tal informação ou que a RECARGAPAY esteja relacionada aos proprietários da página da web que contém o link.
+A RECARGAPAY se reserva o direito de solicitar a remoção de quaisquer links contidos em uma página da web que não o Aplicativo, a qualquer momento, sem motivo ou aviso prévio. A pessoa responsável pela página da web que contém o link direcionado para o Aplicativo terá 48 horas a partir da solicitação da RECARGAPAY para remover tal link.
+Links, Hyperlinks ou Banners contidos nas páginas do Aplicativo: Os hyperlinks ou links contidos nas páginas do Aplicativo, direcionados para páginas da Web de terceiros, têm como objetivo melhorar a experiência de navegação do Usuário através do Aplicativo e oferecer-lhes ferramentas, conteúdos e Serviços oferecidos por terceiros que não têm relação com a RECARGAPAY.
+O acesso e utilização das páginas da web que contêm link nas páginas do Aplicativo devem ser de responsabilidade exclusiva do Usuário, o qual deve tomar todas as medidas de precaução necessárias adequadas ao tipo de serviço, conteúdo acessado ou produto adquirido.
+Qualquer Usuário que quiser denunciar como imprópria uma página da web que contenha um link através do Aplicativo, poderá fazê-lo através do mecanismo de denúncia localizado em "À disposição do Usuário", através do Aplicativo.
+Os usuários têm o direito de acessar, editar suas informações e cancelar sua conta, através do seguinte link: recargapay.com.br/contato.
+Poderão ainda, a qualquer tempo, solicitar à RECARGAPAY, o histórico das movimentações e/ou transações efetivadas desde janeiro de 2018, através do link: recargapay.com.br/fale-conosco.
+De qualquer modo, os usuários poderão suspender os serviços aos que estejam inscritos através do procedimento de cancelamento previsto para cada caso em particular.
+Sem prejuízo de qualquer outra medida considerada apropriada, a RECARGAPAY se reserva o direito de, temporária ou permanentemente, suspender, bloquear ou excluir a conta do Usuário, caso este:
+Infrinja leis, direitos de terceiros, política pública, costumes de moral e ética, ou qualquer provisão contida nos Termos e Condições de Uso, Política de Privacidade ou que agrida qualquer outra disposição contida através do Aplicativo.
+Não cumpra com os compromissos assumidos;
+Indícios de fraude, em qualquer dos serviços oferecidos no Aplicativo, de qualquer ato ilegalde descumprimento, desvirtuamento da legislação, regulamentação aplicável, deste Termo de Condições ou de outros regulamentos e contratos publicados ou firmados com a RecargaPay ou seus parceiros;
+Transações em desacordo com o perfil de utilização da conta pelo usuário;
+Caso o usuário venha comprometer, por qualquer forma, a imagem da RECARGAPAY;
+Uso de cartões de crédito para adiar o pagamento de faturas de outros cartões de crédito via operação de pagamento pelo App.
+Cadastros cujo titular é relativamente capaz (maiores de 16 e menores de 18 anos);
+Caso seja constatada a criação de boletos, que não sejam de pagamento de contas ou compras, em outras instituições de modo a criar artifícios abusivos para obtenção de descontos e cashback destinados ao mesmo beneficiário.
+A critério da RECARGAPAY seja considerado como tendo agido de maneira fraudulenta ou má-fé, a propagação de conteúdo ilícito ou que possa ser considerado inadequado, difamatório, abusivo ou obsceno, bem como material publicitário, comercial ou de divulgação não solicitado.
+Caso a identidade do USUÁRIO não possa ser provada ou qualquer informação por ele fornecida esteja errada, caso o CPF do USUÁRIO esteja cancelado, pendente de regularização ou suspenso perante a Receita Federal do Brasil.
+A RECARGAPAY reserva-se o direito de, unilateralmente, promover o cancelamento / bloqueio de contas em caso de desinteresse comercial.
+Em casos de suspeita de fraude a RecargaPay poderá bloquear temporariamente recursos da Carteira de Pagamento do usuário para averiguações.
+No caso de a conta de um USUÁRIO estar temporariamente suspensa ou definitivamente cancelada, todos os produtos adquiridos e ofertas feitas devem ser removidas do sistema, sem que o USUÁRIO possa se insurgir de qualquer forma ou fazer quaisquer reclamações.
+Até o limite permitido por lei, os Serviços, conteúdo e o Aplicativo são fornecidos tal como se encontram, sem garantias de qualquer tipo, sejam explícitas ou implícitas, incluindo, mas não se limitando a, garantias implícitas de comercialização, adequação por um motivo especial ou não violação.
+Em nenhum caso, a RECARGAPAY pode ser responsabilizada com relação ao Aplicativo ou aos Serviços por (1) quaisquer danos diretos, indiretos, incidentais, punitivos ou decorrentes de qualquer natureza; (2) danos por perda de uso, lucros, dados, imagens, conteúdo do Usuário ou outros elementos intangíveis; ou (3) danos por utilização não autorizada, não cumprimento do Aplicativo, erros ou omissões.
+O download do Aplicativo e o registro através do mesmo é livre de cobrança. Sempre que os Usuários adquirem um produto ou Serviço, eles devem pagar o preço listado no Aplicativo.
+Acesse aqui nosssa TABELA DE TARIFAS
+Qualquer notificação ou comunicação requerido ou permitido por estes Termos e Condições de Uso deve ser feito por escrito, ao Usuário para o endereço ou e-mail diretamente fornecido pelo Usuário nos formulários de cadastro.
+Todas as comunicações que consistem em notificações e mensagens publicados através do Aplicativo ou enviados durante o curso do serviço, que têm como objetivo informar os Usuários sobre determinadas questões, também devem ser consideradas como tendo sido devidamente atendidas e recebidas.
+a) Os códigos promocionais
+RECARGAPAY poderá, segundo seu exclusivo critério, criar códigos que possam ser trocados por crédito para recargas ou outros itens ou benefícios relacionados aos Serviços, sujeitos a qualquer condição adicional estabelecida pela RECARGAPAY com base em cada código de cupom ("Códigos Promocionais").
+Os valores promocionais creditados na carteira do usuário expiram em 30 dias contados do crédito caso o usuário não os utilize na aquisição dos produtos/serviços RECARGAPAY nesse prazo.
+b) Outras promoções
+Todas as promoções terão suas respectivas validades especificadas em suas campanhas promocionais e poderão expirar antes que o usuário as utilize. Caso não haja previsão de prazo de vigência na campanha promocional, fica estabelecido que a validade será de 30 (trinta) dias da primeira veiculação da promoção.
+RECARGAPAY pode dispor de termos específicos e condições particulares para regular o acesso a essas ações e aos prêmios outorgados.
+RECARGAPAY se reserva o direito de reter, estornar ou deduzir o crédito ou outros itens ou benefícios obtidos através da utilização de Promoções pelo Usuário ou qualquer outro usuário, caso a RECARGAPAY verifique ou suspeite que o uso ou troca de prêmios foi feito de forma errônea, ilegal, fraudulenta, ou em desacordo com os termos da Promoção ou os presentes Termos e Condições de Uso.
+c) Conteúdo fornecido pelo usuário
+d) Cashbacks e promoções
+A RecargaPay poderá, a seu critério, promover campanhas promocionais com o objetivo de conceder benefícios de cashback aos usuários. Os critérios, condições e requisitos para a participação em cada campanha serão especificados em cada ação promocional, podendo variar de acordo com a natureza e objetivos de cada campanha.
+Cada promoção será regida por regras específicas, as quais o usuário deverá atender para ser elegível ao benefício de cashback. A RecargaPay se reserva o direito de alterar ou encerrar qualquer campanha a qualquer momento, conforme sua conveniência, sem aviso prévio aos usuários.
+Considera-se “Conglomerado RecargaPay” o conglomerado prudencial da RecargaPay, formado pelas empresas do grupo que exercem atividades financeiras reguladas e supervisionadas pelo Banco Central do Brasil, incluindo, mas não se limitando à RP FINANCEIRA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO.
+Após a compensação, amortização ou retenção, o valor correspondente será deduzido imediatamente do saldo disponível, crédito ou investimento em seu nome, e você reconhece e concorda que estará quitado ou parcialmente liquidado na proporção deduzida.
+Poderá também, a RECARGAPAY, a seu exclusivo critério, inativar qualquer carteira, com ou sem crédito, que não tenha tido qualquer movimentação no período de 03 (três) meses.
+Estes Termos e Condições de Uso e a relação entre a RECARGAPAY e o Usuário serão regidos pelas leis da República Federativa do Brasil. As Partes elegem o Foro da Comarca da Capital do Estado de São Paulo como sendo o único competente para dirimir quaisquer litígios e/ou demandas que venham a envolver as Partes em relação aos Serviços.
+A incapacidade ou a mera liberalidade em não fazer cumprir quaisquer disposições destes Termos e Condições de Uso não constitui renúncia de direitos, podendo ser exigido o seu cumprimento em qualquer momento.
+Caso qualquer disposição destes Termos de Uso for considerada inexequível ou inválida, essa disposição será isoladamente invalidada e não atingirá o restante das disposições destes Termos e Condições de Uso.
+ACESSO DIGITAL TECNOLOGIA DA INFORMAÇÃO S.A.
+05.563.165/0001-95
+Praça Gen. Gentil Falcão, nº 108, Cidade Monções, São Paulo/SP, CEP: 04571-150
+BANCO ITAÚ UNIBANCO S.A.
+60.701.190/0001-04
+Praça Alfredo Egydio de Souza Aranha, nº 100, Torre Itaúsa, São Paulo/SP, CEP: 04344-902
+BANCO RENDIMENTO S.A.
+68.900.810/0001-38
+Rua Lauro Muller, nº 116, Sala 1801, Botafogo, Rio de Janeiro/RJ, CEP: 22290-160
+CELCOIN INSTITUIÇÃO DE PAGAMENTO S.A.
+13.935.893/0001-09
+Alameda Xingu, nº 350, CJ 1604 Sala 02, Alphaville, Barueri – SP
+COMPANHIA SECURITIZADORA DE CRÉDITOS FINANCEIROS VERT - RECARGAPAY
+30.545.324/0001-76
+Rua Cardeal Arcoverde, nº 2365, Pinheiros, São Paulo/SP, CEP: 05407-003
+RECARGAPAY | FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+40.919.667/0001-07
+Praia de Botafogo, nº 228, Sala 907, Botafogo, São Paulo/SP, CEP: 22250-040
+RECARGAPAY | FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS EMPRÉSTIMOS I
+37.035.913/0001-53
+Av. Brig. Faria Lima, nº 1355, 3º andar, Jardim Paulistano, São Paulo/SP, CEP: 01452-002
+REDECARD S/A (REDE)
+01.425.787/0001-04
+Rua Tenente Mauro de Miranda, nº 36, Bloco D, 7º andar, São Paulo/SP, CEP: 04345-030
+RP FINANCEIRA S.A. - SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO
+44.431.743/0001-91
+Avenida Brigadeiro Faria Lima, nº 4055, 1º andar, Conjunto n. 1-106, Itaim Bibi, São Paulo/SP, CEP: 04538-133
+62.173.620/0001-80
+Av. Dr. Heitor José Reali, 360, São Carlos/SP, CEP: 13571-385
+BULL TECNOLOGIA DE CRÉDITO S.A
+61.016.293/0001-90
+Rua Funchal, nº 411, 4º andar, Salas 30 e 32, Vila Olímpia, São Paulo/SP, CEP 04551-060
+VIA CAPITAL – SOCIEDADE DE CRÉDITO DIRETO S.A.
+48.632.754/0001-90
+Avenida Bernardo Monteiro, nº 1.563, 5º Andar, Sala 501, Funcionários, Belo Horizonte/MG, CEP 30.150-902
+Para acessar os contratos, regulamentos e demais declarações referentes aos produtos e serviços da RP Financeira, consulte os documentos completos disponíveis nos links abaixo:
+Termo de Adesão e Ciência de Riscos de Produtos de Renda Fixa - PF e PJ
+Termo de Adesão para Uso da Conta de Investimento RP FINANCEIRA - PF
+Termo de Adesão para Uso da Conta de Investimento RP FINANCEIRA - PJ
+Para acessar as regras e demais informações sobre os nossos produtos, serviços e condições promocionais, acesse os documentos completos através dos links abaixo:
+Contrato/Regulamento
+Link de Acesso
+Cartão de Crédito RecargaPay
+Rendimento Carteira
+Termos de Cadastramento do Usuário Pessoa Jurídica
+Demais Regulamentos
+Em caso de dúvidas, reclamações e sugestões, o usuário poderá entrar em contato com a RecargaPay através dos seguintes canais de atendimento:
+SAC: https://recargapay.com.br/contato
+Ouvidoria: 0800 202 0019
+Baixar o app grátis
+Fale com a gente
+Acesse nossa Central de ajuda, 24h por dia.
+Ouvidoria 0800 202 0019 De segunda a sexta das 9h às 17h.
+Termos e condições
+Seja um parceiro
+Proteção garantida
+Acessibilidade
+Integridade e Transparência
+Estrutura de Liquidez
+Segurança Cibernética
+Demonstrações Financeiras
+Socioambiental
+Divulgação responsável
+Gestão de Continuidade de Negócios
+Baixe o App grátis
+Siga a RecargaPay
+RecargaPay no Facebook
+RecargaPay no Instagram
+RecargaPay no Twitter
+RecargaPay no LinkedIn
+RecargaPay no YouTube
+A RecargaPay é uma Instituição de Pagamento conforme normas do Banco Central, emissora de moeda eletrônica que gerencia contas de pagamento do tipo pré-paga e pós-paga.
+CNPJ: 11.275.560/0001-75. Endereço: Avenida Brigadeiro Faria Lima, nº 4055, 1º andar, Conjunto n. 1-106, Itaim Bibi, São Paulo/SP, CEP 04538-133.
+Copyright ©2026 RecargaPay Instituição de Pagamento Ltda. Todos os direitos reservados.
+Experiência do cliente que é reconhecida!
+Nosso site utiliza cookies para melhorar sua navegação. Ao seguir, você concorda com nossa Política de Privacidade.

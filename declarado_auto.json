@@ -1,8 +1,54 @@
 {
  "gerado_em": "2026-12-15",
  "evidencia": "declarado",
- "paginas": 72,
+ "paginas": 89,
  "mecanismos_observados": [
+  {
+   "instituicao": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+   "produto": "conta",
+   "fonte": "https://www.asa.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "ASA | Gerando valor através de gerações",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Pré-aprovado, sem custo de habilitação e sem cobrança se não usar."
+    },
+    {
+     "id": "garantia_real_melhora_taxa",
+     "trecho": "Use seus investimentos como garantia"
+    },
+    {
+     "id": "cambio_liquidacao_rapida",
+     "trecho": "Traga dólares de volta para o Brasil, com o câmbio para real feito na hora e o valor líquido disponível na sua conta."
+    }
+   ]
+  },
+  {
+   "instituicao": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
+   "produto": "giro",
+   "fonte": "https://www.asa.com.br/",
+   "lido_em": "2026-12-15",
+   "titulo": "ASA | Gerando valor através de gerações",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Pré-aprovado, sem custo de habilitação e sem cobrança se não usar."
+    },
+    {
+     "id": "garantia_real_melhora_taxa",
+     "trecho": "Use seus investimentos como garantia"
+    },
+    {
+     "id": "cambio_liquidacao_rapida",
+     "trecho": "Traga dólares de volta para o Brasil, com o câmbio para real feito na hora e o valor líquido disponível na sua conta."
+    }
+   ]
+  },
   {
    "instituicao": "Banco Bradesco S.A.",
    "produto": "cheque",
@@ -23,6 +69,10 @@
     {
      "id": "encargo_sobre_uso",
      "trecho": "Encargo somente sobre o valor usado"
+    },
+    {
+     "id": "validade_limite",
+     "trecho": "Limite com prazo de 60 dias de validade"
     },
     {
      "id": "data_encargo_escolhida",
@@ -52,8 +102,27 @@
      "trecho": "Antecipe o valor das suas vendas a prazo com cartão e receba à vista."
     },
     {
-     "id": "sem_garantia_adicional",
-     "trecho": "Sem garantias adicionais"
+     "id": "recebimento_d0",
+     "trecho": "Valor depositado em conta no mesmo dia."
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "bem",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/imoveis/index.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Bradesco Empresas e Negócios",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "prazo_longo",
+     "trecho": "Até 48 meses para pagar"
+    },
+    {
+     "id": "carencia_primeira_parcela",
+     "trecho": "Até 62 dias de carência para pagamento da 1ª Parcela"
     }
    ]
   },
@@ -69,6 +138,41 @@
     {
      "id": "plataforma_pj",
      "trecho": "CONHEÇA OS CARTÕES VANTAGENS DOS CARTÕES PORTAL CARTÕES PJ SALA VIP SERVIÇOS SOLUÇÕES DE PAGAMENTO PORTAL DE PAGAMENTOS B2B"
+    },
+    {
+     "id": "pontos_programa",
+     "trecho": "Sua empresa recebe pontos pelas despesas e pode escolher a melhor forma de usar."
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "cartao-s60",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/parcerias-e-oportunidades/index.shtm#cartorios",
+   "lido_em": "2026-12-15",
+   "titulo": "Parcerias e Oportunidades | Bradesco",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "carencia_primeira_parcela",
+     "trecho": "até 36 meses, já inclusa carência de até 120 dias"
+    },
+    {
+     "id": "linha_fomento",
+     "trecho": "BNDES Finame Máquinas e Equipamentos:"
+    },
+    {
+     "id": "assessoria",
+     "trecho": "Sua empresa conta com uma plataforma completa de investimentos com amplo portfólio de produtos, recomendação de carteiras com base na análise de perfil do investidor e assessoria especializa"
+    },
+    {
+     "id": "fopag_digital",
+     "trecho": "Soluções de RH - Folha de Pagamento, entre outras"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Todas as informações que a sua empresa precisa para analisar o crédito de um cliente, seja ele consumidor ou empresa, de um jeito simples, fácil de usar e 100% digital."
     }
    ]
   },
@@ -94,27 +198,16 @@
      "trecho": "Encargo somente sobre o valor usado"
     },
     {
+     "id": "validade_limite",
+     "trecho": "Limite com prazo de 60 dias de validade"
+    },
+    {
      "id": "data_encargo_escolhida",
      "trecho": "Escolha a data de pagamento dos encargos"
     },
     {
      "id": "contratacao_digital_produto",
      "trecho": "A contratação pode ser feita diretamente nas agências do Bradesco, bem como pelo app PJ"
-    }
-   ]
-  },
-  {
-   "instituicao": "BANCO BRADESCO SA",
-   "produto": "conta",
-   "fonte": "https://banco.bradesco/html/classic/produtos-servicos/tipos-de-conta/index.shtm",
-   "lido_em": "2026-12-15",
-   "titulo": "Bradesco – Para Você | Tipos de Contas",
-   "escopo": "produto",
-   "produtos_da_pagina": 1,
-   "achados": [
-    {
-     "id": "contratacao_digital_produto",
-     "trecho": "Acesse sua conta pelo Aplicativo Bradesco Ok"
     }
    ]
   },
@@ -136,8 +229,108 @@
      "trecho": "Pague a 1ª parcela em até 90 dias"
     },
     {
+     "id": "prazo_longo",
+     "trecho": "Prazo de até 6 anos para pagar"
+    },
+    {
      "id": "fopag_digital",
      "trecho": "** Somente para a Empresa que tem a Folha de Pagamento no Bradesco."
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "giro-1",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/conta-garantida.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Capital de Giro Flex | Limites em Conta-Corrente | Bradesco",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "limite_recomposto",
+     "trecho": "Crédito rotativo para o capital de giro da sua empresa"
+    },
+    {
+     "id": "encargo_sobre_uso",
+     "trecho": "Encargos somente sobre o valor usado"
+    },
+    {
+     "id": "data_encargo_escolhida",
+     "trecho": "Escolha da data de pagamento de encargos"
+    },
+    {
+     "id": "taxa_por_garantia",
+     "trecho": "Taxas especiais conforme a garantia da operação"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "ANTECIPAÇÃO DE RECEBÍVEIS Agora também pelo aplicativo Bradesco Net Empresa Celular"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "giro-2",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/limites-em-conta-corrente/limite-rotativo-flex.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Giro Empresarial Bradesco | Limites em Conta-Corrente | Bradesco",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Limite pré-aprovado para eventuais necessidades de caixa"
+    },
+    {
+     "id": "carencia_primeira_parcela",
+     "trecho": "1ª parcela em até 60 dias"
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Prazo de até 3 anos para pagar"
+    },
+    {
+     "id": "limite_recomposto",
+     "trecho": "* Antigo Limite Rotativo Flex."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "ANTECIPAÇÃO DE RECEBÍVEIS Agora também pelo aplicativo Bradesco Net Empresa Celular"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "giro-3",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/microcredito-produtivo-orientado.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Microcrédito Produtivo Orientado | Empréstimos e Financiamentos | Bradesco",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "microcredito_orientado",
+     "trecho": "Microcrédito Produtivo Orientado | Empréstimos e Financiamentos | Bradesco"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO BRADESCO SA",
+   "produto": "giro-s10",
+   "fonte": "https://banco.bradesco/html/pessoajuridica/solucoes-integradas/emprestimo-e-financiamento/credito-socioambiental.shtm",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito Socioambiental | Crédito | Bradesco",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "prazo_longo",
+     "trecho": "Prazo de até 72 meses, incluída carência de até 12 meses"
+    },
+    {
+     "id": "carencia_primeira_parcela",
+     "trecho": "Prazo de até 72 meses, incluída carência de até 12 meses"
     }
    ]
   },
@@ -222,7 +415,7 @@
    "achados": [
     {
      "id": "microcredito_orientado",
-     "trecho": "Microcrédito Produtivo Orientado"
+     "trecho": "Com o Microcrédito Produtivo Orientado (MPO), o seu negócio conta com recursos para atender as necessidades de Capital de Giro e de aquisição de equipamentos, móveis, ferramentas e demais it"
     },
     {
      "id": "iof_zero",
@@ -235,6 +428,10 @@
     {
      "id": "carencia_primeira_parcela",
      "trecho": "Prazo: o prazo é de 04 a 18 meses, com carência de até 45 dias."
+    },
+    {
+     "id": "sem_garantia_adicional",
+     "trecho": "Garantias: pessoais, podendo ser avaliada a dispensa da garantia."
     }
    ]
   },
@@ -270,16 +467,101 @@
   },
   {
    "instituicao": "BANCO INTER",
-   "produto": "cheque",
-   "fonte": "https://inter.co/tarifas/",
+   "produto": "cartao-1",
+   "fonte": "https://inter.co/pra-voce/cartoes/",
    "lido_em": "2026-12-15",
-   "titulo": "Inter | Conta gratuita e muitos outros serviços",
+   "titulo": "Cartão de Crédito Sem Anuidade Com Programa de Pontos - Inter",
    "escopo": "produto",
    "produtos_da_pagina": 1,
    "achados": [
     {
+     "id": "anuidade_por_uso",
+     "trecho": "Cartão de Crédito Sem Anuidade Com Programa de Pontos - Inter"
+    },
+    {
+     "id": "pontos_programa",
+     "trecho": "Cartão de Crédito Sem Anuidade Com Programa de Pontos - Inter"
+    },
+    {
      "id": "isencao_por_cesta",
-     "trecho": "Inter | Conta gratuita e muitos outros serviços"
+     "trecho": "Ao abrir sua conta gratuita, você já ganha o Inter Gold (crédito sujeito à análise)."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Use seu cartão de crédito Inter e ganhe pontos para trocar por cashback na conta, milhas, descontos na fatura, investimentos e cashback extra no Inter Shop."
+    },
+    {
+     "id": "pix_pj",
+     "trecho": "Aqui, você não paga mensalidades e ainda faz transferências e Pix saques ilimitados."
+    },
+    {
+     "id": "parcelamento_fatura",
+     "trecho": "Como parcelar a fatura do meu cartão Inter no Super App?"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO INTER",
+   "produto": "cartao-s10",
+   "fonte": "https://inter.co/pra-voce/cartoes/carteiras-digitais/",
+   "lido_em": "2026-12-15",
+   "titulo": "Pagamento Por Aproximação Com Carteiras Digitais é Inter!",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "pontos_programa",
+     "trecho": "E o melhor: acumule pontos para trocar por benefícios no Inter Loop!"
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Cashback extra no Inter Shop"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO INTER",
+   "produto": "cartao-s11",
+   "fonte": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
+   "lido_em": "2026-12-15",
+   "titulo": "Inter Loop: O programa de pontos e benefícios do Inter",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "pontos_programa",
+     "trecho": "Inter Loop: O programa de pontos e benefícios do Inter"
+    },
+    {
+     "id": "clube_vantagens",
+     "trecho": "o programa de benefícios e vantagens do Inter."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Acumule pontos para trocar por milhas aéreas, pagamento da fatura, cashback extra em compras no Inter Shop, dólares na Global Account, investimentos e muitas outras vantagens."
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Não tem limite de crédito pré-aprovado?"
+    }
+   ]
+  },
+  {
+   "instituicao": "BANCO INTER",
+   "produto": "giro",
+   "fonte": "https://inter.co/pra-voce/emprestimos/home-equity",
+   "lido_em": "2026-12-15",
+   "titulo": "Home Equity | Empréstimo Com Garantia de Imóvel - Inter",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "garantia_real_melhora_taxa",
+     "trecho": "Home Equity | Empréstimo Com Garantia de Imóvel - Inter"
+    },
+    {
+     "id": "portabilidade_credito",
+     "trecho": "Você pode economizar e reduzir o valor das parcelas do seu empréstimo atual."
     }
    ]
   },
@@ -293,8 +575,20 @@
    "produtos_da_pagina": 1,
    "achados": [
     {
+     "id": "credito_pre_aprovado",
+     "trecho": "Cartão BNB – crédito rotativo pré-aprovado para aquisição de bens, insumos e capital de giro - Portal Banco do Nordeste"
+    },
+    {
+     "id": "limite_recomposto",
+     "trecho": "Cartão BNB – crédito rotativo pré-aprovado para aquisição de bens, insumos e capital de giro - Portal Banco do Nordeste"
+    },
+    {
      "id": "linha_fomento",
      "trecho": "rotativo pré-aprovado com recursos do FNE para"
+    },
+    {
+     "id": "anuidade_por_uso",
+     "trecho": "Pagamento com débito da fatura em conta-corrente e isenção de anuidade."
     }
    ]
   },
@@ -308,57 +602,20 @@
    "produtos_da_pagina": 1,
    "achados": [
     {
+     "id": "credito_pre_aprovado",
+     "trecho": "Crédito rotativo pré-aprovado para aquisição de bens e capital de giro."
+    },
+    {
+     "id": "limite_recomposto",
+     "trecho": "Crédito rotativo pré-aprovado para aquisição de bens e capital de giro."
+    },
+    {
      "id": "linha_fomento",
      "trecho": "Atendimento Agências do Banco do Nordeste Unidades de Atendimento do Crediamigo Unidades de Atendimento do Agroamigo Aplicativos Soluções Digitais Seja Nosso Cliente Fale Conosco Canal de De"
     }
    ]
   },
   {
-   "instituicao": "BCO GUANABARA S.A.",
-   "produto": "antecipa",
-   "fonte": "https://www.bancoguanabara.com.br/",
-   "lido_em": "2026-12-15",
-   "titulo": "Página Inicial | Banco Guanabara",
-   "escopo": "pagina",
-   "produtos_da_pagina": 3,
-   "achados": [
-    {
-     "id": "assessoria",
-     "trecho": "Consultoria Financeira"
-    }
-   ]
-  },
-  {
-   "instituicao": "BCO GUANABARA S.A.",
-   "produto": "bem",
-   "fonte": "https://www.bancoguanabara.com.br/",
-   "lido_em": "2026-12-15",
-   "titulo": "Página Inicial | Banco Guanabara",
-   "escopo": "pagina",
-   "produtos_da_pagina": 3,
-   "achados": [
-    {
-     "id": "assessoria",
-     "trecho": "Consultoria Financeira"
-    }
-   ]
-  },
-  {
-   "instituicao": "BCO GUANABARA S.A.",
-   "produto": "cheque",
-   "fonte": "https://www.bancoguanabara.com.br/",
-   "lido_em": "2026-12-15",
-   "titulo": "Página Inicial | Banco Guanabara",
-   "escopo": "pagina",
-   "produtos_da_pagina": 3,
-   "achados": [
-    {
-     "id": "assessoria",
-     "trecho": "Consultoria Financeira"
-    }
-   ]
-  },
-  {
    "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
    "produto": "bem",
    "fonte": "https://bancomercantil.com.br/",
@@ -368,8 +625,31 @@
    "produtos_da_pagina": 2,
    "achados": [
     {
-     "id": "seguro_incluso",
-     "trecho": "Seguro Prestamista"
+     "id": "clube_vantagens",
+     "trecho": "Meu+: assistências com até 90% de desconto"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "bem-s00",
+   "fonte": "https://bancomercantil.com.br/empresas/emprestimos-e-financiamentos",
+   "lido_em": "2026-12-15",
+   "titulo": "Empréstimos e financiamentos para empresas: como contratar? | Banco Mercantil",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "clube_vantagens",
+     "trecho": "Meu+: assistências com até 90% de desconto"
+    },
+    {
+     "id": "garantia_real_melhora_taxa",
+     "trecho": "CRÉDITO COM GARANTIA DE VEÍCULOS"
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Para contratar, procure o gerente de relacionamento da sua empresa."
     }
    ]
   },
@@ -383,8 +663,8 @@
    "produtos_da_pagina": 2,
    "achados": [
     {
-     "id": "seguro_incluso",
-     "trecho": "Seguro Prestamista"
+     "id": "clube_vantagens",
+     "trecho": "Meu+: assistências com até 90% de desconto"
     }
    ]
   },
@@ -398,12 +678,93 @@
    "produtos_da_pagina": 1,
    "achados": [
     {
-     "id": "seguro_incluso",
-     "trecho": "Seguro Prestamista"
+     "id": "clube_vantagens",
+     "trecho": "Meu+: assistências com até 90% de desconto"
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Se você já tiver um limite pré-aprovado disponível no aplicativo e for aprovado, o dinheiro cai na sua conta na hora."
     },
     {
      "id": "taxa_por_relacionamento",
      "trecho": "Descontos ou até gratuidade na mensalidade da conta-corrente, de acordo com o seu relacionamento com o Banco Mercantil."
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Prazo de até 108 meses:"
+    },
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Clientes do Mercantil são isentos da Tarifa de Confecção de Cadastro!"
+    },
+    {
+     "id": "quitacao_antecipada",
+     "trecho": "Caso queira realizar a amortização de parcelas ou a quitação antecipada, você pode solicitar o boleto com o desconto proporcional de juros falando com a Mel no WhatsApp ou em nossas agências"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "giro-s00",
+   "fonte": "https://bancomercantil.com.br/emprestimos/antecipacao-saque-aniversario-fgts",
+   "lido_em": "2026-12-15",
+   "titulo": "Empréstimo FGTS: antecipe seu saque-aniversário online | Banco Mercantil",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Empréstimo FGTS: antecipe seu saque-aniversário online | Banco Mercantil Pular para o conteúdo principal"
+    },
+    {
+     "id": "clube_vantagens",
+     "trecho": "Meu+: assistências com até 90% de desconto"
+    },
+    {
+     "id": "recebimento_d0",
+     "trecho": "Antecipe seu saque-aniversário com o Mercantil e receba o dinheiro na hora"
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "giro-s01",
+   "fonte": "https://bancomercantil.com.br/emprestimos/pessoal/antecipacao-de-recebiveis",
+   "lido_em": "2026-12-15",
+   "titulo": "Empréstimo Antecipação de Recebíveis | Banco Mercantil | Banco Mercantil",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "clube_vantagens",
+     "trecho": "Meu+: assistências com até 90% de desconto"
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "e confira o seu limite pré-aprovado disponível."
+    }
+   ]
+  },
+  {
+   "instituicao": "BCO MERCANTIL DO BRASIL S.A.",
+   "produto": "giro-s02",
+   "fonte": "https://bancomercantil.com.br/portabilidade",
+   "lido_em": "2026-12-15",
+   "titulo": "Portabilidade no Mercantil: Empréstimo e Benefício INSS | Banco Mercantil",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "clube_vantagens",
+     "trecho": "Meu+: assistências com até 90% de desconto"
+    },
+    {
+     "id": "portabilidade_credito",
+     "trecho": "Portabilidade Banco Mercantil: traga seu empréstimo ou benefício"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "O processo é 100% digital e seguro, feito com a autorização no seu aplicativo da Carteira de Trabalho Digital."
     }
    ]
   },
@@ -417,8 +778,16 @@
    "produtos_da_pagina": 4,
    "achados": [
     {
+     "id": "agregacao_open_finance",
+     "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+    },
+    {
      "id": "fopag_digital",
      "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e "
     }
    ]
   },
@@ -432,8 +801,16 @@
    "produtos_da_pagina": 4,
    "achados": [
     {
+     "id": "agregacao_open_finance",
+     "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+    },
+    {
      "id": "fopag_digital",
      "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e "
     }
    ]
   },
@@ -447,12 +824,20 @@
    "produtos_da_pagina": 1,
    "achados": [
     {
+     "id": "agregacao_open_finance",
+     "trecho": "Conta completa Créditos e financiamentos Câmbio turismo Seguros Conta global Conta para menores App Safra Renegociação Open Finance Safra para médicos"
+    },
+    {
      "id": "fopag_digital",
      "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
     },
     {
      "id": "pontos_programa",
      "trecho": "Programa de pontos, salas VIP ao redor do mundo e sofisticação em cada experiência."
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Relacionamento personalizado com acesso direto ao seu gerente;"
     }
    ]
   },
@@ -466,8 +851,16 @@
    "produtos_da_pagina": 4,
    "achados": [
     {
+     "id": "agregacao_open_finance",
+     "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+    },
+    {
      "id": "fopag_digital",
      "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e "
     }
    ]
   },
@@ -481,8 +874,16 @@
    "produtos_da_pagina": 4,
    "achados": [
     {
+     "id": "agregacao_open_finance",
+     "trecho": "Open Finance: gerencie seu patrimônio com o Safra | Banco Safra"
+    },
+    {
      "id": "fopag_digital",
      "trecho": "Safra Empresas Conta corrente Cartão Safra Empresas Empréstimo e financiamentos Duplicata Escritural Novo Renegociação de dívidas Safrapay Cash Management Câmbio e Comércio Exterior Seguros "
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Através do app ou entrando em contato com o seu gerente, banker ou assessor de investimentos do Safra, para ativar o serviço e usufruir das vantagens de uma gestão financeira centralizada e "
     }
    ]
   },
@@ -504,8 +905,8 @@
      "trecho": "Outra opção é entrar em contato com o seu gerente de relacionamento, pedir por mais informações e solicitar a contratação do Limite da Conta."
     },
     {
-     "id": "contratacao_digital_produto",
-     "trecho": "Para acompanhar o ciclo do contrato, acesse o app ou internet banking Santander Empresas:"
+     "id": "limite_recomposto",
+     "trecho": "Linha de crédito rotativo, com juros apenas sobre o saldo devedor no prazo de sua existência."
     }
    ]
   },
@@ -521,6 +922,22 @@
     {
      "id": "contratacao_digital_produto",
      "trecho": "100% online, pelo App BV ou site."
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato."
+    },
+    {
+     "id": "parcela_fixa",
+     "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato."
+    },
+    {
+     "id": "clube_vantagens",
+     "trecho": "Escolha seu cartão com benefícios, de cashback a descontos, além de assistência veicular 24h."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Cartões de crédito com cashback."
     }
    ]
   },
@@ -536,6 +953,22 @@
     {
      "id": "contratacao_digital_produto",
      "trecho": "100% online, pelo App BV ou site."
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato."
+    },
+    {
+     "id": "parcela_fixa",
+     "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato."
+    },
+    {
+     "id": "clube_vantagens",
+     "trecho": "Escolha seu cartão com benefícios, de cashback a descontos, além de assistência veicular 24h."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Cartões de crédito com cashback."
     }
    ]
   },
@@ -551,6 +984,141 @@
     {
      "id": "contratacao_digital_produto",
      "trecho": "100% online, pelo App BV ou site."
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato."
+    },
+    {
+     "id": "parcela_fixa",
+     "trecho": "Pague em até 72 meses com parcelas são fixas até o fim do contrato."
+    },
+    {
+     "id": "clube_vantagens",
+     "trecho": "Escolha seu cartão com benefícios, de cashback a descontos, além de assistência veicular 24h."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Cartões de crédito com cashback."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "antecipa-1",
+   "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Capital de Giro para sua empresa | CAIXA",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "aluguel_zero",
+     "trecho": "Aluguel zero e taxas reduzidas!"
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Confira nossas condições especiais com o seu Gerente PJ CAIXA."
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Antecipe os recursos a receber do Ministério da Saúde ou do Fundo Nacional de Saúde e conte com até 120 meses para pagar em prestações fixas."
+    },
+    {
+     "id": "limite_recomposto",
+     "trecho": "Crédito rotativo destinado às empresas de qualquer porte que desejam um crédito rotativo destinado a suprir as necessidades emergenciais de capital de giro."
+    },
+    {
+     "id": "linha_fomento",
+     "trecho": "Contrate o PRONAMPE na CAIXA, a parceira das micro e pequenas empresas"
+    },
+    {
+     "id": "fundo_aval",
+     "trecho": "Crédito Especial Empresa – PEAC FGI"
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "antecipa-s10",
+   "fonte": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Solução para pagamentos e recebimentos para sua empresa | CAIXA",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "aluguel_zero",
+     "trecho": "Aluguel zero e taxas reduzidas!"
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Confira nossas condições especiais com o seu Gerente PJ CAIXA."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Economize oferecendo aos seus funcionários os benefícios do PAT (Programa de Alimentação do Trabalhador) de forma segura, prática, ágil e com gestão 100% online."
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "​Com o frotaCAIXA você realiza a gestão e o controle do abastecimento dos veículos da sua empresa e conta com cartão com limite pré-aprovado para abastecimento em mais de 10 mil postos em to"
+    },
+    {
+     "id": "antecipacao_imediata",
+     "trecho": "Receba à vista o valor das suas vendas à prazo e mantenha o fluxo de caixa da sua empresa equilibrado."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "antecipa-s11",
+   "fonte": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/recebimentos/pix-automatico/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Pix Automático | CAIXA",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "api_erp",
+     "trecho": "Troca de informações por arquivo, por api ou pelo"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Contratação 100% digital pelo Gerenciador Caixa"
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "antecipa-s12",
+   "fonte": "https://www.caixa.gov.br/empresa/pagamentos-recebimentos/recebimentos/azulzinha/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "azulzinha, a maquininha da CAIXA",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "gerente_dedicado",
+     "trecho": "​Confira as condições de aluguel zero e taxas reduzidas com seu gerente."
+    },
+    {
+     "id": "aluguel_zero",
+     "trecho": "​Confira as condições de aluguel zero e taxas reduzidas com seu gerente."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "bem",
+   "fonte": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito CAIXA",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "garantia_real_melhora_taxa",
+     "trecho": "Você pode usar sua casa ou sua aplicação financeira como garantia e conseguir melhores condições nas linhas de empréstimo da CAIXA."
     }
    ]
   },
@@ -563,6 +1131,10 @@
    "escopo": "produto",
    "produtos_da_pagina": 1,
    "achados": [
+    {
+     "id": "limite_recomposto",
+     "trecho": "O Cheque Empresa é uma linha de crédito rotativo que dá à sua empresa agilidade necessária para as despesas do dia a dia, sejam inesperadas ou emergências."
+    },
     {
      "id": "juros_dias_uteis",
      "trecho": "Os juros são cobrados apenas pelos dias úteis de utilização do limite."
@@ -589,6 +1161,98 @@
    ]
   },
   {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "giro-2",
+   "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/credito-especial/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito Especial CAIXA Empresas - Capital de Giro",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "fopag_digital",
+     "trecho": "Com recursos de uso livre, você tem autonomia para direcionar o crédito conforme a necessidade da sua empresa – seja para equilibrar o fluxo de caixa, reforçar estoques, honrar compromissos "
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Para atender da melhor forma às necessidades do seu negócio, a CAIXA oferece opções de crédito nas modalidades pós-fixada e pré-fixada, com condições definidas conforme o perfil e porte da s"
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Capital de giro com taxas pós-fixadas indexadas à TR, com prazo de até 60 meses para pagamento."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "giro-s20",
+   "fonte": "https://www.caixa.gov.br/voce/credito-financiamento/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito CAIXA",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "garantia_real_melhora_taxa",
+     "trecho": "Você pode usar sua casa ou sua aplicação financeira como garantia e conseguir melhores condições nas linhas de empréstimo da CAIXA."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "giro-s21",
+   "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito e financiamento para sua empresa | CAIXA",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Realize a compra e a distribuição do vale-transporte dos seus colaboradores de forma rápida, descomplicada, 100% online e economize até 20% todo mês."
+    },
+    {
+     "id": "aluguel_zero",
+     "trecho": "Aluguel zero e taxas reduzidas!"
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Confira nossas condições especiais com o seu Gerente PJ CAIXA."
+    },
+    {
+     "id": "antecipacao_imediata",
+     "trecho": "Receba à vista o valor das suas vendas à prazo e mantenha o fluxo de caixa da sua empresa equilibrado."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "giro-s22",
+   "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Crédito e financiamento para sua empresa | CAIXA",
+   "escopo": "pagina",
+   "produtos_da_pagina": 2,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Realize a compra e a distribuição do vale-transporte dos seus colaboradores de forma rápida, descomplicada, 100% online e economize até 20% todo mês."
+    },
+    {
+     "id": "aluguel_zero",
+     "trecho": "Aluguel zero e taxas reduzidas!"
+    },
+    {
+     "id": "gerente_dedicado",
+     "trecho": "Confira nossas condições especiais com o seu Gerente PJ CAIXA."
+    },
+    {
+     "id": "antecipacao_imediata",
+     "trecho": "Receba à vista o valor das suas vendas à prazo e mantenha o fluxo de caixa da sua empresa equilibrado."
+    }
+   ]
+  },
+  {
    "instituicao": "CIELO S.A.",
    "produto": "conta",
    "fonte": "https://www.cielo.com.br/pix/termo-de-uso/",
@@ -600,6 +1264,29 @@
     {
      "id": "api_erp",
      "trecho": "API E-commerce Experiência de pagamento completa"
+    },
+    {
+     "id": "recebimento_d0",
+     "trecho": "Pix Receba o dinheiro na hora"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "regulam a abertura da Conta Pix na Cielo e o seu uso por meio do aplicativo Cielo Gestão (“App”)."
+    }
+   ]
+  },
+  {
+   "instituicao": "CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA",
+   "produto": "conta",
+   "fonte": "https://ajuda.infinitepay.io/pt-BR/articles/8671635-como-encerrar-minha-conta-infinitepay",
+   "lido_em": "2026-12-15",
+   "titulo": "Como encerrar minha conta InfinitePay? | Central de Ajuda da InfinitePay",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "aluguel_zero",
+     "trecho": "MaquininhaMáquina de cartão grátisAcesse sua conta 🔒"
     }
    ]
   },
@@ -613,12 +1300,24 @@
    "produtos_da_pagina": 1,
    "achados": [
     {
-     "id": "pix_pj",
-     "trecho": "Pix ilimitado e gratuito"
+     "id": "pix_venda_sem_taxa",
+     "trecho": "Venda com taxa zero no Pix"
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Limite pré-aprovado e livre de anuidade"
+    },
+    {
+     "id": "anuidade_por_uso",
+     "trecho": "Limite pré-aprovado e livre de anuidade"
     },
     {
      "id": "pontos_programa",
      "trecho": "O programa de recompensas da InfinitePay"
+    },
+    {
+     "id": "pix_pj",
+     "trecho": "Pix grátis, emissão de boletos, cartões e mais"
     },
     {
      "id": "gestao_cobranca",
@@ -682,12 +1381,12 @@
    "produtos_da_pagina": 2,
    "achados": [
     {
-     "id": "gerente_dedicado",
-     "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas."
+     "id": "contratacao_digital_produto",
+     "trecho": "Para MEI, a abertura pode ser online, conforme a cooperativa."
     },
     {
-     "id": "contratacao_digital_produto",
-     "trecho": "Pelo aplicativo e pelo Internet Banking, faz consultas, pagamentos e outras operações."
+     "id": "gerente_dedicado",
+     "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas."
     },
     {
      "id": "plataforma_pj",
@@ -702,12 +1401,24 @@
      "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
     },
     {
+     "id": "cota_capital",
+     "trecho": "Após receber o contato da equipe, envie os dados e integralize a cota de capital social."
+    },
+    {
      "id": "pix_pj",
      "trecho": "Pix PJ sem custo pelos canais digitais."
     },
     {
+     "id": "agregacao_open_finance",
+     "trecho": "Gestão no Organizador PJ via Open Finance."
+    },
+    {
      "id": "conciliacao",
      "trecho": "Receba vendas de várias máquinas de cartões na sua conta PJ do Sicredi e simplifique a conciliação do caixa."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
     },
     {
      "id": "parcelamento_fatura",
@@ -716,6 +1427,10 @@
     {
      "id": "pontos_programa",
      "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "A contratação de crédito pré-aprovado também pode estar disponível, conforme a cooperativa e perfil da empresa."
     },
     {
      "id": "taxa_por_relacionamento",
@@ -737,12 +1452,12 @@
    "produtos_da_pagina": 2,
    "achados": [
     {
-     "id": "gerente_dedicado",
-     "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas."
+     "id": "contratacao_digital_produto",
+     "trecho": "Para MEI, a abertura pode ser online, conforme a cooperativa."
     },
     {
-     "id": "contratacao_digital_produto",
-     "trecho": "Pelo aplicativo e pelo Internet Banking, faz consultas, pagamentos e outras operações."
+     "id": "gerente_dedicado",
+     "trecho": "Com a conta empresarial do Sicredi, você conta com um gerente e agências próximas."
     },
     {
      "id": "plataforma_pj",
@@ -757,12 +1472,24 @@
      "trecho": "Gestão eficiente de folha de pagamento, soluções de cobrança acesso multiusuário pelo Organizador PJ."
     },
     {
+     "id": "cota_capital",
+     "trecho": "Após receber o contato da equipe, envie os dados e integralize a cota de capital social."
+    },
+    {
      "id": "pix_pj",
      "trecho": "Pix PJ sem custo pelos canais digitais."
     },
     {
+     "id": "agregacao_open_finance",
+     "trecho": "Gestão no Organizador PJ via Open Finance."
+    },
+    {
      "id": "conciliacao",
      "trecho": "Receba vendas de várias máquinas de cartões na sua conta PJ do Sicredi e simplifique a conciliação do caixa."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
     },
     {
      "id": "parcelamento_fatura",
@@ -771,6 +1498,10 @@
     {
      "id": "pontos_programa",
      "trecho": "Aproveite até 40 dias para pagar a fatura e acumule pontos que podem ser trocados por benefícios ou cashback na fatura."
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "A contratação de crédito pré-aprovado também pode estar disponível, conforme a cooperativa e perfil da empresa."
     },
     {
      "id": "taxa_por_relacionamento",
@@ -819,8 +1550,12 @@
      "trecho": "Abra uma conta para eles pelo App Sicoob."
     },
     {
-     "id": "isencao_por_cesta",
-     "trecho": "Conta corrente sem tarifas"
+     "id": "recebimento_d0",
+     "trecho": "Receba o dinheiro na hora para usar como quiser."
+    },
+    {
+     "id": "cota_capital",
+     "trecho": "e participação nos resultados da cooperativa."
     }
    ]
   },
@@ -842,8 +1577,12 @@
      "trecho": "Abra uma conta para eles pelo App Sicoob."
     },
     {
-     "id": "isencao_por_cesta",
-     "trecho": "Conta corrente sem tarifas"
+     "id": "recebimento_d0",
+     "trecho": "Receba o dinheiro na hora para usar como quiser."
+    },
+    {
+     "id": "cota_capital",
+     "trecho": "e participação nos resultados da cooperativa."
     }
    ]
   },
@@ -865,8 +1604,12 @@
      "trecho": "Abra uma conta para eles pelo App Sicoob."
     },
     {
-     "id": "isencao_por_cesta",
-     "trecho": "Conta corrente sem tarifas"
+     "id": "recebimento_d0",
+     "trecho": "Receba o dinheiro na hora para usar como quiser."
+    },
+    {
+     "id": "cota_capital",
+     "trecho": "e participação nos resultados da cooperativa."
     }
    ]
   },
@@ -901,6 +1644,10 @@
     {
      "id": "parcelamento_fatura",
      "trecho": "Juros de parcelamento da fatura"
+    },
+    {
+     "id": "recebimento_d0",
+     "trecho": "Tarifas do Link de Pagamento com recebimento em 1 dia"
     }
    ]
   },
@@ -914,31 +1661,12 @@
    "produtos_da_pagina": 1,
    "achados": [
     {
-     "id": "contratacao_digital_produto",
-     "trecho": "Você pode consultar as autorizações de débito automático ativas e os valores previstos para débito nos próximos dias pelo aplicativo do Nubank, em área específica da sua conta."
+     "id": "agregacao_open_finance",
+     "trecho": "Você pode consentir o compartilhamento de dados dos seus produtos e serviços financeiros em outras instituições por meio do ecossistema do Open Finance."
     },
     {
      "id": "gestao_cobranca",
      "trecho": "ônus ou custas, despesas com registros cartoriais e gastos judiciais ou extrajudiciais, protestos, elaboração de cadastros ou outros custos para manter a segurança, manutenção, comprov"
-    }
-   ]
-  },
-  {
-   "instituicao": "PAGSEGURO",
-   "produto": "conta",
-   "fonte": "https://faq.pagbank.com.br/duvida/como-criar-uma-conta-pagbank/383#rmcl",
-   "lido_em": "2026-12-15",
-   "titulo": "Como criar uma conta PagBank? - Dúvidas | PagBank",
-   "escopo": "produto",
-   "produtos_da_pagina": 1,
-   "achados": [
-    {
-     "id": "conciliacao",
-     "trecho": "Conciliação Financeira"
-    },
-    {
-     "id": "fopag_digital",
-     "trecho": "Folha de Pagamento"
     }
    ]
   },
@@ -952,16 +1680,32 @@
    "produtos_da_pagina": 1,
    "achados": [
     {
-     "id": "linha_fomento",
-     "trecho": "Linhas BNDES e Sebrae"
+     "id": "prazo_longo",
+     "trecho": "Parcelas em até 36 meses"
     },
     {
      "id": "contratacao_digital_produto",
      "trecho": "Contrate direto pelo app ou converse com nosso time pra tirar dúvidas."
     },
     {
+     "id": "pagamento_por_retencao",
+     "trecho": "Suas vendas pagam as parcelas"
+    },
+    {
+     "id": "linha_fomento",
+     "trecho": "COM APOIO DO BNDES E DO SEBRAE"
+    },
+    {
      "id": "fundo_aval",
      "trecho": "FGI PEAC: CAPITAL DE GIRO FACILITADO PELO BNDES COM TAXAS A PARTIR DE 1,75% AO MÊS"
+    },
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Clientes elegíveis recebem uma oferta pré-aprovada de empréstimo já com valor aprovado de retenção automática, que inclui a taxa de juros e a quantidade de parcelas fixas, tudo transparente "
+    },
+    {
+     "id": "iof_no_total",
+     "trecho": "No empréstimo da Stone, o valor do IOF já está incluso no total a pagar do seu empréstimo, distribuído entre o total de parcelas."
     }
    ]
   }

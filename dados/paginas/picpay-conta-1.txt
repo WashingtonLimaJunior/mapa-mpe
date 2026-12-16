@@ -1,0 +1,71 @@
+Abra sua conta PJe divulgue seu negócio de graça.
+Venda mais com o PicPay Empresas.Conta grátis, maquininha e cartão de crédito.
+Novidade: sualoja e VendedorVirtual grátis!
+Crie sua Loja Digital com o PicPay,divulgue nas redes sociais e venda comum Agente de IA que conduz seu clienteaté o pagamento.
+Alcance mais clientes
+com PicPay Empresas.
+Divulgue seu negócio para até 70 milhões de clientes PicPay.
+button-link, primary
+tertiary, rounded-top
+DIVULGUE_SEU_NEGOCIO
+O PicPay ajuda você a vender de onde você estiver
+Envie ou receba pagamentos via Pix sem taxas extras
+Pessoa física e empresa
+Conecte suas contas e simplifique sua vida financeira
+Pra quê complicar?
+Centralize todos os seus recebimentos em uma só conta.
+O PicPay ajuda você a vender onde você estiver
+Abra uma conta gratuitamente, 100% digital, completa e sem burocracia.
+/pt-br/pj/conta-pj
+maquininha-com-nota
+Soluções de Vendas
+Venda mais com a maquininha, link de pagamento, PicPay Tap e boleto.
+/pt-br/pj/picpay-maquininha
+Dinheiro na hora e oportunidade para sua empresa chegar mais longe.
+/pt-br/pj/credito
+Soluções de Pagamento
+Pague em Parcelas - Boletos e Pix divididos em até 12x
+Para a sua empresa
+presencial ou online
+Com PicPay Empresas,
+você vende de qualquer
+/content/web-picpay/fragments/pt-br/pj/home/wrapped-teaser
+Crédito disponível para
+sua empresa crescer mais
+Com PicPay, recuperar o fôlego é rápido.
+/content/web-picpay/fragments/pt-br/pj/home/scrolling-teaser
+CREDITO_DISPONIVEL_PARA_SUA_EMPRESA
+Simplifique a gestão debenefícios e aumente oengajamento da sua equipe
+Com as soluções PicPay, os talentos são valorizados.
+Benefícios que dão mais pique para os seus colaboradores
+Antecipação Salarial PicPay
+Ofereça aos seus colaboradores acesso ao salário já trabalhado sem juros, sem custo e sem impacto no caixa da empresa.
+/content/web-picpay/pt-br/pj/beneficios#wrapped-teaser-1-item-1
+Benefícios Flexíveis PicPay
+Personalize benefícios (alimentação, refeição, mobilidade, cultura, saúde, educação) por equipe. Gestão inteligente e registro no PAT.
+/content/web-picpay/pt-br/pj/beneficios#wrapped-teaser-1-item-2
+Cartão Multibenefícios PicPay
+Cartão único: saldos e antecipação de salário sem custo. Aceito em +10M de locais. Gestão simplificada para RH e colaborador.
+Abra sua conta
+GESTAO_DE_BENEFICIOS_PJ
+Com os Cofrinhos PJ PicPay, sua empresa rende mais
+Faça o dinheiro da sua empresa render 102% do CDI todo dia útil.
+Comece a guardar
+Organize seu dinheiro por objetivo.
+/content/web-picpay/pt-br/pj/conta-pj#cofrinhos-pj
+curreny_circle_dollar
+Comece guardando apenas R$ 1,00.
+receber-dinheiro
+Resgate seu dinheiro quando precisar.
+Ver todas as notícias
+Ir para o blog
+Prepare sua loja para a Black Friday com o PicPay
+https://blog.picpay.com/pt-br/post/sobre-o-picpay/novidades/como-se-preparar-para-a-black-friday
+Como conectar contas PJ de outros bancos pelo Open Finance
+https://blog.picpay.com/pt-br/post/meu-negocio/conta-digital-pj/como-conectar-contas-pj-de-outros-bancos-pelo-open-finance
+Transferência de limite: use crédito no negócio
+https://blog.picpay.com/pt-br/post/meu-negocio/financas-corporativas/transferencia-de-limite-use-credito-no-negocio
+BLOG_NOTICIAS_PJ
+Com PicPay,a experiência é
+descomplicada.,simples.,segura.,inovadora.
+EXPERIENCIA_PICPAY_PJ

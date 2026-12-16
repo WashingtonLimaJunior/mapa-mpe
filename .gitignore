@@ -1,7 +1,10 @@
 # dado cru da coleta: 58 MB, refeito pelo pipeline
-dados/
+# git não desce em diretório excluído, então a negação precisa ser por nível
+dados/*
 !dados/paginas/
-!dados/paginas/**
+dados/paginas/*
+!dados/paginas/*.txt
+!dados/paginas/*.json
 __pycache__/
 *.pyc
 

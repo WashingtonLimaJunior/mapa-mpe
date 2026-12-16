@@ -28,7 +28,11 @@ PERFIS = {
                   "data_encargo_escolhida": 2, "antecipacao_imediata": 5, "antecipacao_automatica": 3,
                   "devolucao_encargos": 3, "parcelamento_fatura": 2, "recebimento_d0": 3,
                   "sem_garantia_adicional": 3, "taxa_por_relacionamento": 1, "iof_zero": 2,
-                  "microcredito_orientado": 3, "fundo_aval": 3, "linha_fomento": 2},
+                  "microcredito_orientado": 3, "fundo_aval": 3, "linha_fomento": 2,
+                  "pagamento_por_retencao": 5, "prazo_longo": 4, "parcela_fixa": 2,
+                  "portabilidade_credito": 4, "pix_venda_sem_taxa": 2, "iof_no_total": 1,
+                  "garantia_real_melhora_taxa": 2, "credito_pre_aprovado": 4,
+                  "quitacao_antecipada": 2, "prorrogacao_parcela": 4},
     },
     "cartao": {
         "rotulo": "Vive de vender no cartão",
@@ -36,7 +40,9 @@ PERFIS = {
         "pesos": {"antecipacao_imediata": 5, "antecipacao_automatica": 5, "recebimento_d0": 5,
                   "antecipacao_outras_credenciadoras": 4, "aluguel_zero": 4, "opt_in_agenda": 2,
                   "conciliacao": 3, "api_erp": 2, "taxa_por_relacionamento": 2,
-                  "juros_carencia_limite": 1, "pontos_programa": 1},
+                  "juros_carencia_limite": 1, "pontos_programa": 1,
+                  "pix_venda_sem_taxa": 5, "pagamento_por_retencao": 4,
+                  "cashback_compras": 2, "clube_vantagens": 1, "credito_pre_aprovado": 2},
     },
     "enxuta": {
         "rotulo": "Enxuta e digital",
@@ -44,14 +50,19 @@ PERFIS = {
         "pesos": {"contratacao_digital_produto": 5, "isencao_por_cesta": 5, "pix_pj": 4,
                   "boleto_canais": 3, "api_erp": 3, "conciliacao": 3, "multiusuario_alcada": 3,
                   "plataforma_pj": 3, "fopag_digital": 2, "anuidade_por_uso": 2,
-                  "gestao_cobranca": 2, "educacao": 1, "gerente_dedicado": 0},
+                  "gestao_cobranca": 2, "educacao": 1, "gerente_dedicado": 0,
+                  "agregacao_open_finance": 4, "pix_venda_sem_taxa": 3,
+                  "credito_pre_aprovado": 3, "cashback_compras": 2, "clube_vantagens": 1},
     },
     "investir": {
         "rotulo": "Quer investir e crescer",
         "quem": "Vai comprar máquina, veículo ou estoque grande. Prazo, garantia e funding mandam.",
         "pesos": {"linha_fomento": 5, "fundo_aval": 5, "carencia_primeira_parcela": 4,
                   "taxa_por_garantia": 3, "sem_garantia_adicional": 3, "microcredito_orientado": 3,
-                  "assessoria": 2, "gerente_dedicado": 2, "iof_zero": 2, "seguro_incluso": 1},
+                  "assessoria": 2, "gerente_dedicado": 2, "iof_zero": 2, "seguro_incluso": 1,
+                  "prazo_longo": 5, "garantia_real_melhora_taxa": 4, "parcela_fixa": 3,
+                  "portabilidade_credito": 2, "cota_capital": 2, "iof_no_total": 1,
+                  "cambio_liquidacao_rapida": 2, "quitacao_antecipada": 2, "protecao_preco": 1},
     },
 }
 
@@ -84,7 +95,9 @@ def mecanismos():
     auto = json.load(open(AUTO, encoding="utf-8"))
     por = defaultdict(dict)
     for p in auto["mecanismos_observados"]:
-        k = (norm(p["instituicao"]), p["produto"])
+        # giro, giro-1 e giro-s20 são a mesma oferta lida em páginas diferentes:
+        # a variante nasceu da expansão do corpus e precisa somar no mesmo par.
+        k = (norm(p["instituicao"]), p["produto"].split("-")[0])
         for a in p["achados"]:
             if a["id"] not in cat:
                 continue

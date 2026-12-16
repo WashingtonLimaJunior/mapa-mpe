@@ -1,0 +1,43 @@
+Abrir Conta PJ
+A conta PJ com afacilidade do PicPay
+Conta digital gratuita, maquininha esoluções pra você vender mais, com aexperiência que já conhece.
+Para sua empresa
+Pagar com PicPay e ter as melhores vantagens do mercado
+Com PicPay, fazer bons negócios é a regra.
+/content/web-picpay/fragments/pt-br/pj/conta-pj/wrapped-teaser1
+pj, primary, rounded-top
+produtos-conta-pj
+PAGAR_COM_PICPAY_PJ
+Para cada necessidade, uma solução exclusiva
+Descubra como é muito mais fácil empreender com PicPay
+Ganhe fôlego na hora de pagar as contas
+/content/web-picpay/fragments/pt-br/pj/conta-pj/banner-item-1
+Soluções pensadas para sua empresa
+/content/web-picpay/fragments/pt-br/pj/conta-pj/banner-item-2
+Facilite cobranças, cumpra obrigações e venda mais
+/content/web-picpay/fragments/pt-br/pj/conta-pj/banner-item-3
+SOLUCOES_PICPAY_PJ
+Criar cofrinhos e ter umrendimento de 102% do CDItodos os dias úteis
+O PicPay é o melhor lugar para o patrimônio da sua empresa.
+No PicPay, o patrimônio da sua empresa vale mais
+Comece com R$1 e veja seu dinheiro render 102% do CDI todo dia útil.
+Tenha tranquilidade com resgate imediato e depósitos automáticos.
+curreny_circle_dollar
+Organize o dinheiro de acordo com os objetivos da sua empresa.
+Saiba mais sobre as nossas soluções para sua empresa
+Ir para o blog
+PicPay Negócios agora é PicPay Empresas
+https://blog.picpay.com/pt-br/post/meu-negocio/conta-digital-pj/picpay-empresas
+O que é capital de giro para empresas e como calculá-lo
+https://blog.picpay.com/pt-br/post/meu-negocio/microempreendedor-individual/capital-de-giro-para-empresas
+Maquininha PicPay: como utilizar no seu negócio
+https://blog.picpay.com/pt-br/post/meu-negocio/conta-digital-pj/maquininha-picpay
+BLOG_SAIBA_MAIS_PJ
+Conta PJ completa e sem burocracia para sua empresa crescer mais
+100% digital,Transparente,Taxas competitivas,Do seu jeito,Disponível pelo computador
+Abrir conta PJ
+PRODUTOS_CONTA_PJ
+Ficou com alguma dúvida?
+Central de ajuda
+button-link, primary
+CENTRAL_DE_AJUDA_PJ

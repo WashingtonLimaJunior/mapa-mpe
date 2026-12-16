@@ -1607,6 +1607,228 @@
         "emissor"
       ],
       "evidencia_max": "declarado"
+    },
+    {
+      "id": "quitacao_antecipada",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Desconto para quitar antes",
+      "mecanismo": "Pagar adiantado abate parte dos juros que ainda não correram.",
+      "resolve": "Quem teve um mês bom reduz o custo da dívida em vez de carregar até o fim.",
+      "produtos": [
+        "giro",
+        "bem",
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "cota_capital",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Cota de capital e divisão de sobras",
+      "mecanismo": "A empresa vira associada da cooperativa, integraliza cota e participa do resultado.",
+      "resolve": "Parte do que se paga em tarifa e juros volta como sobra, o que não existe em banco comum.",
+      "produtos": [
+        "conta",
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "credito_pre_aprovado",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Limite pré-aprovado",
+      "mecanismo": "A empresa já tem valor disponível, sem nova análise a cada uso.",
+      "resolve": "Resolve o aperto no mesmo dia, sem esperar aprovação.",
+      "produtos": [
+        "giro",
+        "cheque",
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "pagamento_por_retencao",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Parcela sai das próprias vendas",
+      "mecanismo": "Todo dia uma fatia do que a empresa fatura vai abatendo a parcela, sem boleto.",
+      "resolve": "A dívida acompanha o movimento: mês fraco, desconto menor. Não quebra o caixa em data fixa.",
+      "produtos": [
+        "giro",
+        "antecipa"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "prazo_longo",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Prazo longo para pagar",
+      "mecanismo": "O banco estica o número de parcelas bem além do habitual para capital de giro.",
+      "resolve": "Parcela menor cabe no mês. Custo total sobe, mas o caixa respira.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "parcela_fixa",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Parcela fixa até o fim",
+      "mecanismo": "O valor da parcela não muda ao longo do contrato, mesmo com juros de mercado mudando.",
+      "resolve": "Dá para orçar o ano inteiro sem surpresa na planilha.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "portabilidade_credito",
+      "familia": "folego",
+      "familia_rotulo": "Fôlego de caixa",
+      "rotulo": "Trazer a dívida de outro banco",
+      "mecanismo": "A empresa transfere o saldo devedor para cá e renegocia prazo e taxa.",
+      "resolve": "Troca uma dívida cara por uma mais barata sem precisar quitar do próprio bolso.",
+      "produtos": [
+        "giro"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "garantia_real_melhora_taxa",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Imóvel ou aplicação como garantia",
+      "mecanismo": "Dando um bem ou uma aplicação em garantia, a empresa acessa taxa menor na mesma linha.",
+      "resolve": "Quem tem patrimônio parado troca risco por preço, em vez de pagar taxa de crédito sem garantia.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "clube_vantagens",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Clube de descontos e assistências",
+      "mecanismo": "Além do produto, o banco dá acesso a uma rede de parceiros com desconto e assistência.",
+      "resolve": "Corta custo fixo de serviço que a empresa contrataria fora de qualquer jeito.",
+      "produtos": [
+        "cartao",
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "cashback_compras",
+      "familia": "protecao",
+      "familia_rotulo": "Proteção e vantagens",
+      "rotulo": "Cashback nas compras",
+      "mecanismo": "Parte do que a empresa gasta no cartão volta em dinheiro.",
+      "resolve": "Reduz o custo efetivo da despesa recorrente, sem depender de resgate de pontos.",
+      "produtos": [
+        "cartao"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "agregacao_open_finance",
+      "familia": "operar",
+      "familia_rotulo": "Operar sem fricção",
+      "rotulo": "Visão das contas de outros bancos",
+      "mecanismo": "Com Open Finance, o app puxa saldo e extrato das outras instituições para uma tela só.",
+      "resolve": "A empresa fecha o caixa sem abrir cinco bancos, e o banco enxerga mais para dar limite.",
+      "produtos": [
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "pix_venda_sem_taxa",
+      "familia": "receber",
+      "familia_rotulo": "Receber mais rápido",
+      "rotulo": "Receber venda no Pix sem taxa",
+      "mecanismo": "A venda recebida por Pix não paga taxa de adquirência.",
+      "resolve": "Em ticket baixo o Pix sem taxa vale mais que qualquer desconto de maquininha.",
+      "produtos": [
+        "antecipa",
+        "conta"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "cambio_liquidacao_rapida",
+      "familia": "receber",
+      "familia_rotulo": "Receber mais rápido",
+      "rotulo": "Câmbio liquidado na hora",
+      "mecanismo": "O fechamento de câmbio cai convertido na conta no mesmo dia, sem espera de liquidação.",
+      "resolve": "Exportador de pequeno porte recebe e já usa, em vez de esperar dias pelo valor líquido.",
+      "produtos": [
+        "cambio"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
+    },
+    {
+      "id": "iof_no_total",
+      "familia": "custo",
+      "familia_rotulo": "Custo que cai com uso",
+      "rotulo": "IOF já embutido na parcela",
+      "mecanismo": "O banco inclui o IOF no valor financiado e distribui entre as parcelas.",
+      "resolve": "A empresa não leva um débito inesperado de IOF no dia da liberação.",
+      "produtos": [
+        "giro",
+        "bem"
+      ],
+      "origem": [
+        "emissor"
+      ],
+      "evidencia_max": "declarado"
     }
   ]
 }
