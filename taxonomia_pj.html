@@ -149,6 +149,26 @@ table.mx td.c{text-align:center;border-left:1px solid var(--line);font-family:va
 .prova .pl a{font-family:var(--mono);font-size:10.5px;word-break:break-all}
 .vazio{color:var(--muted);font-size:13.5px;border:1px dashed var(--line-2);padding:14px;text-align:center}
 @media (max-width:620px){.ctl>div{flex:1 1 100%}}
+.placar{border:1px solid var(--line-2);background:var(--surface);padding:14px 16px;margin-bottom:14px}
+.pl-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 20px;margin-bottom:12px}
+.pl-card{border-left:2px solid var(--accent);padding-left:11px;min-width:0}
+.pl-card b{display:block;font-family:var(--cond);font-weight:700;font-size:14.5px}
+.pl-card .n{display:block;font-family:var(--mono);font-weight:500;font-size:23px;line-height:1.15;font-variant-numeric:tabular-nums}
+.pl-card .n i{display:block;font-style:normal;font-family:var(--cond);font-weight:600;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.pl-card .pz{display:block;font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.pl-frase{margin:0;font-family:var(--serif);font-size:16px;line-height:1.45;color:var(--ink);max-width:70ch}
+.pl-aviso{margin:8px 0 0;font-size:12.5px;color:var(--muted);border-left:2px solid var(--dif);padding-left:10px;max-width:70ch}
+.filtros{margin-bottom:12px}
+tr.grow td{background:var(--surface-2);padding-top:11px;padding-bottom:9px;border-bottom:1px solid var(--line-2)}
+tr.grow b{font-family:var(--cond);font-weight:700;font-size:13px;letter-spacing:.02em}
+tr.grow span{font-size:11.5px;color:var(--muted)}
+tr.grow.dif td{box-shadow:inset 3px 0 0 var(--accent)}
+tr.grow.uni td{box-shadow:inset 3px 0 0 var(--ok2)}
+tr.grow.zero td{box-shadow:inset 3px 0 0 var(--line-2)}
+tr.grow.inc td{box-shadow:inset 3px 0 0 var(--dif)}
+tr.r-dif td.m{box-shadow:inset 3px 0 0 var(--accent)}
+tr.r-inc td.m,tr.r-inc td.m code{color:var(--muted)}
+tr.r-zero td.m{color:var(--ink-2)}
 .panh{font-family:var(--cond);font-weight:700;font-size:17px;margin:20px 0 10px;padding-bottom:4px;border-bottom:1px solid var(--line)}
 </style>
 
@@ -369,19 +389,23 @@ $("foot").textContent="Taxonomia versão "+T.versao+", criada em "+T.criada_em+
 })();
 
 /* ---- Por instituição: panorama de um banco e confronto entre bancos ---------
-   A ausência de marca nunca vira afirmação. Cada célula sabe por que está
-   vazia: lemos e não achamos, ou ainda não lemos — e de quem é a dívida. */
+   Confronto não é pôr dois lado a lado: é dizer onde diferem, quem tem o que o
+   outro não tem, e quanto dessa diferença se sustenta. Uma linha só entra na
+   conta da diferença quando as páginas dos dois lados foram lidas. Se um lado é
+   dívida de captura, a linha vai para "não dá para comparar" e não conta para
+   ninguém — senão o banco que lemos melhor ganharia por termos lido melhor. */
 (function(){
 var C=window.COMP; if(!C) return;
 function $(i){return document.getElementById(i);}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
   return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
-var MAX=4, sel=[], prod="geral", filtro="";
+var MAX=4, sel=[], prod="geral", filtro="", so="tudo";
 var INST=C.instituicoes, byK={}; INST.forEach(function(i){byK[i.chave]=i;});
 var MEC={}; C.mecanismos.forEach(function(m){MEC[m.id]=m;});
 
 function pos(v){return v==null?"":Math.round(v*100)+"%";}
 
+/* o estado de uma célula, e por que ela está vazia quando está */
 function celula(inst,pid,mid){
   var pr=inst.produtos[pid];
   if(!pr) return {cls:"de",txt:"?",t:"Produto não mapeado para esta instituição no dado regulado"};
@@ -389,6 +413,21 @@ function celula(inst,pid,mid){
   if(pr.estado==="lida") return {cls:"nao",txt:"–",t:"Página lida: não menciona este mecanismo. Não é prova de que o banco não ofereça."};
   if(pr.estado==="url_falhou") return {cls:"dn",txt:"?",t:(pr.falha?pr.falha.motivo:"página não capturada")+" — dívida do projeto"};
   return {cls:"de",txt:"?",t:"Sem endereço no dado regulado — dívida do emissor"};
+}
+
+/* classifica a linha: é diferença, é empate, ou não dá para comparar */
+function classifica(mid){
+  var dec=[], lidos=[], dev=[];
+  sel.forEach(function(k){
+    var pr=byK[k].produtos[prod];
+    if(!pr||pr.estado!=="lida"){dev.push(k);return;}
+    lidos.push(k);
+    if(pr.mec[mid]) dec.push(k);
+  });
+  var tipo = lidos.length<2 ? "inc"
+           : dec.length===lidos.length ? "uni"
+           : dec.length===0 ? "zero" : "dif";
+  return {dec:dec, lidos:lidos, dev:dev, tipo:tipo};
 }
 
 function botoesBanco(){
@@ -457,32 +496,109 @@ function panorama(){
   return h;
 }
 
+/* ---- o placar: o que a comparação concluiu, antes da tabela ---------------- */
+function placar(linhas){
+  var conta={dif:0,uni:0,zero:0,inc:0};
+  linhas.forEach(function(l){conta[l.c.tipo]++;});
+  var porBanco={};
+  sel.forEach(function(k){porBanco[k]={tem:0,base:0};});
+  linhas.forEach(function(l){
+    if(l.c.tipo==="inc") return;
+    l.c.lidos.forEach(function(k){porBanco[k].base++;});
+    l.c.dec.forEach(function(k){porBanco[k].tem++;});
+  });
+
+  var cards=sel.map(function(k){
+    var b=porBanco[k], pr=byK[k].produtos[prod];
+    var pc=pr&&pr.preco_posicao!=null?pr.preco_posicao:null;
+    return '<div class="pl-card"><b>'+esc(byK[k].curto)+'</b>'+
+      '<span class="n">'+b.tem+'<i>de '+b.base+' comparáveis</i></span>'+
+      '<span class="pz">'+(pc!=null?'preço na posição '+pos(pc):'sem preço publicado')+'</span></div>';
+  }).join("");
+
+  /* veredito em uma frase, e só do que se sustenta */
+  var frase;
+  if(!conta.dif&&!conta.uni){
+    frase="Nada a comparar aqui: nenhuma das páginas lidas declara mecanismo deste produto.";
+  }else{
+    var ord=sel.slice().sort(function(a,b){return porBanco[b].tem-porBanco[a].tem;});
+    var top=byK[ord[0]].curto, n0=porBanco[ord[0]].tem, n1=porBanco[ord[1]]?porBanco[ord[1]].tem:null;
+    frase = (n1!=null&&n0===n1)
+      ? "Empate em mecanismo declarado: "+n0+" para cada lado."
+      : esc(top)+" declara mais mecanismo que os demais aqui ("+n0+(n1!=null?" contra "+n1:"")+").";
+    var sep = conta.dif===0 ? "Nenhuma linha separa os lados"
+            : conta.dif===1 ? "1 linha separa os lados"
+            : conta.dif+" linhas separam os lados";
+    var com = conta.uni===0 ? "nenhuma é comum"
+            : conta.uni===1 ? "1 é comum"
+            : conta.uni+" são comuns";
+    frase+=" "+sep+", "+com+".";
+  }
+  /* o preço entra no veredito, porque mecanismo sem preço não decide nada */
+  var comPreco=sel.filter(function(k){var p=byK[k].produtos[prod];return p&&p.preco_posicao!=null;});
+  if(comPreco.length>1){
+    var barato=comPreco.slice().sort(function(a,b){
+      return byK[a].produtos[prod].preco_posicao-byK[b].produtos[prod].preco_posicao;})[0];
+    frase+=" No preço, "+esc(byK[barato].curto)+" está melhor colocado ("+
+      pos(byK[barato].produtos[prod].preco_posicao)+" do mercado).";
+  }
+  var aviso = conta.inc
+    ? '<p class="pl-aviso">'+conta.inc+' mecanismo'+(conta.inc===1?'':'s')+
+      ' ficaram fora da conta: de um dos lados a página não foi capturada, e diferença medida contra página não lida seria diferença inventada.</p>'
+    : '';
+  return '<div class="placar"><div class="pl-cards">'+cards+'</div>'+
+    '<p class="pl-frase">'+frase+'</p>'+aviso+'</div>';
+}
+
+var GRUPO=[
+  ["dif",  "Onde diferem", "Um lado declara e o outro não, com as duas páginas lidas. É aqui que a escolha muda."],
+  ["uni",  "Os dois lados declaram", "Mecanismo comum: não desempata, mas confirma que o produto tem."],
+  ["zero", "Nenhum declara, e lemos os dois", "Lacuna de mercado ou silêncio das páginas — não é diferencial de ninguém."],
+  ["inc",  "Não dá para comparar", "Falta página de pelo menos um lado. Fica fora do placar."]
+];
+
 function confronto(){
   var mecs=C.mecanismos.filter(function(m){return m.produtos.indexOf(prod)>=0;});
   if(!mecs.length) return '<p class="vazio">o catálogo não tem mecanismo aplicável a '+esc(C.produtos[prod])+'</p>';
-  var ordem=[], porFam={};
-  mecs.forEach(function(m){
-    if(!porFam[m.familia]){porFam[m.familia]=[];ordem.push(m);}
-    porFam[m.familia].push(m);
+  if(sel.length<2) return panorama();
+
+  var linhas=mecs.map(function(m){return {m:m, c:classifica(m.id)};});
+  var h=placar(linhas);
+
+  h+='<div class="chips filtros" id="cmp-so">'+
+    [["tudo","Tudo"],["dif","Só onde diferem"],["comp","Só o que dá para comparar"]].map(function(f){
+      return '<button type="button" data-s="'+f[0]+'" aria-pressed="'+(so===f[0])+'">'+f[1]+'</button>';
+    }).join("")+'</div>';
+
+  var mostra=linhas.filter(function(l){
+    return so==="tudo" ? true : so==="dif" ? l.c.tipo==="dif" : l.c.tipo!=="inc";
   });
-  var h='<div class="scroll"><table class="mx"><thead><tr><th class="m">Mecanismo</th>'+
+  if(!mostra.length) return h+'<p class="vazio">nenhuma linha neste filtro</p>';
+
+  h+='<div class="scroll"><table class="mx"><thead><tr><th class="m">Mecanismo</th>'+
     sel.map(function(k){return '<th class="b">'+esc(byK[k].curto)+'</th>';}).join("")+
     '</tr></thead><tbody>';
   h+='<tr class="famrow"><td>Preço · posição no mercado</td>'+sel.map(function(k){
     var pr=byK[k].produtos[prod];
     return '<td class="c">'+(pr&&pr.preco_posicao!=null?pos(pr.preco_posicao):"—")+'</td>';
   }).join("")+'</tr>';
-  ordem.forEach(function(f){
-    h+='<tr class="famrow"><td colspan="'+(sel.length+1)+'">'+esc(f.familia_rotulo)+'</td></tr>';
-    porFam[f.familia].forEach(function(m){
-      h+='<tr><td class="m">'+esc(m.rotulo)+'<code>'+esc(m.id)+'</code></td>'+
+
+  GRUPO.forEach(function(g){
+    var ls=mostra.filter(function(l){return l.c.tipo===g[0];});
+    if(!ls.length) return;
+    h+='<tr class="grow '+g[0]+'"><td colspan="'+(sel.length+1)+'"><b>'+esc(g[1])+'</b> <span>'+
+      ls.length+' · '+esc(g[2])+'</span></td></tr>';
+    ls.forEach(function(l){
+      h+='<tr class="r-'+l.c.tipo+'"><td class="m">'+esc(l.m.rotulo)+
+        '<code>'+esc(l.m.familia_rotulo)+'</code></td>'+
         sel.map(function(k){
-          var c=celula(byK[k],prod,m.id);
+          var c=celula(byK[k],prod,l.m.id);
           return '<td class="c '+c.cls+'" title="'+esc(c.t)+'">'+c.txt+'</td>';
         }).join("")+'</tr>';
     });
   });
   h+='</tbody></table></div>';
+
   var pv="";
   sel.forEach(function(k){
     var pr=byK[k].produtos[prod];
@@ -513,6 +629,10 @@ $("cmp-bancos").addEventListener("click",function(e){
 $("cmp-prod").addEventListener("click",function(e){
   var b=e.target.closest("button[data-p]"); if(!b) return;
   prod=b.getAttribute("data-p"); render();
+});
+$("cmp-saida").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-s]"); if(!b) return;
+  so=b.getAttribute("data-s"); render();
 });
 $("cmp-busca").addEventListener("input",function(e){filtro=e.target.value;botoesBanco();});
 

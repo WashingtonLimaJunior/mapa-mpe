@@ -158,6 +158,26 @@ table.mx td.c{text-align:center;border-left:1px solid var(--line);font-family:va
 .prova .pl a{font-family:var(--mono);font-size:10.5px;word-break:break-all}
 .vazio{color:var(--muted);font-size:13.5px;border:1px dashed var(--line-2);padding:14px;text-align:center}
 @media (max-width:620px){.ctl>div{flex:1 1 100%}}
+.placar{border:1px solid var(--line-2);background:var(--surface);padding:14px 16px;margin-bottom:14px}
+.pl-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 20px;margin-bottom:12px}
+.pl-card{border-left:2px solid var(--accent);padding-left:11px;min-width:0}
+.pl-card b{display:block;font-family:var(--cond);font-weight:700;font-size:14.5px}
+.pl-card .n{display:block;font-family:var(--mono);font-weight:500;font-size:23px;line-height:1.15;font-variant-numeric:tabular-nums}
+.pl-card .n i{display:block;font-style:normal;font-family:var(--cond);font-weight:600;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.pl-card .pz{display:block;font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.pl-frase{margin:0;font-family:var(--serif);font-size:16px;line-height:1.45;color:var(--ink);max-width:70ch}
+.pl-aviso{margin:8px 0 0;font-size:12.5px;color:var(--muted);border-left:2px solid var(--dif);padding-left:10px;max-width:70ch}
+.filtros{margin-bottom:12px}
+tr.grow td{background:var(--surface-2);padding-top:11px;padding-bottom:9px;border-bottom:1px solid var(--line-2)}
+tr.grow b{font-family:var(--cond);font-weight:700;font-size:13px;letter-spacing:.02em}
+tr.grow span{font-size:11.5px;color:var(--muted)}
+tr.grow.dif td{box-shadow:inset 3px 0 0 var(--accent)}
+tr.grow.uni td{box-shadow:inset 3px 0 0 var(--ok2)}
+tr.grow.zero td{box-shadow:inset 3px 0 0 var(--line-2)}
+tr.grow.inc td{box-shadow:inset 3px 0 0 var(--dif)}
+tr.r-dif td.m{box-shadow:inset 3px 0 0 var(--accent)}
+tr.r-inc td.m,tr.r-inc td.m code{color:var(--muted)}
+tr.r-zero td.m{color:var(--ink-2)}
 .panh{font-family:var(--cond);font-weight:700;font-size:17px;margin:20px 0 10px;padding-bottom:4px;border-bottom:1px solid var(--line)}
 </style>
 
@@ -377,180 +397,13 @@ $("foot").textContent="Taxonomia versão "+T.versao+", criada em "+T.criada_em+
   " · captura piloto de "+D.capturado_em+" · "+nAt+" atributos, "+nVal+" valores declarados em "+nCap+" páginas oficiais.";
 })();
 
-/* ---- Por instituição: panorama de um banco e confronto entre bancos ---------
-   A ausência de marca nunca vira afirmação. Cada célula sabe por que está
-   vazia: lemos e não achamos, ou ainda não lemos — e de quem é a dívida. */
-(function(){
-var C=window.COMP; if(!C) return;
-function $(i){return document.getElementById(i);}
-function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
-  return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
-var MAX=4, sel=[], prod="geral", filtro="";
-var INST=C.instituicoes, byK={}; INST.forEach(function(i){byK[i.chave]=i;});
-var MEC={}; C.mecanismos.forEach(function(m){MEC[m.id]=m;});
-
-function pos(v){return v==null?"":Math.round(v*100)+"%";}
-
-function celula(inst,pid,mid){
-  var pr=inst.produtos[pid];
-  if(!pr) return {cls:"de",txt:"?",t:"Produto não mapeado para esta instituição no dado regulado"};
-  if(pr.mec[mid]) return {cls:"sim",txt:"✓",t:"Declarado na página oficial"};
-  if(pr.estado==="lida") return {cls:"nao",txt:"–",t:"Página lida: não menciona este mecanismo. Não é prova de que o banco não ofereça."};
-  if(pr.estado==="url_falhou") return {cls:"dn",txt:"?",t:(pr.falha?pr.falha.motivo:"página não capturada")+" — dívida do projeto"};
-  return {cls:"de",txt:"?",t:"Sem endereço no dado regulado — dívida do emissor"};
-}
-
-function botoesBanco(){
-  var f=filtro.toLowerCase();
-  var ls=INST.filter(function(i){
-    return !f || i.curto.toLowerCase().indexOf(f)>=0 || i.nome.toLowerCase().indexOf(f)>=0;});
-  $("cmp-bancos").innerHTML=ls.map(function(i){
-    var on=sel.indexOf(i.chave)>=0;
-    var trava=(!on&&sel.length>=MAX)?" disabled":"";
-    return '<button type="button" data-k="'+esc(i.chave)+'" aria-pressed="'+on+'"'+trava+
-      ' title="'+esc(i.nome)+'">'+esc(i.curto)+'<span class="q">'+i.n_mecanismos+'</span></button>';
-  }).join("") || '<span class="vazio" style="border:0">nenhuma instituição com esse nome</span>';
-  $("cmp-n").textContent=sel.length?"· "+sel.length+" de "+MAX:"· escolha até "+MAX;
-}
-
-function botoesProduto(){
-  var h=['<button type="button" data-p="geral" aria-pressed="'+(prod==="geral")+'">Visão geral</button>'];
-  Object.keys(C.produtos).forEach(function(p){
-    if(!INST.some(function(i){return i.produtos[p];})) return;
-    var n=0; sel.forEach(function(k){if(byK[k].produtos[p])n++;});
-    h.push('<button type="button" data-p="'+esc(p)+'" aria-pressed="'+(prod===p)+'">'+
-      esc(C.produtos[p])+(sel.length>1?'<span class="q">'+n+'/'+sel.length+'</span>':'')+'</button>');
-  });
-  $("cmp-prod").innerHTML=h.join("");
-}
-
-function provaDe(pr){
-  return Object.keys(pr.mec).map(function(m){
-    var cat=MEC[m]||{rotulo:m};
-    return '<li><b>'+esc(cat.rotulo)+'</b><q>'+esc(pr.mec[m].trecho)+'</q>'+
-      '<a href="'+esc(pr.mec[m].fonte)+'" target="_blank" rel="noopener">'+esc(pr.mec[m].fonte)+'</a></li>';
-  }).join("");
-}
-
-function panorama(){
-  var h="";
-  sel.forEach(function(k){
-    var inst=byK[k];
-    h+='<h3 class="panh">'+esc(inst.nome)+'</h3>';
-    var ps=Object.keys(C.produtos).filter(function(p){return inst.produtos[p];});
-    if(!ps.length){h+='<p class="vazio">nenhum produto mapeado para esta instituição</p>';return;}
-    h+='<div class="pan">'+ps.map(function(p){
-      var pr=inst.produtos[p], n=Object.keys(pr.mec).length, corpo;
-      var preco=pr.preco_posicao!=null
-        ? '<p class="pq">preço na posição '+pos(pr.preco_posicao)+' do mercado'+
-          (pr.rotulo_preco?' · '+esc(pr.rotulo_preco):'')+'</p>'
-        : '<p class="pq">sem preço no dado regulado</p>';
-      var rot=pr.estado==="lida"?"página lida":pr.estado==="url_falhou"?"dívida nossa":"dívida do emissor";
-      if(n){
-        corpo='<ul>'+provaDe(pr)+'</ul>';
-      }else if(pr.estado==="lida"){
-        corpo='<p class="divida">Lemos a página e ela não descreve nenhum mecanismo do catálogo. '+
-          'Pode ser página institucional, ou o banco não publica o detalhe — não é prova de que o produto não os tenha.'+
-          (pr.fontes[0]?'<code>'+esc(pr.fontes[0].url)+'</code>':'')+'</p>';
-      }else{
-        corpo='<p class="divida">'+esc(pr.falha?pr.falha.motivo:"sem endereço no dado regulado")+'. '+
-          (pr.estado==="url_falhou"
-            ? "Dívida do projeto: o emissor publicou endereço e a página não veio."
-            : "Dívida do emissor: ele não publicou endereço para este produto.")+
-          (pr.falha&&pr.falha.url?'<code>'+esc(pr.falha.url)+'</code>':'')+'</p>';
-      }
-      return '<div class="pcard"><h3>'+esc(C.produtos[p])+'</h3>'+preco+
-        '<span class="est '+pr.estado+'">'+rot+(n?' · '+n+' mecanismo'+(n>1?'s':''):'')+'</span>'+corpo+'</div>';
-    }).join("")+'</div>';
-  });
-  return h;
-}
-
-function confronto(){
-  var mecs=C.mecanismos.filter(function(m){return m.produtos.indexOf(prod)>=0;});
-  if(!mecs.length) return '<p class="vazio">o catálogo não tem mecanismo aplicável a '+esc(C.produtos[prod])+'</p>';
-  var ordem=[], porFam={};
-  mecs.forEach(function(m){
-    if(!porFam[m.familia]){porFam[m.familia]=[];ordem.push(m);}
-    porFam[m.familia].push(m);
-  });
-  var h='<div class="scroll"><table class="mx"><thead><tr><th class="m">Mecanismo</th>'+
-    sel.map(function(k){return '<th class="b">'+esc(byK[k].curto)+'</th>';}).join("")+
-    '</tr></thead><tbody>';
-  h+='<tr class="famrow"><td>Preço · posição no mercado</td>'+sel.map(function(k){
-    var pr=byK[k].produtos[prod];
-    return '<td class="c">'+(pr&&pr.preco_posicao!=null?pos(pr.preco_posicao):"—")+'</td>';
-  }).join("")+'</tr>';
-  ordem.forEach(function(f){
-    h+='<tr class="famrow"><td colspan="'+(sel.length+1)+'">'+esc(f.familia_rotulo)+'</td></tr>';
-    porFam[f.familia].forEach(function(m){
-      h+='<tr><td class="m">'+esc(m.rotulo)+'<code>'+esc(m.id)+'</code></td>'+
-        sel.map(function(k){
-          var c=celula(byK[k],prod,m.id);
-          return '<td class="c '+c.cls+'" title="'+esc(c.t)+'">'+c.txt+'</td>';
-        }).join("")+'</tr>';
-    });
-  });
-  h+='</tbody></table></div>';
-  var pv="";
-  sel.forEach(function(k){
-    var pr=byK[k].produtos[prod];
-    if(!pr||!Object.keys(pr.mec).length) return;
-    pv+='<div class="pl"><b>'+esc(byK[k].curto)+'</b><ul>'+provaDe(pr)+'</ul></div>';
-  });
-  h+=pv?'<div class="prova"><h3>O que sustenta cada marca</h3>'+pv+'</div>'
-       :'<div class="prova"><h3>O que sustenta cada marca</h3><p class="vazio">nenhuma das instituições marcadas tem mecanismo declarado neste produto</p></div>';
-  return h;
-}
-
-function render(){
-  botoesBanco(); botoesProduto();
-  var o=$("cmp-saida");
-  if(!sel.length){
-    o.innerHTML='<p class="vazio">Escolha uma instituição acima. Com duas ou mais, escolha um produto para ver o confronto.</p>';
-    return;
-  }
-  o.innerHTML = prod==="geral" ? panorama() : confronto();
-}
-
-$("cmp-bancos").addEventListener("click",function(e){
-  var b=e.target.closest("button[data-k]"); if(!b||b.disabled) return;
-  var k=b.getAttribute("data-k"), i=sel.indexOf(k);
-  if(i>=0) sel.splice(i,1); else if(sel.length<MAX) sel.push(k);
-  render();
-});
-$("cmp-prod").addEventListener("click",function(e){
-  var b=e.target.closest("button[data-p]"); if(!b) return;
-  prod=b.getAttribute("data-p"); render();
-});
-$("cmp-busca").addEventListener("input",function(e){filtro=e.target.value;botoesBanco();});
-
-sel=[INST[0].chave]; render();
-
-/* a navegação marca a seção em que o leitor está */
-var alvos=[].slice.call(document.querySelectorAll("main section[id]"));
-var elos={};
-[].slice.call(document.querySelectorAll("nav.jump a")).forEach(function(a){
-  elos[a.getAttribute("href").slice(1)]=a;
-});
-if(window.IntersectionObserver && alvos.length){
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(en){
-      if(!en.isIntersecting) return;
-      var a=elos[en.target.id]; if(!a) return;
-      Object.keys(elos).forEach(function(k){elos[k].classList.remove("aqui");});
-      a.classList.add("aqui");
-    });
-  },{rootMargin:"-46px 0px -70% 0px"});
-  alvos.forEach(function(t){io.observe(t);});
-}
-})();
-</script>
+__CMPJS__</script>
 """
 
 HTML = HTML.replace("__TAX__", json.dumps(tax, ensure_ascii=False, separators=(",", ":")))
 HTML = HTML.replace("__DEC__", json.dumps(dec, ensure_ascii=False, separators=(",", ":")))
 HTML = HTML.replace("__AUTO__", json.dumps(auto, ensure_ascii=False, separators=(",", ":")))
+HTML = HTML.replace("__CMPJS__", io.open("tela_comparar.js", encoding="utf-8").read())
 HTML = HTML.replace("__COMP__", json.dumps(comp, ensure_ascii=False, separators=(",", ":")))
 io.open("taxonomia_pj.html", "w", encoding="utf-8").write(HTML)
 print("taxonomia_pj.html", len(HTML), "bytes ·", len(tax["atributos"]), "atributos ·",
