@@ -32,7 +32,7 @@ PADROES = {
     "juros_carencia_limite": r"\b(?:at[ée]\s*)?\d{1,2}\s*dias?\s+sem\s+juros",
     "juros_dias_uteis": r"juros[^.]{0,80}dias?\s+[úu]teis|dias?\s+[úu]teis[^.]{0,60}juros|n[ãa]o\s+cobra\s+juros[^.]{0,60}(?:fim de semana|feriado)",
     "encargo_sobre_uso": r"(?:encargo|juros)[^.]{0,40}(?:somente|apenas)[^.]{0,30}(?:valor\s+(?:usado|utilizado)|que\s+(?:usar|utilizar))",
-    "limite_recomposto": r"limite[^.]{0,60}(?:rotativ|se\s+recomp|volta\s+a\s+ficar|renova[^.]{0,20}autom)|cr[ée]dito\s+rotativo",
+    "limite_recomposto": r"limite[^.]{0,60}(?:rotativ|recompost|recomp[õo]e|volta\s+(?:a\s+ficar|autom|ao\s+valor)|renova[^.]{0,20}autom|atualizado\s+autom)|cr[ée]dito\s+rotativo|linha\s+de\s+cr[ée]dito[^.]{0,30}renova[^.]{0,20}autom|renova[çc][ãa]o\s+autom[áa]tica\s+da\s+linha",
     "validade_limite": r"limite[^.]{0,50}(?:validade|v[áa]lido\s+por|vig[êe]ncia)|renova[çc][ãa]o[^.]{0,30}limite",
     "data_encargo_escolhida": r"escolh[^.]{0,30}(?:a\s+)?data[^.]{0,30}(?:pagamento|encargo|d[ée]bito)",
     "carencia_primeira_parcela": r"car[êe]ncia\s+(?:de\s+)?at[ée]\s*\d+|at[ée]\s*\d+\s*dias?\s+de\s+car[êe]ncia|(?:1[ªa]|primeira)\s+parcela[^.]{0,30}(?:em\s+at[ée]|ap[óo]s)\s*\d+",
@@ -46,7 +46,7 @@ PADROES = {
     "contratacao_digital_produto": r"100%\s*(?:digital|online)|(?:contrata[rçc]\w*|contrate|abertura|abra|solicit\w*|assin\w*|antecip\w*)[^.]{0,85}(?:pelo\s+app|no\s+app|aplicativo|internet\s+banking|net\s+empresa|canais?\s+digit|site|online)",
     "plataforma_pj": r"(?:plataforma|portal|ambiente)[^.]{0,30}(?:PJ|empresarial)|Digital\s+PJ|Organizador\s+PJ",
     "multiusuario_alcada": r"multiusu[áa]rio|v[áa]rios\s+usu[áa]rios|al[çc]ada|m[úu]ltiplos\s+usu[áa]rios",
-    "api_erp": r"\bAPIs?\b|integra[çr][^.]{0,30}ERP|ERP[^.]{0,30}integra",
+    "api_erp": r"\bAPIs?\b[^.]{0,45}(?:integra|conecta|empresa|neg[óo]cio|pagamento|cobran[çc]a|extrato|e-?commerce)|(?:integra|conecta)\w*[^.]{0,30}\bAPIs?\b|integra[çr][^.]{0,30}ERP|ERP[^.]{0,30}integra|por\s+api\b",
     "conciliacao": r"concilia[çc][ãa]o|extrato\s+conciliado",
     "boleto_canais": r"boleto[^.]{0,50}(?:whatsapp|link\s+de\s+pagamento)|emiss[ãa]o\s+de\s+boletos?[^.]{0,40}(?:digita|app)",
     "gestao_cobranca": r"negativa[çc][ãa]o|protesto|r[ée]gua\s+de\s+cobran[çc]a|cobran[çc]a\s+(?:banc[áa]ria|registrada)",
@@ -72,9 +72,16 @@ PADROES = {
     "aluguel_zero": r"aluguel\s+(?:zero|gr[áa]tis|gratuito)|sem\s+(?:custo\s+de\s+)?aluguel|maquininha[^.]{0,40}(?:gr[áa]tis|gratuita|sem\s+mensalidade)",
 }
 
+# Trava: edicao por script ja transformou \b em byte de backspace duas vezes, e o
+# padrao continua compilando -- so para de casar. Se acontecer de novo, quebra aqui.
+for _m, _p in PADROES.items():
+    _ruim = [hex(ord(c)) for c in _p if ord(c) < 32]
+    if _ruim:
+        raise SystemExit("padrao %s tem caractere de controle %s: o \b virou byte" % (_m, _ruim))
+
 NEGA = re.compile(r"pessoa\s+f[íi]sica\s+apenas|somente\s+para\s+pessoa\s+f[íi]sica|poupan[çc]a|"
-                  r"cookies?|pol[íi]tica\s+de\s+privacidade|seu\s+navegador|LGPD|"
-                  r"termos\s+de\s+uso|mapa\s+do\s+site|consignado|INSS|aposentad|pensionist", re.I)
+                  r"cookies?\b|pol[íi]tica\s+de\s+privacidade|seu\s+navegador|LGPD|"
+                  r"termos\s+de\s+uso|mapa\s+do\s+site|consignado|\bINSS\b|aposentad|pensionist", re.I)
 
 
 def frases(texto):

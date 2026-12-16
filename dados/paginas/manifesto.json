@@ -621,7 +621,7 @@
    "caracteres": 4200,
    "lido_em": "2026-12-15",
    "arquivo": "dados\\paginas\\sisprime-do-brasil-cooperativa-de-credito-antecipa.txt",
-   "hash_anterior": null,
+   "hash_anterior": "cf9f4445a7fa",
    "mudou": false
   },
   "sisprime-do-brasil-cooperativa-de-credito-bem": {
@@ -1257,6 +1257,42 @@
    "caracteres": 7803,
    "lido_em": "2026-12-15",
    "arquivo": "dados\\paginas\\recargapay-instituicao-de-pagamento-ltda-conta-s12.txt",
+   "hash_anterior": null,
+   "mudou": false
+  },
+  "sisprime-do-brasil-cooperativa-de-credito-cheque-1": {
+   "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+   "produto": "cheque-1",
+   "url": "https://www.sisprimedobrasil.com.br/categoria_produto/conta-corrente/",
+   "titulo": "Conta Corrente - Sisprime",
+   "hash": "be059fb2f22b",
+   "caracteres": 2981,
+   "lido_em": "2026-12-16",
+   "arquivo": "dados\\paginas\\sisprime-do-brasil-cooperativa-de-credito-cheque-1.txt",
+   "hash_anterior": null,
+   "mudou": false
+  },
+  "sisprime-do-brasil-cooperativa-de-credito-cheque-s10": {
+   "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+   "produto": "cheque-s10",
+   "url": "https://www.sisprimedobrasil.com.br/produto/cheque-especial/",
+   "titulo": "Cheque Especial - Sisprime",
+   "hash": "299402ac9cdf",
+   "caracteres": 2898,
+   "lido_em": "2026-12-16",
+   "arquivo": "dados\\paginas\\sisprime-do-brasil-cooperativa-de-credito-cheque-s10.txt",
+   "hash_anterior": null,
+   "mudou": false
+  },
+  "stone-pagamentos-s-a-giro-1": {
+   "instituicao": "STONE PAGAMENTOS S.A.",
+   "produto": "giro-1",
+   "url": "https://www.stone.com.br/limite-da-conta",
+   "titulo": "Limite da Conta: o crédito rápido para o seu negócio. | Stone",
+   "hash": "cf7bfd2c9a53",
+   "caracteres": 5262,
+   "lido_em": "2026-12-16",
+   "arquivo": "dados\\paginas\\stone-pagamentos-s-a-giro-1.txt",
    "hash_anterior": null,
    "mudou": false
   }

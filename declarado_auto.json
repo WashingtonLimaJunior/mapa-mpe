@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-15",
+ "gerado_em": "2026-12-16",
  "evidencia": "declarado",
- "paginas": 89,
+ "paginas": 108,
  "mecanismos_observados": [
   {
    "instituicao": "ASA SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO S.A.",
@@ -292,7 +292,7 @@
     },
     {
      "id": "limite_recomposto",
-     "trecho": "* Antigo Limite Rotativo Flex."
+     "trecho": "O limite é atualizado automaticamente, conforme pagamento das parcelas"
     },
     {
      "id": "contratacao_digital_produto",
@@ -901,12 +901,12 @@
      "trecho": "Santander Master para Empresas: 5 dias sem juros no limite da conta¹ ao cadastrar e manter o CNPJ como chave pix."
     },
     {
-     "id": "gerente_dedicado",
-     "trecho": "Outra opção é entrar em contato com o seu gerente de relacionamento, pedir por mais informações e solicitar a contratação do Limite da Conta."
+     "id": "limite_recomposto",
+     "trecho": "Quando o limite utilizado é coberto, o valor disponível volta automaticamente ao valor do limite aprovado."
     },
     {
-     "id": "limite_recomposto",
-     "trecho": "Linha de crédito rotativo, com juros apenas sobre o saldo devedor no prazo de sua existência."
+     "id": "gerente_dedicado",
+     "trecho": "Outra opção é entrar em contato com o seu gerente de relacionamento, pedir por mais informações e solicitar a contratação do Limite da Conta."
     }
    ]
   },
@@ -1000,6 +1000,21 @@
     {
      "id": "cashback_compras",
      "trecho": "Cartões de crédito com cashback."
+    }
+   ]
+  },
+  {
+   "instituicao": "CAIXA ECONOMICA FEDERAL",
+   "produto": "antecipa",
+   "fonte": "https://www.caixa.gov.br/empresa/credito-financiamento/antecipacao-de-receitas/desconto-de-cheques/Paginas/default.aspx",
+   "lido_em": "2026-12-15",
+   "titulo": "Desconto de Cheque Caixa e Cheque Pré-Datado",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "limite_recomposto",
+     "trecho": "Como o limite de desconto é recomposto?"
     }
    ]
   },
@@ -1326,10 +1341,6 @@
     {
      "id": "seguro_incluso",
      "trecho": "Parágrafo Terceiro - O valor do prêmio do seguro prestamista e sua forma de pagamento serão informados previamente ao EMITENTE, e eventuais solicitações de cancelamento do seguro formalizado"
-    },
-    {
-     "id": "api_erp",
-     "trecho": "Política de Uso de Dados Provenientes das APIs do Google"
     }
    ]
   },
@@ -1653,6 +1664,78 @@
   },
   {
    "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "produto": "cartao-1",
+   "fonte": "https://nubank.com.br/mobile-web-views/pj-debit-card-contract.html",
+   "lido_em": "2026-12-15",
+   "titulo": "Contrato do Cartão PJ - Nubank",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Caso a Contratante queira solicitar a redução de Limite de Crédito, a Contratante poderá assim proceder por meio do aplicativo, através de ajuste na barra de Limite de Crédito, ou entrar em "
+    },
+    {
+     "id": "limite_recomposto",
+     "trecho": "O Limite de Crédito será recomposto automaticamente em até 3 dias úteis após o pagamento da Fatura."
+    },
+    {
+     "id": "parcelamento_fatura",
+     "trecho": "A Contratante sempre poderá requerer a portabilidade do saldo devedor das operações de financiamento na modalidade crédito rotativo e parcelamento de fatura do seu Cartão para outra institui"
+    }
+   ]
+  },
+  {
+   "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "produto": "cartao-s00",
+   "fonte": "https://nubank.com.br/contratos/contrato-cartao-de-credito-para-menores-de-idade",
+   "lido_em": "2026-12-15",
+   "titulo": "Contrato de Cartão de Crédito para Menores de idade",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "gestao_cobranca",
+     "trecho": "Exemplos: ônus ou custas, despesas com registros cartoriais e gastos judiciais ou extrajudiciais, protestos, elaboração de cadastros ou outros custos para manter a segurança, manutenção, com"
+    }
+   ]
+  },
+  {
+   "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "produto": "cartao-s01",
+   "fonte": "https://nubank.com.br/contratos/termos-e-condicoes-transferir-limite",
+   "lido_em": "2026-12-15",
+   "titulo": "Termo e Condições da função Transferir Limite | Nubank",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "limite_recomposto",
+     "trecho": "Quando o limite transferido volta a ficar disponível?"
+    }
+   ]
+  },
+  {
+   "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "produto": "cartao-s02",
+   "fonte": "https://nubank.com.br/contratos/contrato-cartao-nu-empresas",
+   "lido_em": "2026-12-15",
+   "titulo": "Contratos de Cartão Nu Empresas | Nubank",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "parcelamento_fatura",
+     "trecho": "parcelamento de fatura, renegociações e outros encargos previstos neste contrato."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Você pode solicitar a redução por meio do ajuste na barra de limite de crédito no aplicativo ou em contato com o Nubank."
+    }
+   ]
+  },
+  {
+   "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
    "produto": "conta",
    "fonte": "https://nubank.com.br/contratos/termos-e-condicoes-conta-nubank",
    "lido_em": "2026-12-15",
@@ -1667,6 +1750,225 @@
     {
      "id": "gestao_cobranca",
      "trecho": "ônus ou custas, despesas com registros cartoriais e gastos judiciais ou extrajudiciais, protestos, elaboração de cadastros ou outros custos para manter a segurança, manutenção, comprov"
+    }
+   ]
+  },
+  {
+   "instituicao": "NU PAGAMENTOS S.A. - INSTITUICAO DE PAGAMENTO",
+   "produto": "giro-s00",
+   "fonte": "https://nubank.com.br/transparencia/cessao-creditos-desenrola",
+   "lido_em": "2026-12-15",
+   "titulo": "Cessão de créditos do programa Desenrola",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "fundo_aval",
+     "trecho": "Todo o processo segue as regras do Fundo Garantidor de Operações (FGO) do Banco do Brasil e está em acordo com o que foi instituído na Lei Nº 14.690, de 3 de outubro de 2023."
+    }
+   ]
+  },
+  {
+   "instituicao": "PICPAY",
+   "produto": "conta-1",
+   "fonte": "https://picpay.com/pt-br/pj",
+   "lido_em": "2026-12-15",
+   "titulo": "Para Empresas",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "pix_venda_sem_taxa",
+     "trecho": "Envie ou receba pagamentos via Pix sem taxas extras"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Abra uma conta gratuitamente, 100% digital, completa e sem burocracia."
+    },
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Abra uma conta gratuitamente, 100% digital, completa e sem burocracia."
+    },
+    {
+     "id": "agregacao_open_finance",
+     "trecho": "Como conectar contas PJ de outros bancos pelo Open Finance"
+    }
+   ]
+  },
+  {
+   "instituicao": "PICPAY",
+   "produto": "conta-s10",
+   "fonte": "https://picpay.com/pt-br/pj/conta-pj",
+   "lido_em": "2026-12-15",
+   "titulo": "Conta PJ",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Conta digital gratuita, maquininha esoluções pra você vender mais, com aexperiência que já conhece."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "100% digital,Transparente,Taxas competitivas,Do seu jeito,Disponível pelo computador"
+    }
+   ]
+  },
+  {
+   "instituicao": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+   "produto": "conta-1",
+   "fonte": "https://recargapay.com.br/terms",
+   "lido_em": "2026-12-15",
+   "titulo": "Termos e Condições de Uso | RecargaPay",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "agregacao_open_finance",
+     "trecho": "Do Sistema Financeiro Aberto (Open Finance)"
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Os procedimentos de cancelamento e alteração das Assinaturas especiais estão disponíveis em: Gerenciamento de Assinaturas no App RecargaPay."
+    },
+    {
+     "id": "sem_garantia_adicional",
+     "trecho": "A RecargaPay envidará esforços razoáveis para o cancelamento, sem garantia de êxito, respeitando os limites legais e operacionais do sistema de pagamentos."
+    },
+    {
+     "id": "opt_in_agenda",
+     "trecho": "Autorização para consulta e compartilhamento de informações da agenda de recebíveis:"
+    },
+    {
+     "id": "antecipacao_outras_credenciadoras",
+     "trecho": "Para essa solução, a RECARGAPAY atua como subcredenciadora de credenciadoras (\"Credenciadoras\"), responsáveis pelo processamento das transações realizadas por meio do Link de Pagamento."
+    },
+    {
+     "id": "seguro_incluso",
+     "trecho": "O Usuário poderá contratar o empréstimo sem a contratação do Seguro Prestamista."
+    },
+    {
+     "id": "prorrogacao_parcela",
+     "trecho": "Uso de cartões de crédito para adiar o pagamento de faturas de outros cartões de crédito via operação de pagamento pelo App."
+    }
+   ]
+  },
+  {
+   "instituicao": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+   "produto": "conta-s10",
+   "fonte": "https://recargapay.com.br/parceiro/pagamento-contas",
+   "lido_em": "2026-12-15",
+   "titulo": "Seja um agente de pagamentos e ganhe até R$ 1,00 por boleto! | RecargaPay",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Tudo é feito 100% online pelo app, no seu celular."
+    },
+    {
+     "id": "aluguel_zero",
+     "trecho": "Transforme seu celular em maquininha e receba pagamentos por aproximação na hora, sem aluguel e sem mensalidade."
+    }
+   ]
+  },
+  {
+   "instituicao": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+   "produto": "conta-s11",
+   "fonte": "https://recargapay.com.br/pagamento-de-contas",
+   "lido_em": "2026-12-15",
+   "titulo": "Pagar contas e boletos com cartão de crédito em até 18x | RecargaPay",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "prazo_longo",
+     "trecho": "No RecargaPay, você paga mais de 1.600 tipos de boletos de contas, parcelando em até 18x e até mesmo faturas atrasadas."
+    },
+    {
+     "id": "parcelamento_fatura",
+     "trecho": "No RecargaPay, você paga mais de 1.600 tipos de boletos de contas, parcelando em até 18x e até mesmo faturas atrasadas."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Simule o seu empréstimo pessoal 100% digital no RecargaPay."
+    }
+   ]
+  },
+  {
+   "instituicao": "RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA.",
+   "produto": "conta-s12",
+   "fonte": "https://recargapay.com.br/abrir-conta",
+   "lido_em": "2026-12-15",
+   "titulo": "Abra sua conta digital grátis | RecargaPay",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "isencao_por_cesta",
+     "trecho": "Conta gratuita para você e para o seu negócio."
+    },
+    {
+     "id": "cashback_compras",
+     "trecho": "até 2% de cashback em todas as compras"
+    },
+    {
+     "id": "prazo_longo",
+     "trecho": "Envie Pix parcelado em até 18x usando o limite de qualquer cartão, mesmo sem saldo na conta."
+    },
+    {
+     "id": "contratacao_digital_produto",
+     "trecho": "Crédito 100% digital, com análise rápida e contratação sem burocracia, direto pelo app."
+    },
+    {
+     "id": "pix_pj",
+     "trecho": "Receba de clientes via Pix sem custo por transação."
+    },
+    {
+     "id": "fgc_cobertura",
+     "trecho": "Os CDBs são emitidos pela RP Financeira e possuem cobertura do FGC até R$ 250 mil por CPF/CNPJ por instituição."
+    },
+    {
+     "id": "pix_venda_sem_taxa",
+     "trecho": "A Conta PJ RecargaPay é gratuita, sem mensalidade, e inclui Pix sem taxas para receber de clientes, Tap to Pay (celular vira maquininha), link de pagamento e saldo rendendo 120% do CDI até R"
+    },
+    {
+     "id": "anuidade_por_uso",
+     "trecho": "A anuidade depende do cartão: alguns têm anuidade zero e outros têm isenção conforme o uso."
+    }
+   ]
+  },
+  {
+   "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+   "produto": "cheque-1",
+   "fonte": "https://www.sisprimedobrasil.com.br/categoria_produto/conta-corrente/",
+   "lido_em": "2026-12-16",
+   "titulo": "Conta Corrente - Sisprime",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "Crédito pré-aprovado e agregado à conta corrente do cooperado para atender as eventuais necessidades."
+    }
+   ]
+  },
+  {
+   "instituicao": "SISPRIME DO BRASIL - COOPERATIVA DE CREDITO",
+   "produto": "cheque-s10",
+   "fonte": "https://www.sisprimedobrasil.com.br/produto/cheque-especial/",
+   "lido_em": "2026-12-16",
+   "titulo": "Cheque Especial - Sisprime",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "O Cheque Especial é um crédito pré-aprovado e agregado à conta corrente do cooperado para necessidades que possam surgir no dia a dia, tais como: pagamentos, saques e transferências de valor"
+    },
+    {
+     "id": "juros_carencia_limite",
+     "trecho": "10 dias sem juros (PF)."
     }
    ]
   },
@@ -1706,6 +2008,25 @@
     {
      "id": "iof_no_total",
      "trecho": "No empréstimo da Stone, o valor do IOF já está incluso no total a pagar do seu empréstimo, distribuído entre o total de parcelas."
+    }
+   ]
+  },
+  {
+   "instituicao": "STONE PAGAMENTOS S.A.",
+   "produto": "giro-1",
+   "fonte": "https://www.stone.com.br/limite-da-conta",
+   "lido_em": "2026-12-16",
+   "titulo": "Limite da Conta: o crédito rápido para o seu negócio. | Stone",
+   "escopo": "produto",
+   "produtos_da_pagina": 1,
+   "achados": [
+    {
+     "id": "credito_pre_aprovado",
+     "trecho": "O Limite da Conta é um limite pré-aprovado que oferecemos a partir de análises de crédito."
+    },
+    {
+     "id": "pagamento_por_retencao",
+     "trecho": "A forma de pagamento também é diária, com retenção automática de recebimentos."
     }
    ]
   }

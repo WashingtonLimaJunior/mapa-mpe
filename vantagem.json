@@ -4805,7 +4805,6 @@
    "tem_pagina": true,
    "mecanismos": [
     "anuidade_por_uso",
-    "api_erp",
     "credito_pre_aprovado",
     "gestao_cobranca",
     "pix_pj",
@@ -7057,12 +7056,16 @@
    "selo_preco": 4,
    "itens": 2,
    "com_prova": 0,
-   "tem_pagina": false,
-   "mecanismos": [],
+   "tem_pagina": true,
+   "mecanismos": [
+    "fundo_aval"
+   ],
    "perfis": {
     "aperto": {
-     "nota": 0.0,
-     "tem": [],
+     "nota": 0.045,
+     "tem": [
+      "fundo_aval"
+     ],
      "falta": [
       "juros_carencia_limite",
       "juros_dias_uteis",
@@ -7075,7 +7078,6 @@
       "taxa_por_relacionamento",
       "iof_zero",
       "microcredito_orientado",
-      "fundo_aval",
       "linha_fomento",
       "pagamento_por_retencao",
       "prazo_longo",
@@ -7087,8 +7089,8 @@
       "quitacao_antecipada",
       "prorrogacao_parcela"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "caro_pelado"
     },
     "cartao": {
      "nota": 0.0,
@@ -7099,8 +7101,8 @@
       "pagamento_por_retencao",
       "credito_pre_aprovado"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "caro_pelado"
     },
     "enxuta": {
      "nota": 0.0,
@@ -7110,15 +7112,16 @@
       "educacao",
       "credito_pre_aprovado"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "caro_pelado"
     },
     "investir": {
-     "nota": 0.0,
-     "tem": [],
+     "nota": 0.104,
+     "tem": [
+      "fundo_aval"
+     ],
      "falta": [
       "linha_fomento",
-      "fundo_aval",
       "carencia_primeira_parcela",
       "taxa_por_garantia",
       "sem_garantia_adicional",
@@ -7134,8 +7137,8 @@
       "iof_no_total",
       "quitacao_antecipada"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "caro_pelado"
     }
    }
   },
@@ -7466,37 +7469,46 @@
    "selo_preco": 4,
    "itens": 1,
    "com_prova": 0,
-   "tem_pagina": false,
-   "mecanismos": [],
+   "tem_pagina": true,
+   "mecanismos": [
+    "agregacao_open_finance",
+    "contratacao_digital_produto",
+    "isencao_por_cesta",
+    "pix_venda_sem_taxa"
+   ],
    "perfis": {
     "aperto": {
-     "nota": 0.0,
-     "tem": [],
-     "falta": [
+     "nota": 1.0,
+     "tem": [
       "pix_venda_sem_taxa"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "falta": [],
+     "avaliavel": true,
+     "quadrante": "barato_completo"
     },
     "cartao": {
-     "nota": 0.0,
-     "tem": [],
+     "nota": 0.417,
+     "tem": [
+      "pix_venda_sem_taxa"
+     ],
      "falta": [
       "conciliacao",
       "api_erp",
       "pontos_programa",
-      "pix_venda_sem_taxa",
       "clube_vantagens"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "barato_completo"
     },
     "enxuta": {
-     "nota": 0.0,
-     "tem": [],
-     "falta": [
+     "nota": 0.405,
+     "tem": [
       "contratacao_digital_produto",
       "isencao_por_cesta",
+      "agregacao_open_finance",
+      "pix_venda_sem_taxa"
+     ],
+     "falta": [
       "pix_pj",
       "boleto_canais",
       "api_erp",
@@ -7506,12 +7518,10 @@
       "fopag_digital",
       "gestao_cobranca",
       "educacao",
-      "agregacao_open_finance",
-      "pix_venda_sem_taxa",
       "clube_vantagens"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "barato_completo"
     },
     "investir": {
      "nota": 0.0,
@@ -7521,8 +7531,8 @@
       "gerente_dedicado",
       "cota_capital"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "barato_pelado"
     }
    }
   },
@@ -7616,38 +7626,58 @@
    "selo_preco": 4,
    "itens": 1,
    "com_prova": 0,
-   "tem_pagina": false,
-   "mecanismos": [],
+   "tem_pagina": true,
+   "mecanismos": [
+    "agregacao_open_finance",
+    "aluguel_zero",
+    "antecipacao_outras_credenciadoras",
+    "anuidade_por_uso",
+    "cashback_compras",
+    "contratacao_digital_produto",
+    "isencao_por_cesta",
+    "opt_in_agenda",
+    "parcelamento_fatura",
+    "pix_pj",
+    "pix_venda_sem_taxa",
+    "prazo_longo",
+    "prorrogacao_parcela",
+    "seguro_incluso",
+    "sem_garantia_adicional"
+   ],
    "perfis": {
     "aperto": {
-     "nota": 0.0,
-     "tem": [],
-     "falta": [
+     "nota": 1.0,
+     "tem": [
       "pix_venda_sem_taxa"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "falta": [],
+     "avaliavel": true,
+     "quadrante": "barato_completo"
     },
     "cartao": {
-     "nota": 0.0,
-     "tem": [],
+     "nota": 0.417,
+     "tem": [
+      "pix_venda_sem_taxa"
+     ],
      "falta": [
       "conciliacao",
       "api_erp",
       "pontos_programa",
-      "pix_venda_sem_taxa",
       "clube_vantagens"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "barato_completo"
     },
     "enxuta": {
-     "nota": 0.0,
-     "tem": [],
-     "falta": [
+     "nota": 0.5,
+     "tem": [
       "contratacao_digital_produto",
       "isencao_por_cesta",
       "pix_pj",
+      "agregacao_open_finance",
+      "pix_venda_sem_taxa"
+     ],
+     "falta": [
       "boleto_canais",
       "api_erp",
       "conciliacao",
@@ -7656,12 +7686,10 @@
       "fopag_digital",
       "gestao_cobranca",
       "educacao",
-      "agregacao_open_finance",
-      "pix_venda_sem_taxa",
       "clube_vantagens"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "barato_completo"
     },
     "investir": {
      "nota": 0.0,
@@ -7671,8 +7699,8 @@
       "gerente_dedicado",
       "cota_capital"
      ],
-     "avaliavel": false,
-     "quadrante": "nao_sabemos"
+     "avaliavel": true,
+     "quadrante": "barato_pelado"
     }
    }
   },
